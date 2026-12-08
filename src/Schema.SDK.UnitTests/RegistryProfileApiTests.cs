@@ -8,6 +8,15 @@ public class RegistryProfileApiTests
     private static readonly string SchemaRoot = Path.Combine(AppContext.BaseDirectory, "Schema");
     private static readonly string ProfileFolder = Path.Combine(SchemaRoot, RegistryProfileApi.FolderName);
 
+    // The registry publishes profiles for these classes, but the schema here does not define them:
+    // ceterms:RegulatoryInformation is not in ctdl yet, and elm:Note belongs to the ELM vocabulary,
+    // which is not one of this repository's schemas.
+    private static readonly HashSet<string> ProfileClassesNotInSchema = new(StringComparer.Ordinal)
+    {
+        "ceterms:RegulatoryInformation",
+        "elm:Note"
+    };
+
     private static readonly Lazy<RegistryProfileApi> ShippedProfiles =
         new(() => RegistryProfileApi.LoadFromFolder(SchemaRoot));
 
@@ -215,12 +224,16 @@ public class RegistryProfileApiTests
             })
             .ToList();
 
-        foreach (var classUri in Api.GetProfileClassUris())
-        {
-            Assert.IsTrue(
-                schemaApis.Any(schemaApi => schemaApi.ClassExists(classUri)),
-                $"{classUri} has a registry profile but is not a class of the schema.");
-        }
+        var notInSchema = Api.GetProfileClassUris()
+            .Where(classUri => !schemaApis.Any(schemaApi => schemaApi.ClassExists(classUri)))
+            .Where(classUri => !ProfileClassesNotInSchema.Contains(classUri))
+            .ToList();
+
+        Assert.AreEqual(
+            0,
+            notInSchema.Count,
+            "These classes have a registry profile but are not classes of the schema: " +
+            string.Join(", ", notInSchema));
     }
 
     [TestMethod]
