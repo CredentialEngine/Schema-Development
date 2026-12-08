@@ -1,0 +1,656 @@
+{
+  "classes": [
+    {
+      "uri": "ceterms:ConditionProfile",
+      "required": [
+        "ceterms:description"
+      ],
+      "recommendedbenchmark": [
+        "ceterms:condition",
+        "ceterms:name",
+        "ceterms:subjectWebpage",
+        "ceterms:submissionOf",
+        "ceterms:targetCredential",
+        "ceterms:targetAssessment",
+        "ceterms:targetLearningOpportunity",
+        "ceterms:targetCompetency"
+      ],
+      "optional": [
+        "ceterms:alternateName",
+        "ceterms:alternativeCondition",
+        "ceterms:approximateDateEffective",
+        "ceterms:approximateExpirationDate",
+        "ceterms:assertedBy",
+        "ceterms:audienceLevelType",
+        "ceterms:audienceType",
+        "ceterms:commonCosts",
+        "ceterms:conditionExcludes",
+        "ceterms:creditUnitTypeDescription",
+        "ceterms:creditValue",
+        "ceterms:dateEffective",
+        "ceterms:estimatedCost",
+        "ceterms:experience",
+        "ceterms:jurisdiction",
+        "ceterms:minimumAge",
+        "ceterms:residentOf",
+        "ceterms:submissionOfDescription",
+        "ceterms:targetJob",
+        "ceterms:targetMetric",
+        "ceterms:targetOccupation",
+        "ceterms:targetTask",
+        "ceterms:weight",
+        "ceterms:yearsOfExperience"
+      ],
+      "label": {
+        "en-US": "Condition Profile"
+      },
+      "description": {
+        "en-US": "Entity describing a constraint, prerequisite, entry condition, or requirement."
+      },
+      "comment": {
+        "en-US": "Constraints exist with credentials, learning opportunities, assessments and other entities to which they are subject during their lifecycles. In certain circumstances, the condition profile can be read as a description of a Person who meets the conditions."
+      },
+      "propertySets": [
+        {
+          "importance": "constraintType:RecommendsProperty",
+          "propertyURIs": [
+            "ceterms:targetCredential",
+            "ceterms:targetAssessment",
+            "ceterms:targetLearningOpportunity",
+            "ceterms:targetCompetency"
+          ],
+          "appliesInContext": [],
+          "label": {
+            "en-US": "Target Entity"
+          },
+          "description": {
+            "en-US": "In the context of requirements, this points to the entity or entities that are required for the credential, assessment, or learning opportunity that is using this Condition Profile. In other contexts, these properties connect their target to the entity using this Condition Profile."
+          }
+        }
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "uri": "ceterms:alternateName",
+      "multivalue": true,
+      "label": {
+        "en-US": "Alternate Name"
+      },
+      "description": {
+        "en-US": "Alias for the entity including acronyms, alpha-numeric notations, and other forms of name abbreviations in common use."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:alternativeCondition",
+      "multivalue": true,
+      "label": {
+        "en-US": "Alternative Condition"
+      },
+      "description": {
+        "en-US": "Constraints, prerequisites, entry conditions, or requirements in a context where more than one alternative condition or path has been defined and from which any one path fulfills the parent condition."
+      },
+      "comment": {
+        "en-US": "A set of alternative conditions are not necessarily mutually exclusive paths; for example, a set of alternative concentrations for a degree may allow a person to optionally complete more than one concentration even though only one is required to earn the degree."
+      },
+      "valuetype": [
+        "ceterms:ConditionProfile"
+      ]
+    },
+    {
+      "uri": "ceterms:approximateDateEffective",
+      "multivalue": true,
+      "label": {
+        "en-US": "Approximate Date Effective"
+      },
+      "description": {
+        "en-US": "Approximate date after which this resource is available or applicable."
+      },
+      "comment": {
+        "en-US": "The value should be in ISO 8601 date format; specifically YYYY or YYY-MM."
+      },
+      "usageNote": {
+        "en-US": "Values may be just a year (e.g. 2026) or a year and a month (e.g. (2026-05).  If the full date, i.e. year, month and day, are known use ceterms:dateEffective."
+      },
+      "valuetype": [
+        "schema:Date"
+      ]
+    },
+    {
+      "uri": "ceterms:approximateExpirationDate",
+      "multivalue": true,
+      "label": {
+        "en-US": "Approximate Expiration Date"
+      },
+      "description": {
+        "en-US": "Approximate date beyond which the resource is no longer offered or available."
+      },
+      "comment": {
+        "en-US": "The value should be in ISO 8601 date format; specifically YYYY or YYY-MM."
+      },
+      "usageNote": {
+        "en-US": "Values may be just a year (e.g. 2026) or a year and a month (e.g. (2026-05).  If the full date, i.e. year, month and day, are known use ceterms:expirationDate."
+      },
+      "valuetype": [
+        "schema:Date"
+      ]
+    },
+    {
+      "uri": "ceterms:assertedBy",
+      "multivalue": true,
+      "label": {
+        "en-US": "Asserted By"
+      },
+      "description": {
+        "en-US": "Agent making a statement based on fact or belief."
+      },
+      "valuetype": [
+        "ceterms:CredentialOrganization",
+        "ceterms:Organization",
+        "ceterms:QACredentialOrganization"
+      ]
+    },
+    {
+      "uri": "ceterms:audienceLevelType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Audience Level Type"
+      },
+      "description": {
+        "en-US": "Type of level indicating a point in a progression through an educational or training context, for which the resource is intended; select from an existing enumeration of such types."
+      },
+      "usageNote": {
+        "en-US": "Best practice is to use terms from the CTDL Audience Level vocabulary."
+      },
+      "valuetype": [
+        "ceterms:CredentialAlignmentObject"
+      ],
+      "targetscheme": [
+        "ceterms:AudienceLevel"
+      ],
+      "targetschemevalues": [
+        "audLevel:AdvancedLevel",
+        "audLevel:AssociatesDegreeLevel",
+        "audLevel:BachelorsDegreeLevel",
+        "audLevel:BeginnerLevel",
+        "audLevel:DoctoralDegreeLevel",
+        "audLevel:EarlyChildhood",
+        "audLevel:GraduateLevel",
+        "audLevel:IntermediateLevel",
+        "audLevel:LowerDivisionLevel",
+        "audLevel:LowerSecondary",
+        "audLevel:MastersDegreeLevel",
+        "audLevel:PostSecondaryLevel",
+        "audLevel:Primary",
+        "audLevel:ProfessionalLevel",
+        "audLevel:RemedialLevel",
+        "audLevel:SecondaryLevel",
+        "audLevel:UndergraduateLevel",
+        "audLevel:UpperDivisionLevel",
+        "audLevel:UpperSecondary"
+      ]
+    },
+    {
+      "uri": "ceterms:audienceType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Audience Type"
+      },
+      "description": {
+        "en-US": "The type of audience for which the resource is applicable, intended, or useful; select from an existing enumeration of such types."
+      },
+      "usageNote": {
+        "en-US": "Best practice for developing credential descriptions for the Credential Engine Registry is to use the ceterms:Audience vocabulary."
+      },
+      "valuetype": [
+        "ceterms:CredentialAlignmentObject"
+      ],
+      "targetscheme": [
+        "ceterms:Audience"
+      ],
+      "targetschemevalues": [
+        "audience:Citizen",
+        "audience:CulturalEthnicMinority",
+        "audience:CurrentlyIncarcerated",
+        "audience:CurrentMilitary",
+        "audience:CurrentMilitaryDependent",
+        "audience:CurrentMilitarySpouse",
+        "audience:CurrentStudent",
+        "audience:Displaced",
+        "audience:FormerlyIncarcerated",
+        "audience:FormerMember",
+        "audience:FormerMilitary",
+        "audience:FormerMilitaryDependent",
+        "audience:FormerMilitarySpouse",
+        "audience:FormerStudent",
+        "audience:FullTime",
+        "audience:FutureMember",
+        "audience:FutureStudent",
+        "audience:Homemaker",
+        "audience:JobSeeker",
+        "audience:Member",
+        "audience:NonCitizen",
+        "audience:NonMember",
+        "audience:NonResident",
+        "audience:PartTime",
+        "audience:PrivateEmployee",
+        "audience:PublicEmployee",
+        "audience:Resident",
+        "audience:Unemployed",
+        "audience:Youth"
+      ]
+    },
+    {
+      "uri": "ceterms:commonCosts",
+      "multivalue": true,
+      "label": {
+        "en-US": "Common Costs"
+      },
+      "description": {
+        "en-US": "Set of costs maintained at an organizational or sub-organizational level, which apply to this credential, assessment, or learning opportunity."
+      },
+      "valuetype": [
+        "ceterms:CostManifest"
+      ]
+    },
+    {
+      "uri": "ceterms:condition",
+      "multivalue": true,
+      "label": {
+        "en-US": "Condition"
+      },
+      "description": {
+        "en-US": "Single constraint, prerequisite, entry condition, requirement, or cost."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:conditionExcludes",
+      "multivalue": true,
+      "label": {
+        "en-US": "Condition Excludes"
+      },
+      "description": {
+        "en-US": "Resource that does not count toward fulfilling a constraint, prerequisite, entry condition, or requirement."
+      },
+      "comment": {
+        "en-US": "Intended for cases where it is simplest to express exceptions to a general requirement, for example when a requirement is met by any Math course except \"Access Math\"."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "ceterms:creditUnitTypeDescription",
+      "multivalue": false,
+      "label": {
+        "en-US": "Credit Unit Type Description"
+      },
+      "description": {
+        "en-US": "Detailed description of credit unit type."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:creditValue",
+      "multivalue": true,
+      "label": {
+        "en-US": "Credit Value"
+      },
+      "description": {
+        "en-US": "A credit-related value."
+      },
+      "valuetype": [
+        "ceterms:ValueProfile"
+      ]
+    },
+    {
+      "uri": "ceterms:dateEffective",
+      "multivalue": false,
+      "label": {
+        "en-US": "Date Effective"
+      },
+      "description": {
+        "en-US": "Date after which this resource is available or applicable."
+      },
+      "usageNote": {
+        "en-US": "Values should be a full date, i.e. year, month and day; if the day or month are not known use ceterms:approximateDateEffective instead."
+      },
+      "valuetype": [
+        "xsd:date"
+      ]
+    },
+    {
+      "uri": "ceterms:description",
+      "multivalue": false,
+      "label": {
+        "en-US": "Description"
+      },
+      "description": {
+        "en-US": "Statement, characterization or account of the entity."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:estimatedCost",
+      "multivalue": true,
+      "label": {
+        "en-US": "Estimated Cost"
+      },
+      "description": {
+        "en-US": "Estimated cost of a credential, learning opportunity or assessment."
+      },
+      "valuetype": [
+        "ceterms:CostProfile"
+      ]
+    },
+    {
+      "uri": "ceterms:experience",
+      "multivalue": false,
+      "label": {
+        "en-US": "Experience"
+      },
+      "description": {
+        "en-US": "Amount and nature of required work, experiential learning or other relevant experience."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:jurisdiction",
+      "multivalue": true,
+      "label": {
+        "en-US": "Jurisdiction"
+      },
+      "description": {
+        "en-US": "Geographic or political region in which the resource is formally applicable or an organization has authority to act."
+      },
+      "valuetype": [
+        "ceterms:JurisdictionProfile"
+      ]
+    },
+    {
+      "uri": "ceterms:minimumAge",
+      "multivalue": false,
+      "label": {
+        "en-US": "Minimum Age"
+      },
+      "description": {
+        "en-US": "Minimum allowed age at which a person is eligible."
+      },
+      "valuetype": [
+        "xsd:integer"
+      ]
+    },
+    {
+      "uri": "ceterms:name",
+      "multivalue": false,
+      "label": {
+        "en-US": "Name"
+      },
+      "description": {
+        "en-US": "Name or title of the resource."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:residentOf",
+      "multivalue": true,
+      "label": {
+        "en-US": "Resident Of"
+      },
+      "description": {
+        "en-US": "Geographic or political region of which a person must be a legal resident or citizen in order to be eligible for the credential."
+      },
+      "comment": {
+        "en-US": "Residency defines the duration of stay required by national, state, provincial or local laws that entitles a person to the legal protection and benefits provided to the applicable type."
+      },
+      "valuetype": [
+        "ceterms:JurisdictionProfile"
+      ]
+    },
+    {
+      "uri": "ceterms:subjectWebpage",
+      "multivalue": false,
+      "label": {
+        "en-US": "Subject Webpage"
+      },
+      "description": {
+        "en-US": "Webpage that describes this entity."
+      },
+      "comment": {
+        "en-US": "The web page being referenced describes the entity. The value of subjectWebpage is an authoritative location for information about the subject but should not be assumed to be a persistent identifier of the subject."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "ceterms:submissionOf",
+      "multivalue": true,
+      "label": {
+        "en-US": "Submission Of"
+      },
+      "description": {
+        "en-US": "Artifact to be submitted such as a transcript, portfolio, or an affidavit."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "ceterms:submissionOfDescription",
+      "multivalue": false,
+      "label": {
+        "en-US": "Submission Of Description"
+      },
+      "description": {
+        "en-US": "Name, label, or description of an artifact to be submitted such as a transcript, portfolio, or an affidavit."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:targetAssessment",
+      "multivalue": true,
+      "label": {
+        "en-US": "Target Assessment"
+      },
+      "description": {
+        "en-US": "Assessment that provides direct, indirect, formative or summative evaluation or estimation of the nature, ability, or quality for an entity."
+      },
+      "valuetype": [
+        "ceterms:Assessment",
+        "ceterms:AssessmentProfile"
+      ]
+    },
+    {
+      "uri": "ceterms:targetCompetency",
+      "multivalue": true,
+      "label": {
+        "en-US": "Target Competency"
+      },
+      "description": {
+        "en-US": "A competency relevant to the resource being described."
+      },
+      "valuetype": [
+        "ceasn:Competency",
+        "ceterms:CredentialAlignmentObject"
+      ]
+    },
+    {
+      "uri": "ceterms:targetCredential",
+      "multivalue": true,
+      "label": {
+        "en-US": "Target Credential"
+      },
+      "description": {
+        "en-US": "Credential that is a focus or target of the condition, process or verification service."
+      },
+      "valuetype": [
+        "ceterms:AcademicCertificate",
+        "ceterms:ApprenticeshipCertificate",
+        "ceterms:AssociateDegree",
+        "ceterms:AssociateOfAppliedArtsDegree",
+        "ceterms:AssociateOfAppliedScienceDegree",
+        "ceterms:AssociateOfArtsDegree",
+        "ceterms:AssociateOfScienceDegree",
+        "ceterms:BachelorDegree",
+        "ceterms:BachelorOfArtsDegree",
+        "ceterms:BachelorOfScienceDegree",
+        "ceterms:Badge",
+        "ceterms:BasicTechnicalCertificate",
+        "ceterms:Certificate",
+        "ceterms:CertificateOfCompletion",
+        "ceterms:CertificateOfParticipation",
+        "ceterms:Certification",
+        "ceterms:Credential",
+        "ceterms:Degree",
+        "ceterms:DigitalBadge",
+        "ceterms:Diploma",
+        "ceterms:DoctoralDegree",
+        "ceterms:GeneralEducationDevelopment",
+        "ceterms:GeneralEducationLevel1Certificate",
+        "ceterms:GeneralEducationLevel2Certificate",
+        "ceterms:HigherEducationLevel1Certificate",
+        "ceterms:HigherEducationLevel2Certificate",
+        "ceterms:JourneymanCertificate",
+        "ceterms:License",
+        "ceterms:MasterCertificate",
+        "ceterms:MasterDegree",
+        "ceterms:MasterOfArtsDegree",
+        "ceterms:MasterOfScienceDegree",
+        "ceterms:MicroCredential",
+        "ceterms:OpenBadge",
+        "ceterms:PostBaccalaureateCertificate",
+        "ceterms:PostMasterCertificate",
+        "ceterms:PreApprenticeshipCertificate",
+        "ceterms:ProfessionalCertificate",
+        "ceterms:ProfessionalDoctorate",
+        "ceterms:ProficiencyCertificate",
+        "ceterms:QualityAssuranceCredential",
+        "ceterms:ResearchDoctorate",
+        "ceterms:SecondaryEducationCertificate",
+        "ceterms:SecondarySchoolDiploma",
+        "ceterms:SpecialistDegree",
+        "ceterms:TechnicalLevel1Certificate",
+        "ceterms:TechnicalLevel2Certificate",
+        "ceterms:TechnicalLevel3Certificate",
+        "ceterms:WorkBasedLearningCertificate"
+      ]
+    },
+    {
+      "uri": "ceterms:targetJob",
+      "multivalue": true,
+      "label": {
+        "en-US": "Target Job"
+      },
+      "description": {
+        "en-US": "Job that is the focus or target of this resource."
+      },
+      "valuetype": [
+        "ceterms:Job"
+      ]
+    },
+    {
+      "uri": "ceterms:targetLearningOpportunity",
+      "multivalue": true,
+      "label": {
+        "en-US": "Target Learning Opportunity"
+      },
+      "description": {
+        "en-US": "Learning opportunity that is the focus of a condition, process or another learning opportunity."
+      },
+      "valuetype": [
+        "ceterms:Course",
+        "ceterms:LearningOpportunity",
+        "ceterms:LearningOpportunityProfile",
+        "ceterms:LearningProgram"
+      ]
+    },
+    {
+      "uri": "ceterms:targetMetric",
+      "multivalue": true,
+      "label": {
+        "en-US": "Target Metric"
+      },
+      "description": {
+        "en-US": "Metric used to assess whether a condition has been met."
+      },
+      "valuetype": [
+        "qdata:Metric"
+      ]
+    },
+    {
+      "uri": "ceterms:targetOccupation",
+      "multivalue": true,
+      "label": {
+        "en-US": "Target Occupation"
+      },
+      "description": {
+        "en-US": "Occupation that is the focus or target of this resource."
+      },
+      "valuetype": [
+        "ceterms:Occupation"
+      ]
+    },
+    {
+      "uri": "ceterms:targetTask",
+      "multivalue": true,
+      "label": {
+        "en-US": "Target Task"
+      },
+      "description": {
+        "en-US": "Task that is the focus or target of this resource."
+      },
+      "valuetype": [
+        "ceterms:Task"
+      ]
+    },
+    {
+      "uri": "ceterms:weight",
+      "multivalue": false,
+      "label": {
+        "en-US": "Weight"
+      },
+      "description": {
+        "en-US": "Measurement of the weight, degree, percent, or strength of a recommendation, requirement, or comparison."
+      },
+      "usageNote": {
+        "en-US": "Best practice is to assign a decimal value weight between 0 and 1 that indicates the strength of the assertion, with 0 being weakest and 1 being strongest."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "ceterms:yearsOfExperience",
+      "multivalue": false,
+      "label": {
+        "en-US": "Years of Experience"
+      },
+      "description": {
+        "en-US": "Years of relevant experience."
+      },
+      "usageNote": {
+        "en-US": "Non-integer year values may be expressed as point value, for example, 0.25, 1.5, etc."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    }
+  ]
+}
