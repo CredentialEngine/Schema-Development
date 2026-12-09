@@ -1,0 +1,102 @@
+{
+  "classes": [
+    {
+      "uri": "ceterms:GeoCoordinates",
+      "required": [],
+      "recommendedbenchmark": [],
+      "optional": [
+        "ceterms:alternateName",
+        "ceterms:geoURI",
+        "ceterms:latitude",
+        "ceterms:longitude",
+        "ceterms:name"
+      ],
+      "label": {
+        "en-US": "Geographic Coordinates"
+      },
+      "description": {
+        "en-US": "Geographic coordinates of a place or event including latitude and longitude as well as other locational information."
+      },
+      "propertySets": []
+    }
+  ],
+  "properties": [
+    {
+      "uri": "ceterms:alternateName",
+      "multivalue": true,
+      "label": {
+        "en-US": "Alternate Name"
+      },
+      "description": {
+        "en-US": "Alias for the entity including acronyms, alpha-numeric notations, and other forms of name abbreviations in common use."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:geoURI",
+      "multivalue": false,
+      "label": {
+        "en-US": "Geographic URI"
+      },
+      "description": {
+        "en-US": "Entity that describes the longitude, latitude and other location details of a place."
+      },
+      "comment": {
+        "en-US": "This may define a place at any scale. Examples include a city, state, province, country, or continent."
+      },
+      "usageNote": {
+        "en-US": "It is recommended to use services such as http://www.geonames.org to provide values for this property."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "ceterms:latitude",
+      "multivalue": false,
+      "label": {
+        "en-US": "Latitude"
+      },
+      "description": {
+        "en-US": "Latitude of a location."
+      },
+      "comment": {
+        "en-US": "For example 37.42242 (WGS 84)"
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "ceterms:longitude",
+      "multivalue": false,
+      "label": {
+        "en-US": "Longitude"
+      },
+      "description": {
+        "en-US": "The longitude of a location."
+      },
+      "comment": {
+        "en-US": "For example -122.08585 (WGS 84)."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "ceterms:name",
+      "multivalue": false,
+      "label": {
+        "en-US": "Name"
+      },
+      "description": {
+        "en-US": "Name or title of the resource."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    }
+  ]
+}

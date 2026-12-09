@@ -1,0 +1,192 @@
+{
+  "classes": [
+    {
+      "uri": "ceterms:ValueProfile",
+      "required": [],
+      "recommendedbenchmark": [
+        "qdata:percentage",
+        "schema:maxValue",
+        "schema:minValue",
+        "schema:value"
+      ],
+      "optional": [
+        "ceterms:creditLevelType",
+        "ceterms:creditUnitType",
+        "ceterms:subject",
+        "schema:description"
+      ],
+      "label": {
+        "en-US": "Value Profile"
+      },
+      "description": {
+        "en-US": "A description of value awarded for, required by, or otherwise related to the resource."
+      },
+      "propertySets": []
+    }
+  ],
+  "properties": [
+    {
+      "uri": "ceterms:creditLevelType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Credit Level Type"
+      },
+      "description": {
+        "en-US": "The level of credit associated with the credit awarded or required."
+      },
+      "valuetype": [
+        "skos:Concept"
+      ],
+      "targetscheme": [
+        "ceterms:AudienceLevel"
+      ],
+      "targetschemevalues": [
+        "audLevel:AdvancedLevel",
+        "audLevel:AssociatesDegreeLevel",
+        "audLevel:BachelorsDegreeLevel",
+        "audLevel:BeginnerLevel",
+        "audLevel:DoctoralDegreeLevel",
+        "audLevel:EarlyChildhood",
+        "audLevel:GraduateLevel",
+        "audLevel:IntermediateLevel",
+        "audLevel:LowerDivisionLevel",
+        "audLevel:LowerSecondary",
+        "audLevel:MastersDegreeLevel",
+        "audLevel:PostSecondaryLevel",
+        "audLevel:Primary",
+        "audLevel:ProfessionalLevel",
+        "audLevel:RemedialLevel",
+        "audLevel:SecondaryLevel",
+        "audLevel:UndergraduateLevel",
+        "audLevel:UpperDivisionLevel",
+        "audLevel:UpperSecondary"
+      ]
+    },
+    {
+      "uri": "ceterms:creditUnitType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Credit Unit Type"
+      },
+      "description": {
+        "en-US": "The type of credit associated with the credit awarded or required."
+      },
+      "valuetype": [
+        "skos:Concept"
+      ],
+      "targetscheme": [
+        "ceterms:CreditUnit"
+      ],
+      "targetschemevalues": [
+        "creditUnit:AcademicYear",
+        "creditUnit:CarnegieUnit",
+        "creditUnit:CertificateCredit",
+        "creditUnit:ClockHour",
+        "creditUnit:CompetencyCredit",
+        "creditUnit:ContactHour",
+        "creditUnit:ContinuingEducationUnit",
+        "creditUnit:DegreeCredit",
+        "creditUnit:DualCredit",
+        "creditUnit:QuarterHour",
+        "creditUnit:RequirementCredit",
+        "creditUnit:SecondaryDiplomaCredit",
+        "creditUnit:SemesterHour",
+        "creditUnit:TimeBasedCredit",
+        "creditUnit:TypeBasedCredit"
+      ]
+    },
+    {
+      "uri": "ceterms:subject",
+      "multivalue": true,
+      "label": {
+        "en-US": "Subject"
+      },
+      "description": {
+        "en-US": "Words or brief phrases describing the topicality of the entity; select subject terms from an existing enumeration of such terms."
+      },
+      "usageNote": {
+        "en-US": "Use the subject property to reference a concept in a controlled vocabulary. Free text subjects should use the keyword property."
+      },
+      "valuetype": [
+        "ceterms:CredentialAlignmentObject"
+      ]
+    },
+    {
+      "uri": "qdata:percentage",
+      "multivalue": true,
+      "label": {
+        "en-US": "Percentage"
+      },
+      "description": {
+        "en-US": "Quotient of two values of the data set, expressed as a percentage."
+      },
+      "usageNote": {
+        "en-US": "Best practice is to treat the value of this property as a verbatim percentage; for example, a value of 1.5 should be interpreted as 1.5%"
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "schema:description",
+      "multivalue": true,
+      "label": {
+        "en-US": "Description"
+      },
+      "description": {
+        "en-US": "A description of the item."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "schema:maxValue",
+      "multivalue": true,
+      "label": {
+        "en-US": "Maximum Value"
+      },
+      "description": {
+        "en-US": "The upper value of some characteristic or property."
+      },
+      "usageNote": {
+        "en-US": "In CTDL: for single values, use schema:value; for ranges, use schema:minValue and schema:maxValue."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "schema:minValue",
+      "multivalue": true,
+      "label": {
+        "en-US": "Minimum Value"
+      },
+      "description": {
+        "en-US": "The lower value of some characteristic or property."
+      },
+      "usageNote": {
+        "en-US": "In CTDL: for single values, use schema:value; for ranges, use schema:minValue and schema:maxValue."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "schema:value",
+      "multivalue": true,
+      "label": {
+        "en-US": "Value"
+      },
+      "description": {
+        "en-US": "The value of the property value node."
+      },
+      "usageNote": {
+        "en-US": "In CTDL: for single values, use schema:value; for ranges, use schema:minValue and schema:maxValue."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    }
+  ]
+}

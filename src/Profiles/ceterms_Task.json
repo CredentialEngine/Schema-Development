@@ -1,0 +1,694 @@
+{
+  "classes": [
+    {
+      "uri": "ceterms:Task",
+      "required": [
+        "ceterms:ctid",
+        "ceterms:description"
+      ],
+      "recommendedbenchmark": [
+        "ceasn:abilityEmbodied",
+        "ceasn:hasChild",
+        "ceasn:isChildOf",
+        "ceasn:knowledgeEmbodied",
+        "ceasn:skillEmbodied",
+        "ceterms:name"
+      ],
+      "optional": [
+        "ceasn:comment",
+        "ceasn:dateModified",
+        "ceasn:listID",
+        "ceterms:alternateName",
+        "ceterms:assertedBy",
+        "ceterms:classification",
+        "ceterms:codedNotation",
+        "ceterms:developmentProcess",
+        "ceterms:environmentalHazardType",
+        "ceterms:hasJob",
+        "ceterms:hasOccupation",
+        "ceterms:hasRubric",
+        "ceterms:hasWorkRole",
+        "ceterms:identifier",
+        "ceterms:inCatalog",
+        "ceterms:isMemberOf",
+        "ceterms:isSimilarTo",
+        "ceterms:lifeCycleStatusType",
+        "ceterms:maintenanceProcess",
+        "ceterms:performanceLevelType",
+        "ceterms:physicalCapabilityType",
+        "ceterms:reviewProcess",
+        "ceterms:sensoryCapabilityType",
+        "ceterms:subjectWebpage",
+        "ceterms:targetCompetency",
+        "ceterms:versionCode",
+        "ceterms:versionIdentifier"
+      ],
+      "label": {
+        "en-US": "Task"
+      },
+      "description": {
+        "en-US": "Specific activity, typically related to performing a function or achieving a goal."
+      },
+      "propertySets": []
+    }
+  ],
+  "properties": [
+    {
+      "uri": "ceasn:abilityEmbodied",
+      "multivalue": true,
+      "label": {
+        "en-US": "Ability Embodied"
+      },
+      "description": {
+        "en-US": "Enduring attributes of the individual that influence performance are embodied either directly or indirectly in this resource."
+      },
+      "usageNote": {
+        "en-US": "The abilityEmbodied property may referenced a defined ability in an ontology such as O*NET or an existing competency defined in a competency framework."
+      },
+      "valuetype": [
+        "ceasn:Competency"
+      ]
+    },
+    {
+      "uri": "ceasn:comment",
+      "multivalue": true,
+      "label": {
+        "en-US": "Comment"
+      },
+      "description": {
+        "en-US": "Supplemental text provided by the promulgating body that clarifies the nature, scope or use of this resource."
+      },
+      "comment": {
+        "en-US": "Use this property when the text provides useful context for this resource."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceasn:dateModified",
+      "multivalue": false,
+      "label": {
+        "en-US": "Date Modified"
+      },
+      "description": {
+        "en-US": "The date on which this resource was most recently modified in some way."
+      },
+      "usageNote": {
+        "en-US": "Values should be a full date, i.e. year, month and day; if the day or month are not known use ceasn:approximateDateModified instead."
+      },
+      "valuetype": [
+        "xsd:dateTime"
+      ]
+    },
+    {
+      "uri": "ceasn:hasChild",
+      "multivalue": true,
+      "label": {
+        "en-US": "Has Child"
+      },
+      "description": {
+        "en-US": "The referenced resource is lower in some arbitrary hierarchy than this resource."
+      },
+      "comment": {
+        "en-US": "This property identifies a child node in the downward path in the chain of resources in a taxon path."
+      },
+      "valuetype": [
+        "ceasn:Competency",
+        "ceterms:AssessmentComponent",
+        "ceterms:BasicComponent",
+        "ceterms:CocurricularComponent",
+        "ceterms:CollectionComponent",
+        "ceterms:CompetencyComponent",
+        "ceterms:CourseComponent",
+        "ceterms:CredentialComponent",
+        "ceterms:ExtracurricularComponent",
+        "ceterms:JobComponent",
+        "ceterms:MultiComponent",
+        "ceterms:Task",
+        "ceterms:WorkExperienceComponent"
+      ]
+    },
+    {
+      "uri": "ceasn:isChildOf",
+      "multivalue": true,
+      "label": {
+        "en-US": "Is Child Of"
+      },
+      "description": {
+        "en-US": "The referenced resource is higher in some arbitrary hierarchy than this resource."
+      },
+      "valuetype": [
+        "ceasn:Competency",
+        "ceterms:AssessmentComponent",
+        "ceterms:BasicComponent",
+        "ceterms:CocurricularComponent",
+        "ceterms:CollectionComponent",
+        "ceterms:CompetencyComponent",
+        "ceterms:CourseComponent",
+        "ceterms:CredentialComponent",
+        "ceterms:ExtracurricularComponent",
+        "ceterms:JobComponent",
+        "ceterms:MultiComponent",
+        "ceterms:Pathway",
+        "ceterms:Task",
+        "ceterms:WorkExperienceComponent"
+      ]
+    },
+    {
+      "uri": "ceasn:knowledgeEmbodied",
+      "multivalue": true,
+      "label": {
+        "en-US": "Knowledge Embodied"
+      },
+      "description": {
+        "en-US": "Body of information embodied either directly or indirectly in this resource."
+      },
+      "valuetype": [
+        "ceasn:Competency"
+      ]
+    },
+    {
+      "uri": "ceasn:listID",
+      "multivalue": false,
+      "label": {
+        "en-US": "List ID"
+      },
+      "description": {
+        "en-US": "An alphanumeric string indicating the relative position of a resource in an ordered list of resources."
+      },
+      "comment": {
+        "en-US": "Examples of such strings include: such as \"A\", \"B\", or \"a\", \"b\", or \"I\", \"II\", or \"1\", \"2\"."
+      },
+      "usageNote": {
+        "en-US": "Punctuation accompanying alphanumeric strings should not be included."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    },
+    {
+      "uri": "ceasn:skillEmbodied",
+      "multivalue": true,
+      "label": {
+        "en-US": "Skill Embodied"
+      },
+      "description": {
+        "en-US": "Ability to apply knowledge and use know-how to complete tasks and solve problems including types or categories of developed proficiency or dexterity in mental operations and physical processes is embodied either directly or indirectly in this resource."
+      },
+      "usageNote": {
+        "en-US": "The skillEmbodied property may reference a defined skill in an ontology such as O*NET or an existing competency defined in a competency framework."
+      },
+      "valuetype": [
+        "ceasn:Competency"
+      ]
+    },
+    {
+      "uri": "ceterms:alternateName",
+      "multivalue": true,
+      "label": {
+        "en-US": "Alternate Name"
+      },
+      "description": {
+        "en-US": "Alias for the entity including acronyms, alpha-numeric notations, and other forms of name abbreviations in common use."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:assertedBy",
+      "multivalue": true,
+      "label": {
+        "en-US": "Asserted By"
+      },
+      "description": {
+        "en-US": "Agent making a statement based on fact or belief."
+      },
+      "valuetype": [
+        "ceterms:CredentialOrganization",
+        "ceterms:Organization",
+        "ceterms:QACredentialOrganization"
+      ]
+    },
+    {
+      "uri": "ceterms:classification",
+      "multivalue": true,
+      "label": {
+        "en-US": "Classification"
+      },
+      "description": {
+        "en-US": "Category or classification of this resource."
+      },
+      "usageNote": {
+        "en-US": "Where a more specific property exists, such as ceterms:naics, ceterms:isicV4, ceterms:credentialType, etc., use that property instead of this one."
+      },
+      "valuetype": [
+        "skos:Concept"
+      ]
+    },
+    {
+      "uri": "ceterms:codedNotation",
+      "multivalue": false,
+      "label": {
+        "en-US": "Coded Notation"
+      },
+      "description": {
+        "en-US": "Set of alpha-numeric symbols as defined by the body responsible for this resource that uniquely identifies this resource and supports its discovery and use."
+      },
+      "comment": {
+        "en-US": "Examples include course codes (e.g., \"ENG101\"), US Standard Occupation Codes (e.g., \"31-9091\"), North American Industry Classification System codes (e.g., \"236117\"), or any other bespoke code used by the provider of the resource to identify it."
+      },
+      "usageNote": {
+        "en-US": "For identifiers that come from a recognized identification scheme use the specific property for that identifier type, such as ceterms:opeID, ceterms:ncesID, ceterms:leiCode, etc., or use ceterms:identifier so that the identification schema can be named."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    },
+    {
+      "uri": "ceterms:ctid",
+      "multivalue": false,
+      "label": {
+        "en-US": "CTID"
+      },
+      "description": {
+        "en-US": "Globally unique Credential Transparency Identifier (CTID) by which the creator, owner or provider of a resource recognizes it in transactions with the external environment (e.g., in verifiable claims involving the resource)."
+      },
+      "comment": {
+        "en-US": "The CTID is the equivalent of a version identifier for the resource. Different versions of a resource are considered distinct expressions and each must be assigned its own CTID. Each version of a resource can have only one CTID assigned. However, a single version of a resource may have distinct identifier values for both the ctid property and the credentialId property. In such a case both identifiers will be recognized by the resource creator/owner/provider in transactions with the external environment."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    },
+    {
+      "uri": "ceterms:description",
+      "multivalue": false,
+      "label": {
+        "en-US": "Description"
+      },
+      "description": {
+        "en-US": "Statement, characterization or account of the entity."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:developmentProcess",
+      "multivalue": true,
+      "label": {
+        "en-US": "Development Process"
+      },
+      "description": {
+        "en-US": "Description of a process by which a resource was created."
+      },
+      "valuetype": [
+        "ceterms:ProcessProfile"
+      ]
+    },
+    {
+      "uri": "ceterms:environmentalHazardType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Environmental Hazard Type"
+      },
+      "description": {
+        "en-US": "Type of condition in the physical work performance environment that entails risk exposures requiring mitigating processes; select from an existing enumeration of such types."
+      },
+      "comment": {
+        "en-US": "Such types may include exposure to bloodborne pathogens, airborne communicable diseases and dangerous chemicals, battlefield conditions, fire fighting, law enforcement, and so on."
+      },
+      "valuetype": [
+        "skos:Concept"
+      ]
+    },
+    {
+      "uri": "ceterms:hasJob",
+      "multivalue": true,
+      "label": {
+        "en-US": "Has Job"
+      },
+      "description": {
+        "en-US": "Job related to this resource."
+      },
+      "valuetype": [
+        "ceterms:Job"
+      ]
+    },
+    {
+      "uri": "ceterms:hasOccupation",
+      "multivalue": true,
+      "label": {
+        "en-US": "Has Occupation"
+      },
+      "description": {
+        "en-US": "Occupation related to this resource."
+      },
+      "valuetype": [
+        "ceterms:Occupation"
+      ]
+    },
+    {
+      "uri": "ceterms:hasRubric",
+      "multivalue": true,
+      "label": {
+        "en-US": "Has Rubric"
+      },
+      "description": {
+        "en-US": "Rubric related to this resource."
+      },
+      "valuetype": [
+        "ceasn:Rubric"
+      ]
+    },
+    {
+      "uri": "ceterms:hasWorkRole",
+      "multivalue": true,
+      "label": {
+        "en-US": "Has Work Role"
+      },
+      "description": {
+        "en-US": "Work Role related to this resource."
+      },
+      "valuetype": [
+        "ceterms:WorkRole"
+      ]
+    },
+    {
+      "uri": "ceterms:identifier",
+      "multivalue": true,
+      "label": {
+        "en-US": "Identifier"
+      },
+      "description": {
+        "en-US": "Alphanumeric token that identifies this resource and information about the token's originating context or scheme."
+      },
+      "usageNote": {
+        "en-US": "Where a specific property for the originating context or scheme exists, such as ceterms:opeID, ceterms:ncesID, ceterms:leiCode, etc., use that property instead of this one. Where the identifier has no nameable originating context or scheme other than that of the resource being identified, ceterms:codedNotation may be used."
+      },
+      "valuetype": [
+        "ceterms:IdentifierValue"
+      ]
+    },
+    {
+      "uri": "ceterms:inCatalog",
+      "multivalue": true,
+      "label": {
+        "en-US": "In Catalog"
+      },
+      "description": {
+        "en-US": "An inventory or listing of resources that includes this resource."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "ceterms:isMemberOf",
+      "multivalue": true,
+      "label": {
+        "en-US": "Is Member Of"
+      },
+      "description": {
+        "en-US": "Collection to which this resource belongs."
+      },
+      "valuetype": [
+        "ceterms:Collection"
+      ]
+    },
+    {
+      "uri": "ceterms:isSimilarTo",
+      "multivalue": true,
+      "label": {
+        "en-US": "Is Similar To"
+      },
+      "description": {
+        "en-US": "Another functionally similar entity."
+      },
+      "comment": {
+        "en-US": "The property is generally applicable in describing the similarity between any two entities."
+      },
+      "valuetype": [
+        "ceasn:CompetencyFramework",
+        "ceasn:Rubric",
+        "ceasn:RubricCriterion",
+        "ceterms:AcademicCertificate",
+        "ceterms:AccreditAction",
+        "ceterms:AdvancedStandingAction",
+        "ceterms:ApprenticeshipCertificate",
+        "ceterms:ApproveAction",
+        "ceterms:AssessmentProfile",
+        "ceterms:AssociateDegree",
+        "ceterms:AssociateOfAppliedArtsDegree",
+        "ceterms:AssociateOfAppliedScienceDegree",
+        "ceterms:AssociateOfArtsDegree",
+        "ceterms:AssociateOfScienceDegree",
+        "ceterms:BachelorDegree",
+        "ceterms:BachelorOfArtsDegree",
+        "ceterms:BachelorOfScienceDegree",
+        "ceterms:Badge",
+        "ceterms:BasicTechnicalCertificate",
+        "ceterms:Certificate",
+        "ceterms:CertificateOfCompletion",
+        "ceterms:CertificateOfParticipation",
+        "ceterms:Certification",
+        "ceterms:Course",
+        "ceterms:Credential",
+        "ceterms:CredentialingAction",
+        "ceterms:CredentialType",
+        "ceterms:CredentialType",
+        "ceterms:Degree",
+        "ceterms:DigitalBadge",
+        "ceterms:Diploma",
+        "ceterms:DoctoralDegree",
+        "ceterms:GeneralEducationDevelopment",
+        "ceterms:GeneralEducationLevel1Certificate",
+        "ceterms:GeneralEducationLevel2Certificate",
+        "ceterms:HigherEducationLevel1Certificate",
+        "ceterms:HigherEducationLevel2Certificate",
+        "ceterms:Industry",
+        "ceterms:Job",
+        "ceterms:JourneymanCertificate",
+        "ceterms:LearningOpportunityProfile",
+        "ceterms:LearningProgram",
+        "ceterms:License",
+        "ceterms:MasterCertificate",
+        "ceterms:MasterDegree",
+        "ceterms:MasterOfArtsDegree",
+        "ceterms:MasterOfScienceDegree",
+        "ceterms:MicroCredential",
+        "ceterms:Occupation",
+        "ceterms:OfferAction",
+        "ceterms:OpenBadge",
+        "ceterms:PostBaccalaureateCertificate",
+        "ceterms:PostMasterCertificate",
+        "ceterms:PreApprenticeshipCertificate",
+        "ceterms:PriorLearningPolicy",
+        "ceterms:ProcessProfile",
+        "ceterms:ProfessionalCertificate",
+        "ceterms:ProfessionalDoctorate",
+        "ceterms:ProficiencyCertificate",
+        "ceterms:QualificationsFramework",
+        "ceterms:QualityAssuranceCredential",
+        "ceterms:RecognizeAction",
+        "ceterms:RegulateAction",
+        "ceterms:RenewAction",
+        "ceterms:ResearchDoctorate",
+        "ceterms:RevokeAction",
+        "ceterms:RightsAction",
+        "ceterms:ScheduledOffering",
+        "ceterms:SecondaryEducationCertificate",
+        "ceterms:SecondarySchoolDiploma",
+        "ceterms:SpecialistDegree",
+        "ceterms:SupportService",
+        "ceterms:Task",
+        "ceterms:TechnicalLevel1Certificate",
+        "ceterms:TechnicalLevel2Certificate",
+        "ceterms:TechnicalLevel3Certificate",
+        "ceterms:TransferAgreement",
+        "ceterms:VerificationServiceProfile",
+        "ceterms:WorkBasedLearningCertificate",
+        "ceterms:WorkRole",
+        "qdata:Metric",
+        "rdfs:Resource",
+        "skos:ConceptScheme",
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "ceterms:lifeCycleStatusType",
+      "multivalue": false,
+      "label": {
+        "en-US": "Life Cycle Status Type"
+      },
+      "description": {
+        "en-US": "Type of state of the resource in terms of its stage in a life cycle; select from an enumeration of such types."
+      },
+      "valuetype": [
+        "ceterms:CredentialAlignmentObject"
+      ],
+      "targetscheme": [
+        "ceterms:LifeCycleStatus"
+      ],
+      "targetschemevalues": [
+        "lifeCycle:Active",
+        "lifeCycle:Ceased",
+        "lifeCycle:Ceasing",
+        "lifeCycle:Developing",
+        "lifeCycle:Suspended",
+        "lifeCycle:TeachOut"
+      ]
+    },
+    {
+      "uri": "ceterms:maintenanceProcess",
+      "multivalue": true,
+      "label": {
+        "en-US": "Maintenance Process"
+      },
+      "description": {
+        "en-US": "Description of a process by which a resource is maintained, including review and updating."
+      },
+      "comment": {
+        "en-US": "Such maintenance does not include renewal of a credential by an individual holder."
+      },
+      "valuetype": [
+        "ceterms:ProcessProfile"
+      ]
+    },
+    {
+      "uri": "ceterms:name",
+      "multivalue": false,
+      "label": {
+        "en-US": "Name"
+      },
+      "description": {
+        "en-US": "Name or title of the resource."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:performanceLevelType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Performance Level Type"
+      },
+      "description": {
+        "en-US": "Type of required or expected human performance level; select from an existing enumeration of such types."
+      },
+      "valuetype": [
+        "skos:Concept"
+      ]
+    },
+    {
+      "uri": "ceterms:physicalCapabilityType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Physical Capability Type"
+      },
+      "description": {
+        "en-US": "Type of physical activity required or expected in performance; select from an existing enumeration of such types."
+      },
+      "comment": {
+        "en-US": "Such types may include fine motor activity, repetitive actions, climbing, kneeling, crawling, lifting heavy objects, and so on."
+      },
+      "valuetype": [
+        "skos:Concept"
+      ]
+    },
+    {
+      "uri": "ceterms:reviewProcess",
+      "multivalue": true,
+      "label": {
+        "en-US": "Review Process"
+      },
+      "description": {
+        "en-US": "Description of a process by which a resource is reviewed."
+      },
+      "valuetype": [
+        "ceterms:ProcessProfile"
+      ]
+    },
+    {
+      "uri": "ceterms:sensoryCapabilityType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Sensory Capability Type"
+      },
+      "description": {
+        "en-US": "Type of required or expected sensory capability; select from an existing enumeration of such types."
+      },
+      "comment": {
+        "en-US": "Such types may include smell, color discrimination, depth perception, and so on."
+      },
+      "valuetype": [
+        "skos:Concept"
+      ]
+    },
+    {
+      "uri": "ceterms:subjectWebpage",
+      "multivalue": false,
+      "label": {
+        "en-US": "Subject Webpage"
+      },
+      "description": {
+        "en-US": "Webpage that describes this entity."
+      },
+      "comment": {
+        "en-US": "The web page being referenced describes the entity. The value of subjectWebpage is an authoritative location for information about the subject but should not be assumed to be a persistent identifier of the subject."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "ceterms:targetCompetency",
+      "multivalue": true,
+      "label": {
+        "en-US": "Target Competency"
+      },
+      "description": {
+        "en-US": "A competency relevant to the resource being described."
+      },
+      "valuetype": [
+        "ceasn:Competency",
+        "ceterms:CredentialAlignmentObject"
+      ]
+    },
+    {
+      "uri": "ceterms:versionCode",
+      "multivalue": true,
+      "label": {
+        "en-US": "Version Code"
+      },
+      "description": {
+        "en-US": "Alphanumeric identifier of the version of the resource that is unique within the organizational context of its owner and which does not need the context of other information in order to be interpreted."
+      },
+      "usageNote": {
+        "en-US": "Intended for simple string and/or numeric version codes or identifiers, such as \"10\" or \"3B.1\" or \"2024 Release\". For version identifiers that need to reference additional information, such as a type of version or framework for versioning, use versionIdentifier."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    },
+    {
+      "uri": "ceterms:versionIdentifier",
+      "multivalue": true,
+      "label": {
+        "en-US": "Version Identifier"
+      },
+      "description": {
+        "en-US": "Alphanumeric identifier of the version of the resource and information about the identifier's originating context or scheme."
+      },
+      "usageNote": {
+        "en-US": "Use versionCode for any local identifier of the version of the resource that come from the organizational context its owner and which do not need the context of other information in order to be interpreted."
+      },
+      "valuetype": [
+        "ceterms:IdentifierValue"
+      ]
+    }
+  ]
+}

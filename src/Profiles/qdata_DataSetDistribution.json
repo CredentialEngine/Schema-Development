@@ -1,0 +1,197 @@
+{
+  "classes": [
+    {
+      "uri": "qdata:DataSetDistribution",
+      "required": [
+        "ceterms:description"
+      ],
+      "recommendedbenchmark": [
+        "ceasn:license",
+        "ceasn:rights",
+        "ceterms:alternateName",
+        "ceterms:dateEffective",
+        "ceterms:source"
+      ],
+      "optional": [
+        "ceterms:approximateDateEffective",
+        "ceterms:approximateExpirationDate",
+        "ceterms:name",
+        "qdata:conformsTo",
+        "qdata:mediaType"
+      ],
+      "label": {
+        "en-US": "Data Set Distribution"
+      },
+      "description": {
+        "en-US": "A specific representation of a dataset."
+      },
+      "propertySets": []
+    }
+  ],
+  "properties": [
+    {
+      "uri": "ceasn:license",
+      "multivalue": false,
+      "label": {
+        "en-US": "License"
+      },
+      "description": {
+        "en-US": "A legal document giving official permission to do something with this resource."
+      },
+      "comment": {
+        "en-US": "Value must be the URI to a license document (e.g., Creative Commons license or bespoke license)."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "ceasn:rights",
+      "multivalue": false,
+      "label": {
+        "en-US": "Rights"
+      },
+      "description": {
+        "en-US": "Information about rights held in and over this resource."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:alternateName",
+      "multivalue": true,
+      "label": {
+        "en-US": "Alternate Name"
+      },
+      "description": {
+        "en-US": "Alias for the entity including acronyms, alpha-numeric notations, and other forms of name abbreviations in common use."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:approximateDateEffective",
+      "multivalue": false,
+      "label": {
+        "en-US": "Approximate Date Effective"
+      },
+      "description": {
+        "en-US": "Approximate date after which this resource is applicable."
+      },
+      "comment": {
+        "en-US": "The value should be in ISO 8601 date format; specifically YYYY or YYY-MM."
+      },
+      "usageNote": {
+        "en-US": "Values may be just a year (e.g. 2026) or a year and a month (e.g. (2026-05).  If the full date, i.e. year, month and day, are known use ceterms:dateEffective."
+      },
+      "valuetype": [
+        "schema:Date"
+      ]
+    },
+    {
+      "uri": "ceterms:approximateExpirationDate",
+      "multivalue": false,
+      "label": {
+        "en-US": "Approximate Expiration Date"
+      },
+      "description": {
+        "en-US": "Approximate date beyond which the resource is no longer offered or available."
+      },
+      "comment": {
+        "en-US": "The value should be in ISO 8601 date format; specifically YYYY or YYY-MM."
+      },
+      "usageNote": {
+        "en-US": "Values may be just a year (e.g. 2026) or a year and a month (e.g. (2026-05).  If the full date, i.e. year, month and day, are known use ceterms:expirationDate."
+      },
+      "valuetype": [
+        "schema:Date"
+      ]
+    },
+    {
+      "uri": "ceterms:dateEffective",
+      "multivalue": false,
+      "label": {
+        "en-US": "Date Effective"
+      },
+      "description": {
+        "en-US": "Date after which this resource is applicable."
+      },
+      "usageNote": {
+        "en-US": "Values should be a full date, i.e. year, month and day; if the day or month are not known use ceterms:approximateDateEffective instead."
+      },
+      "valuetype": [
+        "xsd:date"
+      ]
+    },
+    {
+      "uri": "ceterms:description",
+      "multivalue": false,
+      "label": {
+        "en-US": "Description"
+      },
+      "description": {
+        "en-US": "Statement, characterization or account of the entity."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:name",
+      "multivalue": false,
+      "label": {
+        "en-US": "Name"
+      },
+      "description": {
+        "en-US": "Name or title of the resource."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:source",
+      "multivalue": false,
+      "label": {
+        "en-US": "Source URL"
+      },
+      "description": {
+        "en-US": "Authoritative source of an entity's information."
+      },
+      "comment": {
+        "en-US": "Citation or description of an authoritative source from which information or description has been derived."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "qdata:conformsTo",
+      "multivalue": true,
+      "label": {
+        "en-US": "Conforms To"
+      },
+      "description": {
+        "en-US": "An established standard to which the described resource conforms."
+      },
+      "valuetype": [
+        "dct:Standard"
+      ]
+    },
+    {
+      "uri": "qdata:mediaType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Media Type"
+      },
+      "description": {
+        "en-US": "A file format or physical medium."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    }
+  ]
+}

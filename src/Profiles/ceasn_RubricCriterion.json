@@ -1,0 +1,179 @@
+{
+  "classes": [
+    {
+      "uri": "ceasn:RubricCriterion",
+      "required": [
+        "ceterms:ctid",
+        "ceasn:name",
+        "ceasn:description",
+        "ceasn:codedNotation"
+      ],
+      "recommendedbenchmark": [
+        "ceasn:hasCriterionLevel"
+      ],
+      "optional": [
+        "asn:hasProgressionLevel",
+        "ceasn:hasCriterionCategory",
+        "ceasn:listID",
+        "ceasn:weight"
+      ],
+      "label": {
+        "en-US": "Rubric Criterion"
+      },
+      "description": {
+        "en-US": "Resource providing explicit criteria for ensuring specific and measurable evaluation."
+      },
+      "propertySets": [
+        {
+          "importance": "constraintType:RequiresProperty",
+          "propertyURIs": [
+            "ceasn:name",
+            "ceasn:description",
+            "ceasn:codedNotation"
+          ],
+          "appliesInContext": [],
+          "label": {
+            "en-US": "Name, Description, and/or Coded Notation"
+          },
+          "description": {
+            "en-US": "At least one of these properties is required."
+          }
+        }
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "uri": "asn:hasProgressionLevel",
+      "multivalue": true,
+      "label": {
+        "en-US": "Has Progression Level"
+      },
+      "description": {
+        "en-US": "Reference to a specific point in a progression model."
+      },
+      "valuetype": [
+        "asn:ProgressionLevel"
+      ]
+    },
+    {
+      "uri": "ceasn:codedNotation",
+      "multivalue": false,
+      "label": {
+        "en-US": "Coded Notation"
+      },
+      "description": {
+        "en-US": "An alphanumeric notation or ID code as defined by the promulgating body to identify this resource."
+      },
+      "comment": {
+        "en-US": "This property should be used only for codes created by the promulgating body. For alternative competency notations in common use in the community of practice, but not endorsed by the promulgating body, the altCodedNotation property can be used (sparingly on clear evidence of common use and need)."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    },
+    {
+      "uri": "ceasn:description",
+      "multivalue": false,
+      "label": {
+        "en-US": "Description"
+      },
+      "description": {
+        "en-US": "A short description of this resource."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceasn:hasCriterionCategory",
+      "multivalue": true,
+      "label": {
+        "en-US": "Has Criterion Category"
+      },
+      "description": {
+        "en-US": "Indicates a Concept for clustering logical sets of Rubric Criteria."
+      },
+      "valuetype": [
+        "skos:Concept"
+      ]
+    },
+    {
+      "uri": "ceasn:hasCriterionLevel",
+      "multivalue": true,
+      "label": {
+        "en-US": "Has Criterion Level"
+      },
+      "description": {
+        "en-US": "Criterion Level for this resource."
+      },
+      "valuetype": [
+        "ceasn:CriterionLevel"
+      ]
+    },
+    {
+      "uri": "ceasn:listID",
+      "multivalue": false,
+      "label": {
+        "en-US": "List ID"
+      },
+      "description": {
+        "en-US": "An alphanumeric string indicating the relative position of a resource in an ordered list of resources."
+      },
+      "comment": {
+        "en-US": "Examples of such strings include: such as \"A\", \"B\", or \"a\", \"b\", or \"I\", \"II\", or \"1\", \"2\"."
+      },
+      "usageNote": {
+        "en-US": "Punctuation accompanying alphanumeric strings should not be included."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    },
+    {
+      "uri": "ceasn:name",
+      "multivalue": false,
+      "label": {
+        "en-US": "Name"
+      },
+      "description": {
+        "en-US": "The name or title of this resource."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceasn:weight",
+      "multivalue": false,
+      "label": {
+        "en-US": "Weight"
+      },
+      "description": {
+        "en-US": "An asserted measurement of the weight, degree, percent, or strength of a recommendation, requirement, or comparison."
+      },
+      "comment": {
+        "en-US": "Best practice is to assign a decimal value weight between 0 and 1 that indicates the strength of the assertion, with 0 being weakest and 1 being strongest."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "ceterms:ctid",
+      "multivalue": false,
+      "label": {
+        "en-US": "CTID"
+      },
+      "description": {
+        "en-US": "Globally unique Credential Transparency Identifier (CTID) by which the creator, owner or provider of a resource recognizes it in transactions with the external environment (e.g., in verifiable claims involving the resource)."
+      },
+      "comment": {
+        "en-US": "The CTID is the equivalent of a version identifier for the resource. Different versions of a resource are considered distinct expressions and each must be assigned its own CTID. Each version of a resource can have only one CTID assigned. However, a single version of a resource may have distinct identifier values for both the ctid property and the credentialId property. In such a case both identifiers will be recognized by the resource creator/owner/provider in transactions with the external environment."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    }
+  ]
+}

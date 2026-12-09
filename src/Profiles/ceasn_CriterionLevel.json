@@ -1,0 +1,147 @@
+{
+  "classes": [
+    {
+      "uri": "ceasn:CriterionLevel",
+      "required": [
+        "ceasn:benchmarkLabel",
+        "ceasn:benchmarkText"
+      ],
+      "recommendedbenchmark": [
+        "ceasn:hasCriterionLevel"
+      ],
+      "optional": [
+        "asn:hasProgressionLevel",
+        "ceasn:codedNotation",
+        "ceasn:feedback",
+        "ceasn:listID"
+      ],
+      "label": {
+        "en-US": "Criterion Level"
+      },
+      "description": {
+        "en-US": "An individual component or specific element within a criterion that defines a particular aspect or standard for evaluation."
+      },
+      "propertySets": [
+        {
+          "importance": "constraintType:RequiresProperty",
+          "propertyURIs": [
+            "ceasn:benchmarkLabel",
+            "ceasn:benchmarkText"
+          ],
+          "appliesInContext": [],
+          "label": {
+            "en-US": "Benchmark Label and/or Text"
+          },
+          "description": {
+            "en-US": "At least one of these properties is required."
+          }
+        }
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "uri": "asn:hasProgressionLevel",
+      "multivalue": true,
+      "label": {
+        "en-US": "Has Progression Level"
+      },
+      "description": {
+        "en-US": "Reference to a specific point in a progression model."
+      },
+      "valuetype": [
+        "asn:ProgressionLevel"
+      ]
+    },
+    {
+      "uri": "ceasn:benchmarkLabel",
+      "multivalue": true,
+      "label": {
+        "en-US": "Benchmark Label"
+      },
+      "description": {
+        "en-US": "Label for the level achieved as defined by the Rubric Criterion."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceasn:benchmarkText",
+      "multivalue": true,
+      "label": {
+        "en-US": "Benchmark Text"
+      },
+      "description": {
+        "en-US": "Description of the level achieved as defined by the Rubric Criterion."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceasn:codedNotation",
+      "multivalue": false,
+      "label": {
+        "en-US": "Coded Notation"
+      },
+      "description": {
+        "en-US": "An alphanumeric notation or ID code as defined by the promulgating body to identify this resource."
+      },
+      "comment": {
+        "en-US": "This property should be used only for codes created by the promulgating body. For alternative competency notations in common use in the community of practice, but not endorsed by the promulgating body, the altCodedNotation property can be used (sparingly on clear evidence of common use and need)."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    },
+    {
+      "uri": "ceasn:feedback",
+      "multivalue": true,
+      "label": {
+        "en-US": "Feedback"
+      },
+      "description": {
+        "en-US": "Predefined feedback text for the benefit of the subject being evaluated."
+      },
+      "comment": {
+        "en-US": "This may include guidance and suggestions for improvement or development."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceasn:hasCriterionLevel",
+      "multivalue": true,
+      "label": {
+        "en-US": "Has Criterion Level"
+      },
+      "description": {
+        "en-US": "Criterion Level for this resource."
+      },
+      "valuetype": [
+        "ceasn:CriterionLevel"
+      ]
+    },
+    {
+      "uri": "ceasn:listID",
+      "multivalue": false,
+      "label": {
+        "en-US": "List ID"
+      },
+      "description": {
+        "en-US": "An alphanumeric string indicating the relative position of a resource in an ordered list of resources."
+      },
+      "comment": {
+        "en-US": "Examples of such strings include: such as \"A\", \"B\", or \"a\", \"b\", or \"I\", \"II\", or \"1\", \"2\"."
+      },
+      "usageNote": {
+        "en-US": "Punctuation accompanying alphanumeric strings should not be included."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    }
+  ]
+}

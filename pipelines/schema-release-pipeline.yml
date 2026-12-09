@@ -103,6 +103,15 @@ stages:
         archiveFile: '$(Build.ArtifactStagingDirectory)/schema/Schema.$(VersionNumber).zip'
         replaceExistingArchive: true
 
+    - task: ArchiveFiles@2
+      displayName: 'Package Profiles.zip'
+      inputs:
+        rootFolderOrFile: '$(Build.SourcesDirectory)/src/Profiles'
+        includeRootFolder: false
+        archiveType: zip
+        archiveFile: '$(Build.ArtifactStagingDirectory)/schema/Profiles.$(VersionNumber).zip'
+        replaceExistingArchive: true
+
     - task: PowerShell@2
       displayName: 'Write schema package metadata'
       inputs:
@@ -272,6 +281,15 @@ stages:
         archiveFile: '$(Build.ArtifactStagingDirectory)/release-assets/Schema.$(VersionNumber).zip'
         replaceExistingArchive: true
 
+    - task: ArchiveFiles@2
+      displayName: 'Package Profiles.zip'
+      inputs:
+        rootFolderOrFile: '$(Build.SourcesDirectory)/src/Profiles'
+        includeRootFolder: false
+        archiveType: zip
+        archiveFile: '$(Build.ArtifactStagingDirectory)/release-assets/Profiles.$(VersionNumber).zip'
+        replaceExistingArchive: true
+
     - task: PowerShell@2
       displayName: 'Stage release assets'
       inputs:
@@ -292,9 +310,10 @@ stages:
           Copy-Item $sdkPackage.FullName $sdkReleasePackage -Force
 
           $schemaZip = Join-Path $releaseDirectory "Schema.$(VersionNumber).zip"
+          $profilesZip = Join-Path $releaseDirectory "Profiles.$(VersionNumber).zip"
           $cliZip = Join-Path $releaseDirectory "Schema.CLI.$(VersionNumber).zip"
 
-          foreach ($asset in @($schemaZip, $cliZip, $sdkReleasePackage)) {
+          foreach ($asset in @($schemaZip, $profilesZip, $cliZip, $sdkReleasePackage)) {
             if (-not (Test-Path $asset)) {
               throw "Release asset was not found: $asset"
             }
@@ -319,6 +338,7 @@ stages:
           $releaseDirectory = "$(Build.ArtifactStagingDirectory)/release-assets"
 
           $schemaZip = Join-Path $releaseDirectory "Schema.$(VersionNumber).zip"
+          $profilesZip = Join-Path $releaseDirectory "Profiles.$(VersionNumber).zip"
           $cliZip = Join-Path $releaseDirectory "Schema.CLI.$(VersionNumber).zip"
           $sdkPackage = Get-ChildItem "$releaseDirectory/*.nupkg" |
             Where-Object { $_.Name -notlike "*.symbols.nupkg" } |
@@ -326,6 +346,10 @@ stages:
 
           if (-not (Test-Path $schemaZip)) {
             throw "Missing GitHub release asset: $schemaZip"
+          }
+
+          if (-not (Test-Path $profilesZip)) {
+            throw "Missing GitHub release asset: $profilesZip"
           }
 
           if (-not (Test-Path $cliZip)) {
@@ -337,6 +361,7 @@ stages:
           }
 
           Write-Host "Schema asset: $schemaZip"
+          Write-Host "Profiles asset: $profilesZip"
           Write-Host "CLI asset: $cliZip"
           Write-Host "SDK asset: $($sdkPackage.FullName)"
 
@@ -374,10 +399,12 @@ stages:
 
           Assets:
           - Schema.$(VersionNumber).zip - complete src/Schema tree
+          - Profiles.$(VersionNumber).zip - registry profiles from src/Profiles, one JSON file per class
           - Schema.CLI.$(VersionNumber).zip - signed Schema CLI publish output
           - Schema.SDK - Schema SDK NuGet package
         assets: |
           $(Build.ArtifactStagingDirectory)/release-assets/Schema.$(VersionNumber).zip
+          $(Build.ArtifactStagingDirectory)/release-assets/Profiles.$(VersionNumber).zip
           $(Build.ArtifactStagingDirectory)/release-assets/Schema.CLI.$(VersionNumber).zip
           $(Build.ArtifactStagingDirectory)/release-assets/*.nupkg
         isDraft: false

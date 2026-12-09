@@ -31,6 +31,10 @@
 			<TargetPath>Schema/%(RecursiveDir)%(Filename)%(Extension)</TargetPath>
 			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
 		</None>
+		<None Include="../Profiles/**/*">
+			<TargetPath>Profiles/%(RecursiveDir)%(Filename)%(Extension)</TargetPath>
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
         <None Update="schema_shape.ttl">
             <CopyToOutputDirectory>Always</CopyToOutputDirectory>
         </None>

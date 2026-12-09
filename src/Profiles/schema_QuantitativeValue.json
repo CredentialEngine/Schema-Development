@@ -1,0 +1,121 @@
+{
+  "classes": [
+    {
+      "uri": "schema:QuantitativeValue",
+      "required": [],
+      "recommendedbenchmark": [
+        "schema:description",
+        "schema:maxValue",
+        "schema:minValue",
+        "schema:unitText",
+        "schema:value"
+      ],
+      "optional": [
+        "qdata:percentage"
+      ],
+      "label": {
+        "en-US": "Quantitative Value"
+      },
+      "description": {
+        "en-US": "A point value or interval for product characteristics and other purposes."
+      },
+      "usageNote": {
+        "en-US": "Use in CTDL to describe quantitative values such as minimum and maximum credits or credit hours, etc."
+      },
+      "propertySets": []
+    }
+  ],
+  "properties": [
+    {
+      "uri": "qdata:percentage",
+      "multivalue": true,
+      "label": {
+        "en-US": "Percentage"
+      },
+      "description": {
+        "en-US": "Quotient of two values of the data set, expressed as a percentage."
+      },
+      "usageNote": {
+        "en-US": "Best practice is to treat the value of this property as a verbatim percentage; for example, a value of 1.5 should be interpreted as 1.5%"
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "schema:description",
+      "multivalue": true,
+      "label": {
+        "en-US": "Description"
+      },
+      "description": {
+        "en-US": "A description of the item."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "schema:maxValue",
+      "multivalue": true,
+      "label": {
+        "en-US": "Maximum Value"
+      },
+      "description": {
+        "en-US": "The upper value of some characteristic or property."
+      },
+      "usageNote": {
+        "en-US": "In CTDL: for single values, use schema:value; for ranges, use schema:minValue and schema:maxValue."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "schema:minValue",
+      "multivalue": true,
+      "label": {
+        "en-US": "Minimum Value"
+      },
+      "description": {
+        "en-US": "The lower value of some characteristic or property."
+      },
+      "usageNote": {
+        "en-US": "In CTDL: for single values, use schema:value; for ranges, use schema:minValue and schema:maxValue."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "schema:unitText",
+      "multivalue": true,
+      "label": {
+        "en-US": "Unit Text"
+      },
+      "description": {
+        "en-US": "A string or text indicating the unit of measurement."
+      },
+      "valuetype": [
+        "ceterms:CredentialAlignmentObject",
+        "skos:Concept"
+      ]
+    },
+    {
+      "uri": "schema:value",
+      "multivalue": true,
+      "label": {
+        "en-US": "Value"
+      },
+      "description": {
+        "en-US": "The value of the property value node."
+      },
+      "usageNote": {
+        "en-US": "In CTDL: for single values, use schema:value; for ranges, use schema:minValue and schema:maxValue."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    }
+  ]
+}
