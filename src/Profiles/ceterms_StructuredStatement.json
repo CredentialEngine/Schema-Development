@@ -1,0 +1,180 @@
+{
+  "classes": [
+    {
+      "uri": "ceterms:StructuredStatement",
+      "required": [],
+      "recommendedbenchmark": [],
+      "optional": [
+        "ceasn:listID",
+        "ceterms:associatedDate",
+        "ceterms:codedNotation",
+        "ceterms:description",
+        "ceterms:name",
+        "ceterms:statementText",
+        "ceterms:statementType",
+        "ceterms:subjectWebpage"
+      ],
+      "label": {
+        "en-US": "Structured Statement"
+      },
+      "description": {
+        "en-US": "A statement provided verbatim or by reference, with additional context such as type, source, or citation."
+      },
+      "usageNote": {
+        "en-US": "Do not use a StructureStatement if a property such as ceterms:description is adequate. When using ceterms:StructuredStatement use ceterms:statementText for the text in a document. Use ceterms:description and ceterms:subjectWebpage when a link is needed to the text in a document. The link should be directly to the relevant section of the document."
+      },
+      "propertySets": []
+    }
+  ],
+  "properties": [
+    {
+      "uri": "ceasn:listID",
+      "multivalue": false,
+      "label": {
+        "en-US": "List ID"
+      },
+      "description": {
+        "en-US": "An alphanumeric string indicating the relative position of a resource in an ordered list of resources."
+      },
+      "comment": {
+        "en-US": "Examples of such strings include: such as \"A\", \"B\", or \"a\", \"b\", or \"I\", \"II\", or \"1\", \"2\"."
+      },
+      "usageNote": {
+        "en-US": "Punctuation accompanying alphanumeric strings should not be included."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    },
+    {
+      "uri": "ceterms:associatedDate",
+      "multivalue": true,
+      "label": {
+        "en-US": "Associated Date"
+      },
+      "description": {
+        "en-US": "Statement of a date made as part of a StructuredStatement, the meaning of which is indicated by the statementType property."
+      },
+      "valuetype": [
+        "xsd:date"
+      ]
+    },
+    {
+      "uri": "ceterms:codedNotation",
+      "multivalue": false,
+      "label": {
+        "en-US": "Coded Notation"
+      },
+      "description": {
+        "en-US": "Set of alpha-numeric symbols as defined by the body responsible for this resource that uniquely identifies this resource and supports its discovery and use."
+      },
+      "comment": {
+        "en-US": "Examples include course codes (e.g., \"ENG101\"), US Standard Occupation Codes (e.g., \"31-9091\"), North American Industry Classification System codes (e.g., \"236117\"), or any other bespoke code used by the provider of the resource to identify it."
+      },
+      "usageNote": {
+        "en-US": "For identifiers that come from a recognized identification scheme use the specific property for that identifier type, such as ceterms:opeID, ceterms:ncesID, ceterms:leiCode, etc., or use ceterms:identifier so that the identification schema can be named."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    },
+    {
+      "uri": "ceterms:description",
+      "multivalue": false,
+      "label": {
+        "en-US": "Description"
+      },
+      "description": {
+        "en-US": "Statement, characterization or account of the entity."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:name",
+      "multivalue": false,
+      "label": {
+        "en-US": "Name"
+      },
+      "description": {
+        "en-US": "Name or title of the resource."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:statementText",
+      "multivalue": true,
+      "label": {
+        "en-US": "Statement Text"
+      },
+      "description": {
+        "en-US": "Verbatim unformatted text of a statement, typically one made in a larger document."
+      },
+      "usageNote": {
+        "en-US": "Use ceterms:description if the data provided is a summary of the content, e.g. when linking to the statement."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:statementType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Statement Type"
+      },
+      "description": {
+        "en-US": "Indicates the topic or nature of the statement within the context of the document being represented."
+      },
+      "usageNote": {
+        "en-US": "Best practice is to draw from an existing concept scheme such as ceterms:StatementCategory, which may be supplemented by more precise terms from a locally defined concept scheme if required."
+      },
+      "valuetype": [
+        "skos:Concept"
+      ],
+      "targetscheme": [
+        "ceterms:StatementCategory"
+      ],
+      "targetschemevalues": [
+        "statementCat:DevelopmentRelated",
+        "statementCat:EquivalencyRequestRelated",
+        "statementCat:Guarantee",
+        "statementCat:LearningRecognitionEvidenceRelated",
+        "statementCat:LearningRecognitionMethodRelated",
+        "statementCat:LearningRecognitionOutcomeRelated",
+        "statementCat:LearningRecognitionRequestRelated",
+        "statementCat:LearningRecognitionSourceRelated",
+        "statementCat:Limitation",
+        "statementCat:MarketingRelated",
+        "statementCat:MetricRelated",
+        "statementCat:MutualObligation",
+        "statementCat:NoticePeriod",
+        "statementCat:Obligation",
+        "statementCat:Overview",
+        "statementCat:Purpose",
+        "statementCat:ReceiverObligation",
+        "statementCat:SenderObligation",
+        "statementCat:TerminationTerms"
+      ]
+    },
+    {
+      "uri": "ceterms:subjectWebpage",
+      "multivalue": false,
+      "label": {
+        "en-US": "Subject Webpage"
+      },
+      "description": {
+        "en-US": "Webpage that describes this entity."
+      },
+      "comment": {
+        "en-US": "The web page being referenced describes the entity. The value of subjectWebpage is an authoritative location for information about the subject but should not be assumed to be a persistent identifier of the subject."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    }
+  ]
+}

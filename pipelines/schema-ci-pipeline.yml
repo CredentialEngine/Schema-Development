@@ -103,6 +103,15 @@ stages:
         archiveFile: '$(Build.ArtifactStagingDirectory)/schema/Schema.$(VersionNumber).zip'
         replaceExistingArchive: true
 
+    - task: ArchiveFiles@2
+      displayName: 'Package Profiles.zip'
+      inputs:
+        rootFolderOrFile: '$(Build.SourcesDirectory)/src/Profiles'
+        includeRootFolder: false
+        archiveType: zip
+        archiveFile: '$(Build.ArtifactStagingDirectory)/schema/Profiles.$(VersionNumber).zip'
+        replaceExistingArchive: true
+
     - task: PowerShell@2
       displayName: 'Write schema package metadata'
       inputs:

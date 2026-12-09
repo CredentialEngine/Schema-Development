@@ -1,0 +1,146 @@
+{
+  "classes": [
+    {
+      "uri": "ceterms:ComponentCondition",
+      "required": [
+        "ceterms:name",
+        "ceterms:requiredNumber",
+        "ceterms:targetComponent"
+      ],
+      "recommendedbenchmark": [],
+      "optional": [
+        "ceterms:alternateName",
+        "ceterms:description",
+        "ceterms:hasCondition",
+        "ceterms:hasConstraint",
+        "ceterms:requiredConstraints"
+      ],
+      "label": {
+        "en-US": "Component Condition"
+      },
+      "description": {
+        "en-US": "Resource that describes what must be done to complete a PathwayComponent, or part thereof, as determined by the issuer of the Pathway."
+      },
+      "comment": {
+        "en-US": "A ComponentCondition references a single RuleSet defining appropriate values fulfilling the condition."
+      },
+      "propertySets": []
+    }
+  ],
+  "properties": [
+    {
+      "uri": "ceterms:alternateName",
+      "multivalue": true,
+      "label": {
+        "en-US": "Alternate Name"
+      },
+      "description": {
+        "en-US": "Alias for the entity including acronyms, alpha-numeric notations, and other forms of name abbreviations in common use."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:description",
+      "multivalue": false,
+      "label": {
+        "en-US": "Description"
+      },
+      "description": {
+        "en-US": "Statement, characterization or account of the entity."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:hasCondition",
+      "multivalue": true,
+      "label": {
+        "en-US": "Has Condition"
+      },
+      "description": {
+        "en-US": "Resource referenced defines a condition by which this resource is satisfied in full or in part."
+      },
+      "valuetype": [
+        "ceterms:ComponentCondition"
+      ]
+    },
+    {
+      "uri": "ceterms:hasConstraint",
+      "multivalue": true,
+      "label": {
+        "en-US": "Has Constraint"
+      },
+      "description": {
+        "en-US": "Referenced resource defines a single constraint."
+      },
+      "valuetype": [
+        "ceterms:Constraint"
+      ]
+    },
+    {
+      "uri": "ceterms:name",
+      "multivalue": false,
+      "label": {
+        "en-US": "Name"
+      },
+      "description": {
+        "en-US": "Name or title of the resource."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:requiredConstraints",
+      "multivalue": true,
+      "label": {
+        "en-US": "Required Constraints"
+      },
+      "description": {
+        "en-US": "Number of hasConstraint objects that must be fulfilled in order to satisfy the ComponentCondition."
+      },
+      "valuetype": [
+        "xsd:integer"
+      ]
+    },
+    {
+      "uri": "ceterms:requiredNumber",
+      "multivalue": false,
+      "label": {
+        "en-US": "Required Number"
+      },
+      "description": {
+        "en-US": "Number of targetComponent or hasCondition objects that must be fulfilled in order to satisfy the ComponentCondition; or, the number of alternativeCondition objects that are required to fulfil the parent ConditionProfile."
+      },
+      "valuetype": [
+        "xsd:integer"
+      ]
+    },
+    {
+      "uri": "ceterms:targetComponent",
+      "multivalue": true,
+      "label": {
+        "en-US": "Target Component"
+      },
+      "description": {
+        "en-US": "Candidate PathwayComponent for the ComponentCondition."
+      },
+      "valuetype": [
+        "ceterms:AssessmentComponent",
+        "ceterms:BasicComponent",
+        "ceterms:CocurricularComponent",
+        "ceterms:CollectionComponent",
+        "ceterms:CompetencyComponent",
+        "ceterms:CourseComponent",
+        "ceterms:CredentialComponent",
+        "ceterms:ExtracurricularComponent",
+        "ceterms:JobComponent",
+        "ceterms:MultiComponent",
+        "ceterms:WorkExperienceComponent"
+      ]
+    }
+  ]
+}

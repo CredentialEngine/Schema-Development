@@ -1,0 +1,394 @@
+{
+  "classes": [
+    {
+      "uri": "qdata:Observation",
+      "required": [
+        "schema:value",
+        "schema:minValue",
+        "schema:maxValue",
+        "qdata:percentage",
+        "qdata:minPercentage",
+        "qdata:maxPercentage"
+      ],
+      "recommendedbenchmark": [],
+      "optional": [
+        "ceasn:comment",
+        "qdata:atPoint",
+        "qdata:dataWithholdingType",
+        "qdata:isObservationOf",
+        "qdata:mean",
+        "qdata:median",
+        "qdata:observedCategory",
+        "qdata:percentile10",
+        "qdata:percentile25",
+        "qdata:percentile75",
+        "qdata:percentile90",
+        "qdata:sizeOfData",
+        "qdata:sizeOfNoData",
+        "qdata:sizeOfPopulation",
+        "qdata:standardDeviation",
+        "schema:currency"
+      ],
+      "label": {
+        "en-US": "Observation"
+      },
+      "description": {
+        "en-US": "Numeric value or category observed for a metric."
+      },
+      "comment": {
+        "en-US": "Fixed values for relevant independent variables may be indicated as points in a qdata:Dimension using the qdata:atPoint property. The value(s) observed for the dependent variable may be provided using several properties depending on the nature of the observation."
+      },
+      "propertySets": [
+        {
+          "importance": "constraintType:RequiresProperty",
+          "propertyURIs": [
+            "schema:value",
+            "schema:minValue",
+            "schema:maxValue",
+            "qdata:percentage",
+            "qdata:minPercentage",
+            "qdata:maxPercentage"
+          ],
+          "appliesInContext": [],
+          "label": {
+            "en-US": "Requires data"
+          },
+          "description": {
+            "en-US": "Requires some form of data."
+          }
+        }
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "uri": "ceasn:comment",
+      "multivalue": false,
+      "label": {
+        "en-US": "Comment"
+      },
+      "description": {
+        "en-US": "Supplemental text provided by the promulgating body that clarifies the nature, scope or use of this resource."
+      },
+      "comment": {
+        "en-US": "Use this property when the text provides useful context for this resource."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "qdata:atPoint",
+      "multivalue": true,
+      "label": {
+        "en-US": "At Point"
+      },
+      "description": {
+        "en-US": "A point in a Dimension that represents a resource or factor relevant to this Observation."
+      },
+      "valuetype": [
+        "rdfs:Resource"
+      ]
+    },
+    {
+      "uri": "qdata:dataWithholdingType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Data Withholding Type"
+      },
+      "description": {
+        "en-US": "Type of suppression, masking, or other modification made to the data to protect the identities of its subjects."
+      },
+      "valuetype": [
+        "skos:Concept"
+      ],
+      "targetscheme": [
+        "qdata:DataWithholdingCategory"
+      ],
+      "targetschemevalues": [
+        "dataWithholding:DataMasked",
+        "dataWithholding:DataSuppressed"
+      ]
+    },
+    {
+      "uri": "qdata:isObservationOf",
+      "multivalue": true,
+      "label": {
+        "en-US": "Is Observation Of"
+      },
+      "description": {
+        "en-US": "Indicates the metric used for this Observation."
+      },
+      "valuetype": [
+        "qdata:Metric"
+      ]
+    },
+    {
+      "uri": "qdata:maxPercentage",
+      "multivalue": false,
+      "label": {
+        "en-US": "Max Percentage"
+      },
+      "description": {
+        "en-US": "The upper percentage of some characteristic or property."
+      },
+      "usageNote": {
+        "en-US": "Best practice is to treat the value of this property as a verbatim percentage; for example, a value of 1.5 should be interpreted as 1.5%"
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "qdata:mean",
+      "multivalue": false,
+      "label": {
+        "en-US": "Mean"
+      },
+      "description": {
+        "en-US": "Mean value."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "qdata:median",
+      "multivalue": false,
+      "label": {
+        "en-US": "Median"
+      },
+      "description": {
+        "en-US": "Median value."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "qdata:minPercentage",
+      "multivalue": false,
+      "label": {
+        "en-US": "Min Percentage"
+      },
+      "description": {
+        "en-US": "The lower percentage of some characteristic or property."
+      },
+      "usageNote": {
+        "en-US": "Best practice is to treat the value of this property as a verbatim percentage; for example, a value of 1.5 should be interpreted as 1.5%"
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "qdata:observedCategory",
+      "multivalue": true,
+      "label": {
+        "en-US": "Observed Category"
+      },
+      "description": {
+        "en-US": "Indicates the entity identified through an observation as meeting the metric criteria."
+      },
+      "comment": {
+        "en-US": "Used when the metric involves observation of categoric data, for example indicating an observation of which Industry or Occupation is the most common destination after completing study."
+      },
+      "valuetype": [
+        "rdfs:Resource"
+      ]
+    },
+    {
+      "uri": "qdata:percentage",
+      "multivalue": false,
+      "label": {
+        "en-US": "Percentage"
+      },
+      "description": {
+        "en-US": "Quotient of two values of the data set, expressed as a percentage."
+      },
+      "usageNote": {
+        "en-US": "Best practice is to treat the value of this property as a verbatim percentage; for example, a value of 1.5 should be interpreted as 1.5%"
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "qdata:percentile10",
+      "multivalue": false,
+      "label": {
+        "en-US": "Percentile 10"
+      },
+      "description": {
+        "en-US": "10th percentile value."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "qdata:percentile25",
+      "multivalue": false,
+      "label": {
+        "en-US": "Percentile 25"
+      },
+      "description": {
+        "en-US": "25th percentile value."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "qdata:percentile75",
+      "multivalue": false,
+      "label": {
+        "en-US": "Percentile 75"
+      },
+      "description": {
+        "en-US": "75th percentile value."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "qdata:percentile90",
+      "multivalue": false,
+      "label": {
+        "en-US": "Percentile 90"
+      },
+      "description": {
+        "en-US": "90th percentile value."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "qdata:sizeOfData",
+      "multivalue": false,
+      "label": {
+        "en-US": "Size of Data"
+      },
+      "description": {
+        "en-US": "Number of subjects from the population for which data was obtained to calculate the observed value."
+      },
+      "usageNote": {
+        "en-US": "For the number of subjects in the sample for which no data was available use sizeOfNoData, and for the total number of subjects available use sizeOfPopulation."
+      },
+      "valuetype": [
+        "qdata:integer"
+      ]
+    },
+    {
+      "uri": "qdata:sizeOfNoData",
+      "multivalue": false,
+      "label": {
+        "en-US": "Size of No Data"
+      },
+      "description": {
+        "en-US": "Number of subjects in the sample for which no data was obtained."
+      },
+      "comment": {
+        "en-US": "This is relevant for surveys or other forms of data gathering where a bias may be introduced by non-response or similar omissions."
+      },
+      "usageNote": {
+        "en-US": "For the number of subjects for which data was available, use sizeOfData, and for the total number of subjects available use sizeOfPopulation."
+      },
+      "valuetype": [
+        "qdata:integer"
+      ]
+    },
+    {
+      "uri": "qdata:sizeOfPopulation",
+      "multivalue": false,
+      "label": {
+        "en-US": "Size of Population"
+      },
+      "description": {
+        "en-US": "The total number of subjects in the relevant population."
+      },
+      "usageNote": {
+        "en-US": "For the number of subjects for which data was available, use sizeOfData, and for the number of subjects for which no data was available, use sizeOfNoData."
+      },
+      "valuetype": [
+        "qdata:integer"
+      ]
+    },
+    {
+      "uri": "qdata:standardDeviation",
+      "multivalue": false,
+      "label": {
+        "en-US": "Standard Deviation"
+      },
+      "description": {
+        "en-US": "Standard deviation about the mean."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "schema:currency",
+      "multivalue": false,
+      "label": {
+        "en-US": "Currency"
+      },
+      "description": {
+        "en-US": "Currency abbreviation (e.g., USD)."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    },
+    {
+      "uri": "schema:maxValue",
+      "multivalue": false,
+      "label": {
+        "en-US": "Maximum Value"
+      },
+      "description": {
+        "en-US": "The upper value of some characteristic or property."
+      },
+      "usageNote": {
+        "en-US": "In CTDL: for single values, use schema:value; for ranges, use schema:minValue and schema:maxValue."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "schema:minValue",
+      "multivalue": false,
+      "label": {
+        "en-US": "Minimum Value"
+      },
+      "description": {
+        "en-US": "The lower value of some characteristic or property."
+      },
+      "usageNote": {
+        "en-US": "In CTDL: for single values, use schema:value; for ranges, use schema:minValue and schema:maxValue."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    },
+    {
+      "uri": "schema:value",
+      "multivalue": false,
+      "label": {
+        "en-US": "Value"
+      },
+      "description": {
+        "en-US": "The value of the property value node."
+      },
+      "usageNote": {
+        "en-US": "In CTDL: for single values, use schema:value; for ranges, use schema:minValue and schema:maxValue."
+      },
+      "valuetype": [
+        "xsd:float"
+      ]
+    }
+  ]
+}

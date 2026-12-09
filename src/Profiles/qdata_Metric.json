@@ -1,0 +1,248 @@
+{
+  "classes": [
+    {
+      "uri": "qdata:Metric",
+      "required": [
+        "ceterms:ctid"
+      ],
+      "recommendedbenchmark": [],
+      "optional": [
+        "ceterms:description",
+        "ceterms:name",
+        "qdata:adjustment",
+        "qdata:earningsDefinition",
+        "qdata:earningsThreshold",
+        "qdata:employmentDefinition",
+        "qdata:incomeDeterminationType",
+        "qdata:metricType",
+        "qdata:recordType"
+      ],
+      "label": {
+        "en-US": "Metric"
+      },
+      "description": {
+        "en-US": "What is being measured and the method of measurement used for observations within a data set."
+      },
+      "propertySets": []
+    }
+  ],
+  "properties": [
+    {
+      "uri": "ceterms:ctid",
+      "multivalue": false,
+      "label": {
+        "en-US": "CTID"
+      },
+      "description": {
+        "en-US": "Globally unique Credential Transparency Identifier (CTID) by which the creator, owner or provider of a resource recognizes it in transactions with the external environment (e.g., in verifiable claims involving the resource)."
+      },
+      "comment": {
+        "en-US": "The CTID is the equivalent of a version identifier for the resource. Different versions of a resource are considered distinct expressions and each must be assigned its own CTID. Each version of a resource can have only one CTID assigned. However, a single version of a resource may have distinct identifier values for both the ctid property and the credentialId property. In such a case both identifiers will be recognized by the resource creator/owner/provider in transactions with the external environment."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    },
+    {
+      "uri": "ceterms:description",
+      "multivalue": false,
+      "label": {
+        "en-US": "Description"
+      },
+      "description": {
+        "en-US": "Statement, characterization or account of the entity."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:name",
+      "multivalue": false,
+      "label": {
+        "en-US": "Name"
+      },
+      "description": {
+        "en-US": "Name or title of the resource."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "qdata:adjustment",
+      "multivalue": false,
+      "label": {
+        "en-US": "Adjustment"
+      },
+      "description": {
+        "en-US": "Describes whether and how the Observations have been adjusted for relevant factors."
+      },
+      "comment": {
+        "en-US": "Examples of factors include inflation, participant demographics, economic conditions, etc."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "qdata:earningsDefinition",
+      "multivalue": false,
+      "label": {
+        "en-US": "Earnings Definition"
+      },
+      "description": {
+        "en-US": "Definition of \"earnings\" used by the data source."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "qdata:earningsThreshold",
+      "multivalue": false,
+      "label": {
+        "en-US": "Earnings Threshold"
+      },
+      "description": {
+        "en-US": "Statement of any work time or earnings threshold used in determining whether a sufficient level of workforce attachment has been achieved to qualify as employed during the time period of the data set."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "qdata:employmentDefinition",
+      "multivalue": false,
+      "label": {
+        "en-US": "Employment Definition"
+      },
+      "description": {
+        "en-US": "Definition of employment used by the data source."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "qdata:incomeDeterminationType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Income Determination Type"
+      },
+      "description": {
+        "en-US": "Mechanism by which income is determined; i.e., actual or annualized earnings; select from an enumeration of such types."
+      },
+      "valuetype": [
+        "skos:Concept"
+      ],
+      "targetscheme": [
+        "qdata:IncomeDeterminationMethod"
+      ],
+      "targetschemevalues": [
+        "incomeDetermination:ActualEarnings",
+        "incomeDetermination:AnnualizedEarnings"
+      ]
+    },
+    {
+      "uri": "qdata:metricType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Metric Type"
+      },
+      "description": {
+        "en-US": "Type of phenomenon being measured; select from an existing enumeration of such types."
+      },
+      "valuetype": [
+        "skos:Concept"
+      ],
+      "targetscheme": [
+        "qdata:MetricCategory"
+      ],
+      "targetschemevalues": [
+        "metricCat:Acceptance",
+        "metricCat:Access",
+        "metricCat:ActivityEarnings",
+        "metricCat:BenefitsReceived",
+        "metricCat:CareerAdvancement",
+        "metricCat:Completion",
+        "metricCat:Concentrator",
+        "metricCat:CostDuration",
+        "metricCat:Credential",
+        "metricCat:CredentialAttainment",
+        "metricCat:CredentialAwarded",
+        "metricCat:CredentialTypesOffered",
+        "metricCat:CredentialValue",
+        "metricCat:CreditTransfer",
+        "metricCat:DirectCost",
+        "metricCat:Earnings",
+        "metricCat:EducationLevel",
+        "metricCat:EmployerSatisfaction",
+        "metricCat:Employment",
+        "metricCat:Enrollment",
+        "metricCat:HighSkillOccupation",
+        "metricCat:HighWageOccupation",
+        "metricCat:InDemandOccupation",
+        "metricCat:IndustryEmployment",
+        "metricCat:IndustryGrowth",
+        "metricCat:InnovationAdoption",
+        "metricCat:JobIndustryOccupation",
+        "metricCat:JobOpenings",
+        "metricCat:LearnerToAdvisor",
+        "metricCat:LearnerToFaculty",
+        "metricCat:OccupationEmployment",
+        "metricCat:OccupationGrowth",
+        "metricCat:Organization",
+        "metricCat:ParticipationCost",
+        "metricCat:ParticipationEngagement",
+        "metricCat:PassRate",
+        "metricCat:Performance",
+        "metricCat:Placement",
+        "metricCat:PostCompletion",
+        "metricCat:PostEnrollment",
+        "metricCat:PreEnrollment",
+        "metricCat:PreparationCost",
+        "metricCat:PreparationDuration",
+        "metricCat:PriorLearning",
+        "metricCat:Progression",
+        "metricCat:Projected",
+        "metricCat:ReEnrollment",
+        "metricCat:Retention",
+        "metricCat:RetentionCompletion",
+        "metricCat:SkillsProficiency",
+        "metricCat:StudenLoanSubject",
+        "metricCat:StudentFinancial",
+        "metricCat:StudentFinancialAssistance",
+        "metricCat:StudentLoanAmount",
+        "metricCat:StudentLoanDebt",
+        "metricCat:StudentSatisfaction",
+        "metricCat:Support",
+        "metricCat:TechnologyInnovation",
+        "metricCat:TimeToEmployment",
+        "metricCat:TransferValue",
+        "metricCat:UseOfTechnology",
+        "metricCat:WIOA",
+        "metricCat:WIOACompleter",
+        "metricCat:WIOAParticipant",
+        "metricCat:WIOAProgramExiter",
+        "metricCat:WIOATrainingExiter"
+      ]
+    },
+    {
+      "uri": "qdata:recordType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Record Type"
+      },
+      "description": {
+        "en-US": "Type of record used to source the data."
+      },
+      "comment": {
+        "en-US": "Examples include various official records and self-reporting via a survey."
+      },
+      "valuetype": [
+        "skos:Concept"
+      ]
+    }
+  ]
+}

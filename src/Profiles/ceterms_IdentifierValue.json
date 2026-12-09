@@ -1,0 +1,68 @@
+{
+  "classes": [
+    {
+      "uri": "ceterms:IdentifierValue",
+      "required": [],
+      "recommendedbenchmark": [],
+      "optional": [
+        "ceterms:identifierType",
+        "ceterms:identifierTypeName",
+        "ceterms:identifierValueCode"
+      ],
+      "label": {
+        "en-US": "Identifier Value"
+      },
+      "description": {
+        "en-US": "Means of identifying a resource, typically consisting of an alphanumeric token and a context or scheme from which that token originates."
+      },
+      "usageNote": {
+        "en-US": "Where a formal identification system exists for the identifier, recommended best practice is to use a string conforming to that system."
+      },
+      "propertySets": []
+    }
+  ],
+  "properties": [
+    {
+      "uri": "ceterms:identifierType",
+      "multivalue": false,
+      "label": {
+        "en-US": "Identifier Type"
+      },
+      "description": {
+        "en-US": "Framework, scheme, type, or other organizing principle of this identifier."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "ceterms:identifierTypeName",
+      "multivalue": false,
+      "label": {
+        "en-US": "Identifier Type Name"
+      },
+      "description": {
+        "en-US": "Formal name or acronym of the framework, scheme, type, or other organizing principle of this identifier, such as ISBN or ISSN."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:identifierValueCode",
+      "multivalue": false,
+      "label": {
+        "en-US": "Identifier Value Code"
+      },
+      "description": {
+        "en-US": "Alphanumeric string identifier of the entity."
+      },
+      "comment": {
+        "en-US": "Where a formal identification system exists for the identifier, recommended best practice is to use a string conforming to that system."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    }
+  ]
+}

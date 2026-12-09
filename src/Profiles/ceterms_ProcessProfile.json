@@ -1,0 +1,672 @@
+{
+  "classes": [
+    {
+      "uri": "ceterms:ProcessProfile",
+      "required": [],
+      "recommendedbenchmark": [],
+      "optional": [
+        "ceterms:approximateDateEffective",
+        "ceterms:approximateExpirationDate",
+        "ceterms:ctid",
+        "ceterms:dateEffective",
+        "ceterms:description",
+        "ceterms:expirationDate",
+        "ceterms:externalInputType",
+        "ceterms:identifier",
+        "ceterms:instrument",
+        "ceterms:isSimilarTo",
+        "ceterms:jurisdiction",
+        "ceterms:name",
+        "ceterms:processFrequency",
+        "ceterms:processingAgent",
+        "ceterms:processMethod",
+        "ceterms:processMethodDescription",
+        "ceterms:processStandards",
+        "ceterms:processStandardsDescription",
+        "ceterms:region",
+        "ceterms:scoringMethodDescription",
+        "ceterms:scoringMethodExample",
+        "ceterms:scoringMethodExampleDescription",
+        "ceterms:subjectWebpage",
+        "ceterms:targetAssessment",
+        "ceterms:targetCompetencyFramework",
+        "ceterms:targetCredential",
+        "ceterms:targetLearningOpportunity",
+        "ceterms:verificationMethodDescription",
+        "qdata:dataCollectionMethodType"
+      ],
+      "label": {
+        "en-US": "Process Profile"
+      },
+      "description": {
+        "en-US": "Entity describing the type, nature, and other relevant information about a process."
+      },
+      "propertySets": []
+    }
+  ],
+  "properties": [
+    {
+      "uri": "ceterms:approximateDateEffective",
+      "multivalue": false,
+      "label": {
+        "en-US": "Approximate Date Effective"
+      },
+      "description": {
+        "en-US": "Approximate date after which this resource is applicable."
+      },
+      "comment": {
+        "en-US": "The value should be in ISO 8601 date format; specifically YYYY or YYY-MM."
+      },
+      "usageNote": {
+        "en-US": "Values may be just a year (e.g. 2026) or a year and a month (e.g. (2026-05).  If the full date, i.e. year, month and day, are known use ceterms:dateEffective."
+      },
+      "valuetype": [
+        "schema:Date"
+      ]
+    },
+    {
+      "uri": "ceterms:approximateExpirationDate",
+      "multivalue": false,
+      "label": {
+        "en-US": "Approximate Expiration Date"
+      },
+      "description": {
+        "en-US": "Approximate date beyond which the resource is no longer offered or available."
+      },
+      "comment": {
+        "en-US": "The value should be in ISO 8601 date format; specifically YYYY or YYY-MM."
+      },
+      "usageNote": {
+        "en-US": "Values may be just a year (e.g. 2026) or a year and a month (e.g. (2026-05).  If the full date, i.e. year, month and day, are known use ceterms:expirationDate."
+      },
+      "valuetype": [
+        "schema:Date"
+      ]
+    },
+    {
+      "uri": "ceterms:ctid",
+      "multivalue": false,
+      "label": {
+        "en-US": "CTID"
+      },
+      "description": {
+        "en-US": "Globally unique Credential Transparency Identifier (CTID) by which the creator, owner or provider of a resource recognizes it in transactions with the external environment (e.g., in verifiable claims involving the resource)."
+      },
+      "comment": {
+        "en-US": "The CTID is the equivalent of a version identifier for the resource. Different versions of a resource are considered distinct expressions and each must be assigned its own CTID. Each version of a resource can have only one CTID assigned. However, a single version of a resource may have distinct identifier values for both the ctid property and the credentialId property. In such a case both identifiers will be recognized by the resource creator/owner/provider in transactions with the external environment."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    },
+    {
+      "uri": "ceterms:dateEffective",
+      "multivalue": false,
+      "label": {
+        "en-US": "Date Effective"
+      },
+      "description": {
+        "en-US": "Date after which this resource is applicable."
+      },
+      "usageNote": {
+        "en-US": "Values should be a full date, i.e. year, month and day; if the day or month are not known use ceterms:approximateDateEffective instead."
+      },
+      "valuetype": [
+        "xsd:date"
+      ]
+    },
+    {
+      "uri": "ceterms:description",
+      "multivalue": false,
+      "label": {
+        "en-US": "Description"
+      },
+      "description": {
+        "en-US": "Statement, characterization or account of the entity."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:expirationDate",
+      "multivalue": false,
+      "label": {
+        "en-US": "Expiration Date"
+      },
+      "description": {
+        "en-US": "Date beyond which the resource is no longer offered or available."
+      },
+      "comment": {
+        "en-US": "Previously earned, completed, or attained resources may still be valid even if they are no longer offered."
+      },
+      "usageNote": {
+        "en-US": "Values should be a full date, i.e. year, month and day; if the day or month are not known use ceterms:approximateStartDate instead."
+      },
+      "valuetype": [
+        "xsd:date"
+      ]
+    },
+    {
+      "uri": "ceterms:externalInputType",
+      "multivalue": true,
+      "label": {
+        "en-US": "External Input Type"
+      },
+      "description": {
+        "en-US": "Types of external stakeholders that provide input to an entity's processes or resources; select from an existing enumeration of such types."
+      },
+      "usageNote": {
+        "en-US": "Best practice for developing credential descriptions for the Credential Engine Registry is to use the ceterms:ExternalInput vocabulary."
+      },
+      "valuetype": [
+        "ceterms:CredentialAlignmentObject"
+      ],
+      "targetscheme": [
+        "ceterms:ExternalInput"
+      ],
+      "targetschemevalues": [
+        "inputType:ArtificialIntelligence",
+        "inputType:Associations",
+        "inputType:Business",
+        "inputType:BusinessAssociation",
+        "inputType:Committee",
+        "inputType:Consumers",
+        "inputType:EducationAdministrators",
+        "inputType:Educators",
+        "inputType:Experts",
+        "inputType:Governments",
+        "inputType:Guardians",
+        "inputType:InternationalBodies",
+        "inputType:Practitioners",
+        "inputType:Public",
+        "inputType:Students"
+      ]
+    },
+    {
+      "uri": "ceterms:identifier",
+      "multivalue": true,
+      "label": {
+        "en-US": "Identifier"
+      },
+      "description": {
+        "en-US": "Alphanumeric token that identifies this resource and information about the token's originating context or scheme."
+      },
+      "usageNote": {
+        "en-US": "Where a specific property for the originating context or scheme exists, such as ceterms:opeID, ceterms:ncesID, ceterms:leiCode, etc., use that property instead of this one. Where the identifier has no nameable originating context or scheme other than that of the resource being identified, ceterms:codedNotation may be used."
+      },
+      "valuetype": [
+        "ceterms:IdentifierValue"
+      ]
+    },
+    {
+      "uri": "ceterms:instrument",
+      "multivalue": true,
+      "label": {
+        "en-US": "Instrument"
+      },
+      "description": {
+        "en-US": "Resource used to carry out an action or process."
+      },
+      "comment": {
+        "en-US": "May be a credential or rubric whose criteria were applied in executing the action or process; may be a data set profile that provided measurements of relevant metrics."
+      },
+      "valuetype": [
+        "ceasn:Rubric",
+        "ceterms:AcademicCertificate",
+        "ceterms:ApprenticeshipCertificate",
+        "ceterms:AssociateDegree",
+        "ceterms:AssociateOfAppliedArtsDegree",
+        "ceterms:AssociateOfAppliedScienceDegree",
+        "ceterms:AssociateOfArtsDegree",
+        "ceterms:AssociateOfScienceDegree",
+        "ceterms:BachelorDegree",
+        "ceterms:BachelorOfArtsDegree",
+        "ceterms:BachelorOfScienceDegree",
+        "ceterms:Badge",
+        "ceterms:BasicTechnicalCertificate",
+        "ceterms:Certificate",
+        "ceterms:CertificateOfCompletion",
+        "ceterms:CertificateOfParticipation",
+        "ceterms:Certification",
+        "ceterms:Degree",
+        "ceterms:DigitalBadge",
+        "ceterms:Diploma",
+        "ceterms:DoctoralDegree",
+        "ceterms:GeneralEducationDevelopment",
+        "ceterms:GeneralEducationLevel1Certificate",
+        "ceterms:GeneralEducationLevel2Certificate",
+        "ceterms:HigherEducationLevel1Certificate",
+        "ceterms:HigherEducationLevel2Certificate",
+        "ceterms:JourneymanCertificate",
+        "ceterms:License",
+        "ceterms:MasterCertificate",
+        "ceterms:MasterDegree",
+        "ceterms:MasterOfArtsDegree",
+        "ceterms:MasterOfScienceDegree",
+        "ceterms:MicroCredential",
+        "ceterms:OpenBadge",
+        "ceterms:PostBaccalaureateCertificate",
+        "ceterms:PostMasterCertificate",
+        "ceterms:PreApprenticeshipCertificate",
+        "ceterms:ProfessionalCertificate",
+        "ceterms:ProfessionalDoctorate",
+        "ceterms:ProficiencyCertificate",
+        "ceterms:QualityAssuranceCredential",
+        "ceterms:ResearchDoctorate",
+        "ceterms:SecondaryEducationCertificate",
+        "ceterms:SecondarySchoolDiploma",
+        "ceterms:SpecialistDegree",
+        "ceterms:TechnicalLevel1Certificate",
+        "ceterms:TechnicalLevel2Certificate",
+        "ceterms:TechnicalLevel3Certificate",
+        "ceterms:WorkBasedLearningCertificate"
+      ]
+    },
+    {
+      "uri": "ceterms:isSimilarTo",
+      "multivalue": true,
+      "label": {
+        "en-US": "Is Similar To"
+      },
+      "description": {
+        "en-US": "Another functionally similar entity."
+      },
+      "comment": {
+        "en-US": "The property is generally applicable in describing the similarity between any two entities."
+      },
+      "valuetype": [
+        "ceasn:CompetencyFramework",
+        "ceasn:Rubric",
+        "ceasn:RubricCriterion",
+        "ceterms:AcademicCertificate",
+        "ceterms:AccreditAction",
+        "ceterms:AdvancedStandingAction",
+        "ceterms:ApprenticeshipCertificate",
+        "ceterms:ApproveAction",
+        "ceterms:AssessmentProfile",
+        "ceterms:AssociateDegree",
+        "ceterms:AssociateOfAppliedArtsDegree",
+        "ceterms:AssociateOfAppliedScienceDegree",
+        "ceterms:AssociateOfArtsDegree",
+        "ceterms:AssociateOfScienceDegree",
+        "ceterms:BachelorDegree",
+        "ceterms:BachelorOfArtsDegree",
+        "ceterms:BachelorOfScienceDegree",
+        "ceterms:Badge",
+        "ceterms:BasicTechnicalCertificate",
+        "ceterms:Certificate",
+        "ceterms:CertificateOfCompletion",
+        "ceterms:CertificateOfParticipation",
+        "ceterms:Certification",
+        "ceterms:Course",
+        "ceterms:CredentialType",
+        "ceterms:CredentialType",
+        "ceterms:Degree",
+        "ceterms:DigitalBadge",
+        "ceterms:Diploma",
+        "ceterms:DoctoralDegree",
+        "ceterms:GeneralEducationDevelopment",
+        "ceterms:GeneralEducationLevel1Certificate",
+        "ceterms:GeneralEducationLevel2Certificate",
+        "ceterms:HigherEducationLevel1Certificate",
+        "ceterms:HigherEducationLevel2Certificate",
+        "ceterms:Industry",
+        "ceterms:Job",
+        "ceterms:JourneymanCertificate",
+        "ceterms:LearningOpportunityProfile",
+        "ceterms:LearningProgram",
+        "ceterms:License",
+        "ceterms:MasterCertificate",
+        "ceterms:MasterDegree",
+        "ceterms:MasterOfArtsDegree",
+        "ceterms:MasterOfScienceDegree",
+        "ceterms:MicroCredential",
+        "ceterms:Occupation",
+        "ceterms:OfferAction",
+        "ceterms:OpenBadge",
+        "ceterms:PostBaccalaureateCertificate",
+        "ceterms:PostMasterCertificate",
+        "ceterms:PreApprenticeshipCertificate",
+        "ceterms:PriorLearningPolicy",
+        "ceterms:ProcessProfile",
+        "ceterms:ProfessionalCertificate",
+        "ceterms:ProfessionalDoctorate",
+        "ceterms:ProficiencyCertificate",
+        "ceterms:QualificationsFramework",
+        "ceterms:QualityAssuranceCredential",
+        "ceterms:RecognizeAction",
+        "ceterms:RegulateAction",
+        "ceterms:RenewAction",
+        "ceterms:ResearchDoctorate",
+        "ceterms:RevokeAction",
+        "ceterms:RightsAction",
+        "ceterms:ScheduledOffering",
+        "ceterms:SecondaryEducationCertificate",
+        "ceterms:SecondarySchoolDiploma",
+        "ceterms:SpecialistDegree",
+        "ceterms:SupportService",
+        "ceterms:Task",
+        "ceterms:TechnicalLevel1Certificate",
+        "ceterms:TechnicalLevel2Certificate",
+        "ceterms:TechnicalLevel3Certificate",
+        "ceterms:TransferAgreement",
+        "ceterms:VerificationServiceProfile",
+        "ceterms:WorkBasedLearningCertificate",
+        "ceterms:WorkRole",
+        "qdata:Metric",
+        "rdfs:Resource",
+        "skos:ConceptScheme",
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "ceterms:jurisdiction",
+      "multivalue": true,
+      "label": {
+        "en-US": "Jurisdiction"
+      },
+      "description": {
+        "en-US": "Geographic or political region in which the resource is formally applicable or an organization has authority to act."
+      },
+      "valuetype": [
+        "ceterms:JurisdictionProfile"
+      ]
+    },
+    {
+      "uri": "ceterms:name",
+      "multivalue": false,
+      "label": {
+        "en-US": "Name"
+      },
+      "description": {
+        "en-US": "Name or title of the resource."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:processFrequency",
+      "multivalue": false,
+      "label": {
+        "en-US": "Process Frequency"
+      },
+      "description": {
+        "en-US": "Interval of process occurence."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:processingAgent",
+      "multivalue": true,
+      "label": {
+        "en-US": "Processing Agent"
+      },
+      "description": {
+        "en-US": "Organization or person performing the process."
+      },
+      "valuetype": [
+        "ceterms:CredentialOrganization",
+        "ceterms:Organization",
+        "ceterms:QACredentialOrganization"
+      ]
+    },
+    {
+      "uri": "ceterms:processMethod",
+      "multivalue": false,
+      "label": {
+        "en-US": "Process Method"
+      },
+      "description": {
+        "en-US": "Webpage or online document that describes the process methods."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "ceterms:processMethodDescription",
+      "multivalue": false,
+      "label": {
+        "en-US": "Process Method Description"
+      },
+      "description": {
+        "en-US": "Textual description of the process methods."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:processStandards",
+      "multivalue": false,
+      "label": {
+        "en-US": "Process Standards"
+      },
+      "description": {
+        "en-US": "Webpage or online document that describes the criteria, standards, and/or requirements used with a process."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "ceterms:processStandardsDescription",
+      "multivalue": false,
+      "label": {
+        "en-US": "Process Standards Description"
+      },
+      "description": {
+        "en-US": "Textual description of the criteria, standards, and/or requirements used with a process."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:region",
+      "multivalue": true,
+      "label": {
+        "en-US": "Region"
+      },
+      "description": {
+        "en-US": "Entity that describes the longitude, latitude and other location details of an area."
+      },
+      "valuetype": [
+        "ceterms:Place"
+      ]
+    },
+    {
+      "uri": "ceterms:scoringMethodDescription",
+      "multivalue": false,
+      "label": {
+        "en-US": "Scoring Method Description"
+      },
+      "description": {
+        "en-US": "Textual description of the method used to score the assessment."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:scoringMethodExample",
+      "multivalue": false,
+      "label": {
+        "en-US": "Scoring Method Example"
+      },
+      "description": {
+        "en-US": "Webpage or online document providing an example of the method or tool used to score the assessment."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "ceterms:scoringMethodExampleDescription",
+      "multivalue": false,
+      "label": {
+        "en-US": "Scoring Method Example Description"
+      },
+      "description": {
+        "en-US": "Textual example of the method or tool used to score the assessment."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:subjectWebpage",
+      "multivalue": false,
+      "label": {
+        "en-US": "Subject Webpage"
+      },
+      "description": {
+        "en-US": "Webpage that describes this entity."
+      },
+      "comment": {
+        "en-US": "The web page being referenced describes the entity. The value of subjectWebpage is an authoritative location for information about the subject but should not be assumed to be a persistent identifier of the subject."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "ceterms:targetAssessment",
+      "multivalue": true,
+      "label": {
+        "en-US": "Target Assessment"
+      },
+      "description": {
+        "en-US": "Assessment that provides direct, indirect, formative or summative evaluation or estimation of the nature, ability, or quality for an entity."
+      },
+      "valuetype": [
+        "ceterms:Assessment",
+        "ceterms:AssessmentProfile"
+      ]
+    },
+    {
+      "uri": "ceterms:targetCompetencyFramework",
+      "multivalue": true,
+      "label": {
+        "en-US": "Target Competency Framework"
+      },
+      "description": {
+        "en-US": "Competency framework relevant to the process being described."
+      },
+      "valuetype": [
+        "ceasn:CompetencyFramework",
+        "ceterms:CredentialAlignmentObject"
+      ]
+    },
+    {
+      "uri": "ceterms:targetCredential",
+      "multivalue": true,
+      "label": {
+        "en-US": "Target Credential"
+      },
+      "description": {
+        "en-US": "Credential that is a focus or target of the condition, process or verification service."
+      },
+      "valuetype": [
+        "ceterms:AcademicCertificate",
+        "ceterms:ApprenticeshipCertificate",
+        "ceterms:AssociateDegree",
+        "ceterms:AssociateOfAppliedArtsDegree",
+        "ceterms:AssociateOfAppliedScienceDegree",
+        "ceterms:AssociateOfArtsDegree",
+        "ceterms:AssociateOfScienceDegree",
+        "ceterms:BachelorDegree",
+        "ceterms:BachelorOfArtsDegree",
+        "ceterms:BachelorOfScienceDegree",
+        "ceterms:Badge",
+        "ceterms:BasicTechnicalCertificate",
+        "ceterms:Certificate",
+        "ceterms:CertificateOfCompletion",
+        "ceterms:CertificateOfParticipation",
+        "ceterms:Certification",
+        "ceterms:Degree",
+        "ceterms:DigitalBadge",
+        "ceterms:Diploma",
+        "ceterms:DoctoralDegree",
+        "ceterms:GeneralEducationDevelopment",
+        "ceterms:GeneralEducationLevel1Certificate",
+        "ceterms:GeneralEducationLevel2Certificate",
+        "ceterms:HigherEducationLevel1Certificate",
+        "ceterms:HigherEducationLevel2Certificate",
+        "ceterms:JourneymanCertificate",
+        "ceterms:License",
+        "ceterms:MasterCertificate",
+        "ceterms:MasterDegree",
+        "ceterms:MasterOfArtsDegree",
+        "ceterms:MasterOfScienceDegree",
+        "ceterms:MicroCredential",
+        "ceterms:OpenBadge",
+        "ceterms:PostBaccalaureateCertificate",
+        "ceterms:PostMasterCertificate",
+        "ceterms:PreApprenticeshipCertificate",
+        "ceterms:ProfessionalCertificate",
+        "ceterms:ProfessionalDoctorate",
+        "ceterms:ProficiencyCertificate",
+        "ceterms:QualityAssuranceCredential",
+        "ceterms:ResearchDoctorate",
+        "ceterms:SecondaryEducationCertificate",
+        "ceterms:SecondarySchoolDiploma",
+        "ceterms:SpecialistDegree",
+        "ceterms:TechnicalLevel1Certificate",
+        "ceterms:TechnicalLevel2Certificate",
+        "ceterms:TechnicalLevel3Certificate",
+        "ceterms:WorkBasedLearningCertificate"
+      ]
+    },
+    {
+      "uri": "ceterms:targetLearningOpportunity",
+      "multivalue": true,
+      "label": {
+        "en-US": "Target Learning Opportunity"
+      },
+      "description": {
+        "en-US": "Learning opportunity that is the focus of a condition, process or another learning opportunity."
+      },
+      "valuetype": [
+        "ceterms:Course",
+        "ceterms:LearningOpportunity",
+        "ceterms:LearningOpportunityProfile",
+        "ceterms:LearningProgram"
+      ]
+    },
+    {
+      "uri": "ceterms:verificationMethodDescription",
+      "multivalue": false,
+      "label": {
+        "en-US": "Verification Method Description"
+      },
+      "description": {
+        "en-US": "Textual description of the methods used to evaluate an assessment, learning opportunity, process or verificaiton service for validity or reliability."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "qdata:dataCollectionMethodType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Data Collection Method Type"
+      },
+      "description": {
+        "en-US": "Type of method by which the data was collected."
+      },
+      "valuetype": [
+        "skos:Concept"
+      ],
+      "targetscheme": [
+        "qdata:CollectionMethod"
+      ],
+      "targetschemevalues": []
+    }
+  ]
+}
