@@ -1814,6 +1814,9 @@
         "rdfs:subClassOf": {
             "@type": "@id"
         },
+        "rdfs:subPropertyOf": {
+            "@type": "@id"
+        },
         "owl:equivalentProperty": {
             "@type": "@id"
         },
