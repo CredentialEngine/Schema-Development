@@ -1,0 +1,98 @@
+{
+  "classes": [
+    {
+      "uri": "ceterms:JurisdictionProfile",
+      "required": [],
+      "recommendedbenchmark": [],
+      "optional": [
+        "ceterms:assertedBy",
+        "ceterms:description",
+        "ceterms:globalJurisdiction",
+        "ceterms:jurisdictionException",
+        "ceterms:mainJurisdiction"
+      ],
+      "label": {
+        "en-US": "Jurisdiction Profile"
+      },
+      "description": {
+        "en-US": "Geo-political information about applicable geographic areas and their exceptions."
+      },
+      "propertySets": []
+    }
+  ],
+  "properties": [
+    {
+      "uri": "ceterms:assertedBy",
+      "multivalue": true,
+      "label": {
+        "en-US": "Asserted By"
+      },
+      "description": {
+        "en-US": "Agent making a statement based on fact or belief."
+      },
+      "valuetype": [
+        "ceterms:CredentialOrganization",
+        "ceterms:Organization",
+        "ceterms:QACredentialOrganization"
+      ]
+    },
+    {
+      "uri": "ceterms:description",
+      "multivalue": false,
+      "label": {
+        "en-US": "Description"
+      },
+      "description": {
+        "en-US": "Statement, characterization or account of the entity."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:globalJurisdiction",
+      "multivalue": false,
+      "label": {
+        "en-US": "Global Jurisdiction"
+      },
+      "description": {
+        "en-US": "Whether or not the credential is useful, applicable or recognized everywhere."
+      },
+      "comment": {
+        "en-US": "Exceptions indicated by the ceterms:jurisdictionException property apply."
+      },
+      "valuetype": [
+        "xsd:boolean"
+      ]
+    },
+    {
+      "uri": "ceterms:jurisdictionException",
+      "multivalue": true,
+      "label": {
+        "en-US": "Jurisdiction Exception"
+      },
+      "description": {
+        "en-US": "Geographic or political region in which the credential is not formally recognized or an organization has no authority to act ."
+      },
+      "comment": {
+        "en-US": "The ceterms:jurisdictionalException property is used in conjunction with the ceterms:jurisdiction property and expresses any exceptions to a more general statement; e.g., the United states except for Colorado."
+      },
+      "valuetype": [
+        "ceterms:Place"
+      ]
+    },
+    {
+      "uri": "ceterms:mainJurisdiction",
+      "multivalue": false,
+      "label": {
+        "en-US": "Main Jurisdiction"
+      },
+      "description": {
+        "en-US": "Primary geographic or political region in which the credential is recognized as applicable or in which an organization has recognized authority to act."
+      },
+      "valuetype": [
+        "ceterms:Place"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "classes": [
+    {
+      "uri": "ceterms:RevocationProfile",
+      "required": [],
+      "recommendedbenchmark": [],
+      "optional": [
+        "ceterms:approximateDateEffective",
+        "ceterms:approximateExpirationDate",
+        "ceterms:dateEffective",
+        "ceterms:description",
+        "ceterms:expirationDate",
+        "ceterms:jurisdiction",
+        "ceterms:region",
+        "ceterms:revocationCriteria",
+        "ceterms:revocationCriteriaDescription"
+      ],
+      "label": {
+        "en-US": "Revocation Profile"
+      },
+      "description": {
+        "en-US": "Entity describing conditions and methods by which a credential can be removed from a holder."
+      },
+      "propertySets": []
+    }
+  ],
+  "properties": [
+    {
+      "uri": "ceterms:approximateDateEffective",
+      "multivalue": false,
+      "label": {
+        "en-US": "Approximate Date Effective"
+      },
+      "description": {
+        "en-US": "Approximate date after which this resource is applicable."
+      },
+      "comment": {
+        "en-US": "The value should be in ISO 8601 date format; specifically YYYY or YYY-MM."
+      },
+      "usageNote": {
+        "en-US": "Values may be just a year (e.g. 2026) or a year and a month (e.g. (2026-05).  If the full date, i.e. year, month and day, are known use ceterms:dateEffective."
+      },
+      "valuetype": [
+        "schema:Date"
+      ]
+    },
+    {
+      "uri": "ceterms:approximateExpirationDate",
+      "multivalue": false,
+      "label": {
+        "en-US": "Approximate Expiration Date"
+      },
+      "description": {
+        "en-US": "Approximate date beyond which the resource is no longer offered or available."
+      },
+      "comment": {
+        "en-US": "The value should be in ISO 8601 date format; specifically YYYY or YYY-MM."
+      },
+      "usageNote": {
+        "en-US": "Values may be just a year (e.g. 2026) or a year and a month (e.g. (2026-05).  If the full date, i.e. year, month and day, are known use ceterms:expirationDate."
+      },
+      "valuetype": [
+        "schema:Date"
+      ]
+    },
+    {
+      "uri": "ceterms:dateEffective",
+      "multivalue": false,
+      "label": {
+        "en-US": "Date Effective"
+      },
+      "description": {
+        "en-US": "Date after which this resource is applicable."
+      },
+      "usageNote": {
+        "en-US": "Values should be a full date, i.e. year, month and day; if the day or month are not known use ceterms:approximateDateEffective instead."
+      },
+      "valuetype": [
+        "xsd:date"
+      ]
+    },
+    {
+      "uri": "ceterms:description",
+      "multivalue": false,
+      "label": {
+        "en-US": "Description"
+      },
+      "description": {
+        "en-US": "Statement, characterization or account of the entity."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:expirationDate",
+      "multivalue": false,
+      "label": {
+        "en-US": "Expiration Date"
+      },
+      "description": {
+        "en-US": "Date beyond which the resource is no longer offered or available."
+      },
+      "comment": {
+        "en-US": "Previously earned, completed, or attained resources may still be valid even if they are no longer offered."
+      },
+      "usageNote": {
+        "en-US": "Values should be a full date, i.e. year, month and day; if the day or month are not known use ceterms:approximateStartDate instead."
+      },
+      "valuetype": [
+        "xsd:date"
+      ]
+    },
+    {
+      "uri": "ceterms:jurisdiction",
+      "multivalue": true,
+      "label": {
+        "en-US": "Jurisdiction"
+      },
+      "description": {
+        "en-US": "Geographic or political region in which the resource is formally applicable or an organization has authority to act."
+      },
+      "valuetype": [
+        "ceterms:JurisdictionProfile"
+      ]
+    },
+    {
+      "uri": "ceterms:region",
+      "multivalue": true,
+      "label": {
+        "en-US": "Region"
+      },
+      "description": {
+        "en-US": "Entity that describes the longitude, latitude and other location details of an area."
+      },
+      "valuetype": [
+        "ceterms:Place"
+      ]
+    },
+    {
+      "uri": "ceterms:revocationCriteria",
+      "multivalue": false,
+      "label": {
+        "en-US": "Revocation Criteria"
+      },
+      "description": {
+        "en-US": "Webpage or online document that provides information about the removal criteria for an awarded credential."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    },
+    {
+      "uri": "ceterms:revocationCriteriaDescription",
+      "multivalue": false,
+      "label": {
+        "en-US": "Revocation Criteria"
+      },
+      "description": {
+        "en-US": "Textual description providing information about the removal criteria for an awarded credential."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    }
+  ]
+}

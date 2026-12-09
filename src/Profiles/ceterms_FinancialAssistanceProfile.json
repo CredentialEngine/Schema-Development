@@ -1,0 +1,363 @@
+{
+  "classes": [
+    {
+      "uri": "ceterms:FinancialAssistanceProfile",
+      "required": [
+        "ceterms:name",
+        "ceterms:description",
+        "ceterms:subjectWebpage",
+        "ceterms:financialAssistanceType"
+      ],
+      "recommendedbenchmark": [
+        "ceterms:financialAssistanceValue"
+      ],
+      "optional": [
+        "ceasn:derivedFrom",
+        "ceterms:alternateName",
+        "ceterms:ctid",
+        "ceterms:financialAssistanceForType",
+        "ceterms:identifier",
+        "ceterms:offeredBy",
+        "ceterms:requires"
+      ],
+      "label": {
+        "en-US": "Financial Assistance Profile"
+      },
+      "description": {
+        "en-US": "Entity that describes financial assistance that is offered or available."
+      },
+      "propertySets": [
+        {
+          "importance": "constraintType:RequiresProperty",
+          "propertyURIs": [
+            "ceterms:description",
+            "ceterms:subjectWebpage",
+            "ceterms:financialAssistanceType"
+          ],
+          "appliesInContext": [],
+          "label": {
+            "en-US": "Description, Subject Webpage, or Financial Assistance Type"
+          },
+          "description": {
+            "en-US": "Some useful data must be provided for the Financial Assistance Profile."
+          }
+        }
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "uri": "ceasn:derivedFrom",
+      "multivalue": true,
+      "label": {
+        "en-US": "Derived From"
+      },
+      "description": {
+        "en-US": "The entity being described has been modified, extended or refined from the referenced resource."
+      },
+      "valuetype": [
+        "ceasn:Competency",
+        "ceasn:CompetencyFramework",
+        "ceasn:Rubric",
+        "ceterms:AlignmentMap",
+        "ceterms:FinancialAssistanceProfile",
+        "ceterms:PriorLearningPolicy",
+        "ceterms:QualificationsFramework",
+        "ceterms:TransferAgreement",
+        "ceterms:TransferValueProfile",
+        "qdata:Metric"
+      ]
+    },
+    {
+      "uri": "ceterms:alternateName",
+      "multivalue": true,
+      "label": {
+        "en-US": "Alternate Name"
+      },
+      "description": {
+        "en-US": "Alias for the entity including acronyms, alpha-numeric notations, and other forms of name abbreviations in common use."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:ctid",
+      "multivalue": false,
+      "label": {
+        "en-US": "CTID"
+      },
+      "description": {
+        "en-US": "Globally unique Credential Transparency Identifier (CTID) by which the creator, owner or provider of a resource recognizes it in transactions with the external environment (e.g., in verifiable claims involving the resource)."
+      },
+      "comment": {
+        "en-US": "The CTID is the equivalent of a version identifier for the resource. Different versions of a resource are considered distinct expressions and each must be assigned its own CTID. Each version of a resource can have only one CTID assigned. However, a single version of a resource may have distinct identifier values for both the ctid property and the credentialId property. In such a case both identifiers will be recognized by the resource creator/owner/provider in transactions with the external environment."
+      },
+      "valuetype": [
+        "xsd:string"
+      ]
+    },
+    {
+      "uri": "ceterms:description",
+      "multivalue": false,
+      "label": {
+        "en-US": "Description"
+      },
+      "description": {
+        "en-US": "Statement, characterization or account of the entity."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:financialAssistanceForType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Financial Assistance For Type"
+      },
+      "description": {
+        "en-US": "Type of use for which financial assistance is applicable."
+      },
+      "valuetype": [
+        "skos:Concept"
+      ],
+      "targetscheme": [
+        "ceterms:CostType"
+      ],
+      "targetschemevalues": [
+        "costType:AggregateCost",
+        "costType:Application",
+        "costType:BackgroundCheck",
+        "costType:Childcare",
+        "costType:Consumables",
+        "costType:EnrollmentFee",
+        "costType:Equipment",
+        "costType:GraduationFee",
+        "costType:LearningResource",
+        "costType:Meals",
+        "costType:MixedFees",
+        "costType:OptionalCharges",
+        "costType:PersonalExpenses",
+        "costType:ProcessingFee",
+        "costType:ProgramSpecificFee",
+        "costType:ReexaminationFee",
+        "costType:RenewalFee",
+        "costType:ReschedulingFee",
+        "costType:RoomOrResidency",
+        "costType:ScoringFee",
+        "costType:SpecialHardship",
+        "costType:SpecialNeeds",
+        "costType:StandaloneAssessment",
+        "costType:StudentServicesFee",
+        "costType:TechnologyFee",
+        "costType:Travel",
+        "costType:Tuition"
+      ]
+    },
+    {
+      "uri": "ceterms:financialAssistanceType",
+      "multivalue": true,
+      "label": {
+        "en-US": "Financial Assistance Type"
+      },
+      "description": {
+        "en-US": "Type of financial assistance; select from an existing enumeration of such types."
+      },
+      "valuetype": [
+        "ceterms:CredentialAlignmentObject"
+      ],
+      "targetscheme": [
+        "ceterms:FinancialAssistance"
+      ],
+      "targetschemevalues": [
+        "financialAid:AcademicAssistantship",
+        "financialAid:Apprenticeship",
+        "financialAid:CoOperative",
+        "financialAid:DoDTuitionAssistance",
+        "financialAid:FederalGrant",
+        "financialAid:FederalScholarship",
+        "financialAid:FederalSubsidizedLoan",
+        "financialAid:FederalUnsubsidizedLoan",
+        "financialAid:FederalWorkStudy",
+        "financialAid:General",
+        "financialAid:Grant",
+        "financialAid:InstitutionalGrant",
+        "financialAid:InstitutionalLoan",
+        "financialAid:InstitutionalScholarship",
+        "financialAid:Internship",
+        "financialAid:Loan",
+        "financialAid:LoanForgivenessProgram",
+        "financialAid:Military",
+        "financialAid:OtherGrant",
+        "financialAid:OtherLoan",
+        "financialAid:OtherOnCampusWork",
+        "financialAid:OtherScholarship",
+        "financialAid:ParentPLUSLoan",
+        "financialAid:PellGrant",
+        "financialAid:Post911GIBill",
+        "financialAid:PrivateGrant",
+        "financialAid:PrivateLoan",
+        "financialAid:PrivateScholarship",
+        "financialAid:PromiseProgram",
+        "financialAid:Scholarship",
+        "financialAid:StateLocalGrant",
+        "financialAid:StateLocalLoan",
+        "financialAid:StateLocalMilitaryAssistance",
+        "financialAid:StateLocalScholarship",
+        "financialAid:StateLocalWork",
+        "financialAid:Stipend",
+        "financialAid:VEAP",
+        "financialAid:VocationalRehabilitation",
+        "financialAid:WIOA",
+        "financialAid:WorkBased"
+      ]
+    },
+    {
+      "uri": "ceterms:financialAssistanceValue",
+      "multivalue": true,
+      "label": {
+        "en-US": "Financial Assistance Value"
+      },
+      "description": {
+        "en-US": "Description of the amount of financial assistance available."
+      },
+      "valuetype": [
+        "schema:QuantitativeValue"
+      ]
+    },
+    {
+      "uri": "ceterms:identifier",
+      "multivalue": true,
+      "label": {
+        "en-US": "Identifier"
+      },
+      "description": {
+        "en-US": "Alphanumeric token that identifies this resource and information about the token's originating context or scheme."
+      },
+      "usageNote": {
+        "en-US": "Where a specific property for the originating context or scheme exists, such as ceterms:opeID, ceterms:ncesID, ceterms:leiCode, etc., use that property instead of this one. Where the identifier has no nameable originating context or scheme other than that of the resource being identified, ceterms:codedNotation may be used."
+      },
+      "valuetype": [
+        "ceterms:IdentifierValue"
+      ]
+    },
+    {
+      "uri": "ceterms:name",
+      "multivalue": false,
+      "label": {
+        "en-US": "Name"
+      },
+      "description": {
+        "en-US": "Name or title of the resource."
+      },
+      "valuetype": [
+        "rdf:langString"
+      ]
+    },
+    {
+      "uri": "ceterms:offeredBy",
+      "multivalue": true,
+      "label": {
+        "en-US": "Offered By"
+      },
+      "description": {
+        "en-US": "Agent that offers the resource."
+      },
+      "valuetype": [
+        "ceterms:CredentialOrganization",
+        "ceterms:Organization",
+        "ceterms:QACredentialOrganization"
+      ]
+    },
+    {
+      "uri": "ceterms:requires",
+      "multivalue": true,
+      "label": {
+        "en-US": "Requires"
+      },
+      "description": {
+        "en-US": "Requirement or set of requirements for this resource."
+      },
+      "usageNote": {
+        "en-US": "Consider using the more specific subproperties of requires such as prerequisite, coPrerequisite, entryCondition, and corequisite, where appropriate."
+      },
+      "valuetype": [
+        "ceasn:Competency",
+        "ceterms:AcademicCertificate",
+        "ceterms:ApprenticeshipCertificate",
+        "ceterms:AssessmentProfile",
+        "ceterms:AssociateDegree",
+        "ceterms:AssociateOfAppliedArtsDegree",
+        "ceterms:AssociateOfAppliedScienceDegree",
+        "ceterms:AssociateOfArtsDegree",
+        "ceterms:AssociateOfScienceDegree",
+        "ceterms:BachelorDegree",
+        "ceterms:BachelorOfArtsDegree",
+        "ceterms:BachelorOfScienceDegree",
+        "ceterms:Badge",
+        "ceterms:BasicTechnicalCertificate",
+        "ceterms:Certificate",
+        "ceterms:CertificateOfCompletion",
+        "ceterms:CertificateOfParticipation",
+        "ceterms:Certification",
+        "ceterms:ConditionProfile",
+        "ceterms:Course",
+        "ceterms:CredentialAlignmentObject",
+        "ceterms:Degree",
+        "ceterms:DigitalBadge",
+        "ceterms:Diploma",
+        "ceterms:DoctoralDegree",
+        "ceterms:GeneralEducationDevelopment",
+        "ceterms:GeneralEducationLevel1Certificate",
+        "ceterms:GeneralEducationLevel2Certificate",
+        "ceterms:HigherEducationLevel1Certificate",
+        "ceterms:HigherEducationLevel2Certificate",
+        "ceterms:Job",
+        "ceterms:JourneymanCertificate",
+        "ceterms:LearningOpportunityProfile",
+        "ceterms:LearningProgram",
+        "ceterms:License",
+        "ceterms:MasterCertificate",
+        "ceterms:MasterDegree",
+        "ceterms:MasterOfArtsDegree",
+        "ceterms:MasterOfScienceDegree",
+        "ceterms:MicroCredential",
+        "ceterms:Occupation",
+        "ceterms:OpenBadge",
+        "ceterms:PostBaccalaureateCertificate",
+        "ceterms:PostMasterCertificate",
+        "ceterms:PreApprenticeshipCertificate",
+        "ceterms:ProfessionalCertificate",
+        "ceterms:ProfessionalDoctorate",
+        "ceterms:ProficiencyCertificate",
+        "ceterms:QualityAssuranceCredential",
+        "ceterms:ResearchDoctorate",
+        "ceterms:SecondaryEducationCertificate",
+        "ceterms:SecondarySchoolDiploma",
+        "ceterms:SpecialistDegree",
+        "ceterms:TechnicalLevel1Certificate",
+        "ceterms:TechnicalLevel2Certificate",
+        "ceterms:TechnicalLevel3Certificate",
+        "ceterms:WorkBasedLearningCertificate",
+        "ceterms:WorkRole"
+      ]
+    },
+    {
+      "uri": "ceterms:subjectWebpage",
+      "multivalue": false,
+      "label": {
+        "en-US": "Subject Webpage"
+      },
+      "description": {
+        "en-US": "Webpage that describes this entity."
+      },
+      "comment": {
+        "en-US": "The web page being referenced describes the entity. The value of subjectWebpage is an authoritative location for information about the subject but should not be assumed to be a persistent identifier of the subject."
+      },
+      "valuetype": [
+        "xsd:anyURI"
+      ]
+    }
+  ]
+}
