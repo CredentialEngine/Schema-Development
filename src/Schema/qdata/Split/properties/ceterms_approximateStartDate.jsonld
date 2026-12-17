@@ -1,0 +1,41 @@
+{
+  "@context": "https://credreg.net/qdata/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceterms:approximateStartDate",
+  "rdfs:label": {
+    "en-US": "Approximate Start Date"
+  },
+  "rdfs:comment": {
+    "en-US": "Approximate date the validity or usefulness of the information in this resource begins."
+  },
+  "dct:description": {
+    "en-US": "The value should be in ISO 8601 date format; specifically YYYY or YYY-MM."
+  },
+  "vann:usageNote": {
+    "en-US": "Values may be just a year (e.g. 2026) or a year and a month (e.g. (2026-05).  If the full date, i.e. year, month and day, are known use ceterms:startDate."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/qdata/termhistory/ceterms/approximateStartDate/json",
+  "schema:domainIncludes": [
+    "ceterms:AccreditAction",
+    "ceterms:AdvancedStandingAction",
+    "ceterms:ApproveAction",
+    "ceterms:CollectionMember",
+    "ceterms:CostManifest",
+    "ceterms:CostProfile",
+    "ceterms:CredentialingAction",
+    "ceterms:OfferAction",
+    "ceterms:RecognizeAction",
+    "ceterms:RegistrationAction",
+    "ceterms:RegulateAction",
+    "ceterms:RenewAction",
+    "ceterms:RevokeAction",
+    "ceterms:RightsAction",
+    "ceterms:TransferValueProfile",
+    "ceterms:WorkforceDemandAction",
+    "qdata:DataSetTimeFrame"
+  ],
+  "schema:rangeIncludes": [
+    "schema:Date"
+  ]
+}

@@ -8,6 +8,9 @@
   "rdfs:comment": {
     "en-US": "Date the organization ceased operations or ceased to exist."
   },
+  "vann:usageNote": {
+    "en-US": "Values should be a full date, i.e. year, month and day; if the day or month are not known use ceterms:approximateClosingDate instead."
+  },
   "vs:term_status": "vs:unstable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/closingDate/json",
   "schema:domainIncludes": [

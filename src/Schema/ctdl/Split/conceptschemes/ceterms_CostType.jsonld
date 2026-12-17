@@ -52,6 +52,7 @@
     "costType:Meals",
     "costType:MixedFees",
     "costType:OptionalCharges",
+    "costType:PersonalExpenses",
     "costType:ProcessingFee",
     "costType:ProgramSpecificFee",
     "costType:ReexaminationFee",

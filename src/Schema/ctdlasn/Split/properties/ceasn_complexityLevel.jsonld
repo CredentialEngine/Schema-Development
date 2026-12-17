@@ -1,21 +1,22 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:complexityLevel",
-    "@type": "rdf:Property",
-    "owl:equivalentProperty": [
-        "asn:complexityLevel"
-    ],
-    "rdfs:comment": {
-        "en-US": "The expected performance level of a learner or professional as defined by a competency."
-    },
-    "rdfs:label": {
-        "en-US": "Complexity Level"
-    },
-    "schema:domainIncludes": [
-        "ceasn:Competency"
-    ],
-    "schema:rangeIncludes": [
-        "skos:Concept"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:complexityLevel",
+  "rdfs:label": {
+    "en-US": "Complexity Level"
+  },
+  "rdfs:comment": {
+    "en-US": "The expected performance level of a learner or professional as defined by a competency."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/complexityLevel/json",
+  "schema:domainIncludes": [
+    "ceasn:Competency"
+  ],
+  "schema:rangeIncludes": [
+    "skos:Concept"
+  ],
+  "owl:equivalentProperty": [
+    "asn:complexityLevel"
+  ]
 }

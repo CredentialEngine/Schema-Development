@@ -1,0 +1,22 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceterms:requiresCondition",
+  "rdfs:label": {
+    "en-US": "Requires Condition"
+  },
+  "rdfs:comment": {
+    "en-US": "Subsidiary condition which is required to fulfill the parent ConditionProfile."
+  },
+  "vann:usageNote": {
+    "en-US": "Use when it is necessary to combine several ConditionProfiles using the logical AND operation, for example when those ConditionProfiles have constraints on them."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/requiresCondition/json",
+  "schema:domainIncludes": [
+    "ceterms:ConditionProfile"
+  ],
+  "schema:rangeIncludes": [
+    "ceterms:ConditionProfile"
+  ]
+}

@@ -6,7 +6,7 @@
     "en-US": "Constraint"
   },
   "rdfs:comment": {
-    "en-US": "Resource that identifies the parameters defining a limitation or restriction applicable to candidate pathway components."
+    "en-US": "Resource that identifies the parameters defining a limitation or restriction applicable to candidate pathway components or condition profiles."
   },
   "vs:term_status": "vs:unstable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/Constraint/json",

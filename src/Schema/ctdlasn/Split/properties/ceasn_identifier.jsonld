@@ -1,22 +1,23 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:identifier",
-    "@type": "rdf:Property",
-    "owl:equivalentProperty": [
-        "asn:identifier"
-    ],
-    "rdfs:comment": {
-        "en-US": "An alternative URI by which this competency framework or competency is identified."
-    },
-    "rdfs:label": {
-        "en-US": "Identifier"
-    },
-    "schema:domainIncludes": [
-        "ceasn:Competency",
-        "ceasn:CompetencyFramework"
-    ],
-    "schema:rangeIncludes": [
-        "xsd:anyURI"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:identifier",
+  "rdfs:label": {
+    "en-US": "Identifier"
+  },
+  "rdfs:comment": {
+    "en-US": "An alternative URI by which this competency framework or competency is identified."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/identifier/json",
+  "schema:domainIncludes": [
+    "ceasn:Competency",
+    "ceasn:CompetencyFramework"
+  ],
+  "schema:rangeIncludes": [
+    "xsd:anyURI"
+  ],
+  "owl:equivalentProperty": [
+    "asn:identifier"
+  ]
 }

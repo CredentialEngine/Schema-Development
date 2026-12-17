@@ -1,12 +1,21 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:RubricLevel",
-    "@type": "rdfs:Class",
-    "rdfs:comment": {
-        "en-US": "Level or quality indicator used with Rubric Criteria."
-    },
-    "rdfs:label": {
-        "en-US": "Rubric Level"
-    },
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdfs:Class",
+  "@id": "ceasn:RubricLevel",
+  "rdfs:label": {
+    "en-US": "Rubric Level"
+  },
+  "rdfs:comment": {
+    "en-US": "Level or quality indicator used with Rubric Criteria."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/RubricLevel/json",
+  "meta:domainFor": [
+    "asn:hasProgressionLevel",
+    "ceasn:codedNotation",
+    "ceasn:description",
+    "ceasn:hasCriterionLevel",
+    "ceasn:listID",
+    "ceasn:name"
+  ]
 }

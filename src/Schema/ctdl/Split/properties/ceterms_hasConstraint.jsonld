@@ -11,7 +11,8 @@
   "vs:term_status": "vs:unstable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/hasConstraint/json",
   "schema:domainIncludes": [
-    "ceterms:ComponentCondition"
+    "ceterms:ComponentCondition",
+    "ceterms:ConditionProfile"
   ],
   "schema:rangeIncludes": [
     "ceterms:Constraint"

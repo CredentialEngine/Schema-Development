@@ -6,14 +6,16 @@
     "en-US": "Is Specialization Of"
   },
   "rdfs:comment": {
-    "en-US": "Less specialized profession, trade, or career field that encompasses the one being described."
+    "en-US": "Less specialized profession, trade, career field or industry that encompasses the one being described."
   },
   "vs:term_status": "vs:stable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/isSpecializationOf/json",
   "schema:domainIncludes": [
+    "ceterms:Industry",
     "ceterms:Occupation"
   ],
   "schema:rangeIncludes": [
+    "ceterms:Industry",
     "ceterms:Occupation"
   ]
 }

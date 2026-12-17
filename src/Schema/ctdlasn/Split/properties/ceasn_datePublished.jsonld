@@ -1,0 +1,26 @@
+{
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:datePublished",
+  "rdfs:label": {
+    "en-US": "Date Published"
+  },
+  "rdfs:comment": {
+    "en-US": "Date on which the resource was published or made available."
+  },
+  "vann:usageNote": {
+    "en-US": "Values should be a full date, i.e. year, month and day; if the day or month are not known use ceasn:ApproximateDatePublished instead."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/datePublished/json",
+  "rdfs:subPropertyOf": [
+    "dct:issued"
+  ],
+  "schema:domainIncludes": [
+    "ceterms:PriorLearningPolicy",
+    "qdata:DataSetProfile"
+  ],
+  "schema:rangeIncludes": [
+    "xsd:date"
+  ]
+}

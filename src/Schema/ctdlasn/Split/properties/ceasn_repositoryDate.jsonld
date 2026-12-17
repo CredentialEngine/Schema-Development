@@ -1,21 +1,22 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:repositoryDate",
-    "@type": "rdf:Property",
-    "owl:equivalentProperty": [
-        "asn:repositoryDate"
-    ],
-    "rdfs:comment": {
-        "en-US": "The date this competency framework was added to the repository."
-    },
-    "rdfs:label": {
-        "en-US": "Repository Date"
-    },
-    "schema:domainIncludes": [
-        "ceasn:CompetencyFramework"
-    ],
-    "schema:rangeIncludes": [
-        "xsd:date"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:repositoryDate",
+  "rdfs:label": {
+    "en-US": "Repository Date"
+  },
+  "rdfs:comment": {
+    "en-US": "The date this competency framework was added to the repository."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/repositoryDate/json",
+  "schema:domainIncludes": [
+    "ceasn:CompetencyFramework"
+  ],
+  "schema:rangeIncludes": [
+    "xsd:date"
+  ],
+  "owl:equivalentProperty": [
+    "asn:repositoryDate"
+  ]
 }

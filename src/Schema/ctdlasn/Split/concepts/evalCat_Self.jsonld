@@ -1,18 +1,19 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "evalCat:Self",
-    "@type": "skos:Concept",
-    "skos:definition": {
-        "en-US": "Evaluator is the person or group being evaluated."
-    },
-    "skos:inScheme": [
-        "ceasn:EvaluatorCategory"
-    ],
-    "skos:prefLabel": {
-        "en-US": "Self"
-    },
-    "skos:topConceptOf": [
-        "ceasn:EvaluatorCategory"
-    ],
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "skos:Concept",
+  "@id": "evalCat:Self",
+  "skos:prefLabel": {
+    "en-US": "Self"
+  },
+  "skos:definition": {
+    "en-US": "Evaluator is the person or group being evaluated."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/evalCat/Self/json",
+  "skos:inScheme": [
+    "ceasn:EvaluatorCategory"
+  ],
+  "skos:topConceptOf": [
+    "ceasn:EvaluatorCategory"
+  ]
 }

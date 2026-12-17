@@ -1,26 +1,27 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:alignTo",
-    "@type": "rdf:Property",
-    "dct:description": {
-        "en-US": "An alignment is an assertion of some degree of equivalency between the subject and the object of the assertion."
-    },
-    "owl:equivalentProperty": [
-        "asn:alignTo"
-    ],
-    "rdfs:comment": {
-        "en-US": "A competency framework or competency to which this competency framework or competency is aligned."
-    },
-    "rdfs:label": {
-        "en-US": "Align To"
-    },
-    "schema:domainIncludes": [
-        "ceasn:Competency",
-        "ceasn:CompetencyFramework"
-    ],
-    "schema:rangeIncludes": [
-        "ceasn:Competency",
-        "ceasn:CompetencyFramework"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:alignTo",
+  "rdfs:label": {
+    "en-US": "Align To"
+  },
+  "rdfs:comment": {
+    "en-US": "A competency framework or competency to which this competency framework or competency is aligned."
+  },
+  "dct:description": {
+    "en-US": "An alignment is an assertion of some degree of equivalency between the subject and the object of the assertion."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/alignTo/json",
+  "schema:domainIncludes": [
+    "ceasn:Competency",
+    "ceasn:CompetencyFramework"
+  ],
+  "schema:rangeIncludes": [
+    "ceasn:Competency",
+    "ceasn:CompetencyFramework"
+  ],
+  "owl:equivalentProperty": [
+    "asn:alignTo"
+  ]
 }

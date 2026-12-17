@@ -1,19 +1,20 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "skos:definition",
-    "@type": "rdf:Property",
-    "rdfs:comment": {
-        "en-US": "Supplies a complete explanation of the intended meaning of a concept."
-    },
-    "rdfs:label": {
-        "en-US": "Definition"
-    },
-    "schema:domainIncludes": [
-        "asn:ProgressionLevel",
-        "skos:Concept"
-    ],
-    "schema:rangeIncludes": [
-        "rdf:langString"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "skos:definition",
+  "rdfs:label": {
+    "en-US": "Definition"
+  },
+  "rdfs:comment": {
+    "en-US": "Supplies a complete explanation of the intended meaning of a concept."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/skos/definition/json",
+  "schema:domainIncludes": [
+    "asn:ProgressionLevel",
+    "skos:Concept"
+  ],
+  "schema:rangeIncludes": [
+    "rdf:langString"
+  ]
 }

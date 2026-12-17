@@ -30,7 +30,6 @@
     "ceterms:CertificateOfParticipation",
     "ceterms:Certification",
     "ceterms:Course",
-    "ceterms:Credential",
     "ceterms:CredentialOrganization",
     "ceterms:CredentialType",
     "ceterms:Degree",

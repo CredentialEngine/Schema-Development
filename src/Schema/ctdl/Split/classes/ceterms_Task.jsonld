@@ -12,7 +12,9 @@
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/Task/json",
   "meta:domainFor": [
     "ceasn:abilityEmbodied",
+    "ceasn:approximateDateModified",
     "ceasn:comment",
+    "ceasn:dateModified",
     "ceasn:hasChild",
     "ceasn:isChildOf",
     "ceasn:knowledgeEmbodied",
@@ -33,6 +35,7 @@
     "ceterms:identifier",
     "ceterms:inCatalog",
     "ceterms:isMemberOf",
+    "ceterms:isSimilarTo",
     "ceterms:lifeCycleStatusType",
     "ceterms:maintenanceProcess",
     "ceterms:name",

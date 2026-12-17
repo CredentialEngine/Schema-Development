@@ -1,21 +1,22 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "evalCat:Peer",
-    "@type": "skos:Concept",
-    "dct:description": {
-        "en-US": "Peers may be people taking the same course or in similar job roles."
-    },
-    "skos:definition": {
-        "en-US": "Evaluator is one or more peers of the person, group, or thing being evaluated."
-    },
-    "skos:inScheme": [
-        "ceasn:EvaluatorCategory"
-    ],
-    "skos:prefLabel": {
-        "en-US": "Peer"
-    },
-    "skos:topConceptOf": [
-        "ceasn:EvaluatorCategory"
-    ],
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "skos:Concept",
+  "@id": "evalCat:Peer",
+  "skos:prefLabel": {
+    "en-US": "Peer"
+  },
+  "skos:definition": {
+    "en-US": "Evaluator is one or more peers of the person, group, or thing being evaluated."
+  },
+  "dct:description": {
+    "en-US": "Peers may be people taking the same course or in similar job roles."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/evalCat/Peer/json",
+  "skos:inScheme": [
+    "ceasn:EvaluatorCategory"
+  ],
+  "skos:topConceptOf": [
+    "ceasn:EvaluatorCategory"
+  ]
 }

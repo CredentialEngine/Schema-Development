@@ -1,12 +1,21 @@
 {
-    "@context": "https://credreg.net/qdata/schema/context/json",
-    "@type": "rdfs:Class",
-    "@id": "qdata:DataSetService",
-    "rdfs:label": {
-        "en-US": "Data Set Service"
-    },
-    "rdfs:comment": {
-        "en-US": "A service that provides access to one or more datasets or data processing functions."
-    },
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/qdata/schema/context/json",
+  "@type": "rdfs:Class",
+  "@id": "qdata:DataSetService",
+  "rdfs:label": {
+    "en-US": "Data Set Service"
+  },
+  "rdfs:comment": {
+    "en-US": "A service that provides access to one or more datasets or data processing functions."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/qdata/termhistory/qdata/DataSetService/json",
+  "meta:domainFor": [
+    "ceasn:license",
+    "ceasn:rights",
+    "ceterms:alternateName",
+    "ceterms:description",
+    "ceterms:name",
+    "ceterms:subjectWebpage"
+  ]
 }

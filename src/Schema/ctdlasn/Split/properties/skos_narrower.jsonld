@@ -1,20 +1,21 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "skos:narrower",
-    "@type": "rdf:Property",
-    "rdfs:comment": {
-        "en-US": "Concept that is narrower in some way than this concept."
-    },
-    "rdfs:label": {
-        "en-US": "Narrower"
-    },
-    "schema:domainIncludes": [
-        "asn:ProgressionLevel",
-        "skos:Concept"
-    ],
-    "schema:rangeIncludes": [
-        "asn:ProgressionLevel",
-        "skos:Concept"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "skos:narrower",
+  "rdfs:label": {
+    "en-US": "Narrower"
+  },
+  "rdfs:comment": {
+    "en-US": "Concept that is narrower in some way than this concept."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/skos/narrower/json",
+  "schema:domainIncludes": [
+    "asn:ProgressionLevel",
+    "skos:Concept"
+  ],
+  "schema:rangeIncludes": [
+    "asn:ProgressionLevel",
+    "skos:Concept"
+  ]
 }

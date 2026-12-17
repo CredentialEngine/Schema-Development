@@ -1,15 +1,30 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "asn:ProgressionLevel",
-    "@type": "rdfs:Class",
-    "rdfs:comment": {
-        "en-US": "Identifiable point along a developmental progression of competence, achievement or temporal position."
-    },
-    "rdfs:label": {
-        "en-US": "Progression Level"
-    },
-    "rdfs:subClassOf": [
-        "skos:Concept"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdfs:Class",
+  "@id": "asn:ProgressionLevel",
+  "rdfs:label": {
+    "en-US": "Progression Level"
+  },
+  "rdfs:comment": {
+    "en-US": "Identifiable point along a developmental progression of competence, achievement or temporal position."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/asn/ProgressionLevel/json",
+  "rdfs:subClassOf": [
+    "skos:Concept"
+  ],
+  "meta:domainFor": [
+    "ceasn:inProgressionModel",
+    "ceterms:ctid",
+    "ceterms:precededBy",
+    "ceterms:precedes",
+    "ceterms:sameAs",
+    "skos:broader",
+    "skos:definition",
+    "skos:narrower",
+    "skos:notation",
+    "skos:note",
+    "skos:prefLabel",
+    "skos:topConceptOf"
+  ]
 }

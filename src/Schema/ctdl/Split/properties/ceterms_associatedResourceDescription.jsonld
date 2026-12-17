@@ -1,0 +1,25 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceterms:associatedResourceDescription",
+  "rdfs:label": {
+    "en-US": "Associated Resource Description"
+  },
+  "rdfs:comment": {
+    "en-US": "Description of resources that support, supplement or are referenced during learning and assessment to which access may be required or recommended."
+  },
+  "vann:usageNote": {
+    "en-US": "Where appropriate the description of the associated resource should include factors such as whether the resource is required or recommended."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/associatedResourceDescription/json",
+  "schema:domainIncludes": [
+    "ceterms:AssessmentProfile",
+    "ceterms:Course",
+    "ceterms:LearningOpportunityProfile",
+    "ceterms:LearningProgram"
+  ],
+  "schema:rangeIncludes": [
+    "rdf:langString"
+  ]
+}

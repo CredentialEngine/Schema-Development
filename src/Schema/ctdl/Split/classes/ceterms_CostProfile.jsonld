@@ -15,6 +15,8 @@
   ],
   "meta:domainFor": [
     "ceterms:alternateName",
+    "ceterms:approximateEndDate",
+    "ceterms:approximateStartDate",
     "ceterms:audienceType",
     "ceterms:condition",
     "ceterms:costDetails",
@@ -22,6 +24,7 @@
     "ceterms:description",
     "ceterms:directCostType",
     "ceterms:endDate",
+    "ceterms:hasRegulatoryInformation",
     "ceterms:jurisdiction",
     "ceterms:name",
     "ceterms:paymentPattern",

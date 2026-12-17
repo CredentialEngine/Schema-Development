@@ -1,15 +1,30 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:RubricCriterion",
-    "@type": "rdfs:Class",
-    "owl:equivalentClass": [
-        "asn:RubricCriterion"
-    ],
-    "rdfs:comment": {
-        "en-US": "Resource providing explicit criteria for ensuring specific and measurable evaluation."
-    },
-    "rdfs:label": {
-        "en-US": "Rubric Criterion"
-    },
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdfs:Class",
+  "@id": "ceasn:RubricCriterion",
+  "rdfs:label": {
+    "en-US": "Rubric Criterion"
+  },
+  "rdfs:comment": {
+    "en-US": "Resource providing explicit criteria for ensuring specific and measurable evaluation."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/RubricCriterion/json",
+  "owl:equivalentClass": [
+    "asn:RubricCriterion"
+  ],
+  "meta:domainFor": [
+    "asn:hasProgressionLevel",
+    "ceasn:codedNotation",
+    "ceasn:description",
+    "ceasn:hasCriterionCategory",
+    "ceasn:hasCriterionLevel",
+    "ceasn:listID",
+    "ceasn:name",
+    "ceasn:weight",
+    "ceterms:ctid",
+    "ceterms:isSimilarTo",
+    "ceterms:targetCompetency",
+    "ceterms:targetTask"
+  ]
 }

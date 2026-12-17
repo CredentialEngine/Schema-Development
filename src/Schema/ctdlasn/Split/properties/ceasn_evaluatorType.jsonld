@@ -1,18 +1,22 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:evaluatorType",
-    "@type": "rdf:Property",
-    "rdfs:comment": {
-        "en-US": "Type of evaluator; select from an existing enumeration of such types."
-    },
-    "rdfs:label": {
-        "en-US": "Evaluator Type"
-    },
-    "schema:domainIncludes": [
-        "ceasn:Rubric"
-    ],
-    "schema:rangeIncludes": [
-        "skos:Concept"
-    ],
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:evaluatorType",
+  "rdfs:label": {
+    "en-US": "Evaluator Type"
+  },
+  "rdfs:comment": {
+    "en-US": "Type of evaluator; select from an existing enumeration of such types."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/evaluatorType/json",
+  "schema:domainIncludes": [
+    "ceasn:Rubric"
+  ],
+  "schema:rangeIncludes": [
+    "skos:Concept"
+  ],
+  "meta:targetScheme": [
+    "ceasn:EvaluatorCategory"
+  ]
 }

@@ -1,23 +1,24 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:substantiatingOrganization",
-    "@type": "rdf:Property",
-    "rdfs:comment": {
-        "en-US": "Aspects of the referenced Organization provide some justification that the resource being described is useful."
-    },
-    "rdfs:label": {
-        "en-US": "Substantiating Organization"
-    },
-    "rdfs:subPropertyOf": [
-        "ceasn:substantiatingResource"
-    ],
-    "schema:domainIncludes": [
-        "ceasn:Competency"
-    ],
-    "schema:rangeIncludes": [
-        "ceterms:CredentialOrganization",
-        "ceterms:Organization",
-        "ceterms:QACredentialOrganization"
-    ],
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:substantiatingOrganization",
+  "rdfs:label": {
+    "en-US": "Substantiating Organization"
+  },
+  "rdfs:comment": {
+    "en-US": "Aspects of the referenced Organization provide some justification that the resource being described is useful."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/substantiatingOrganization/json",
+  "rdfs:subPropertyOf": [
+    "ceasn:substantiatingResource"
+  ],
+  "schema:domainIncludes": [
+    "ceasn:Competency"
+  ],
+  "schema:rangeIncludes": [
+    "ceterms:CredentialOrganization",
+    "ceterms:Organization",
+    "ceterms:QACredentialOrganization"
+  ]
 }

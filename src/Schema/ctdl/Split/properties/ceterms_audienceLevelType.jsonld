@@ -37,7 +37,6 @@
     "ceterms:Certification",
     "ceterms:ConditionProfile",
     "ceterms:Course",
-    "ceterms:Credential",
     "ceterms:CredentialType",
     "ceterms:Degree",
     "ceterms:DigitalBadge",

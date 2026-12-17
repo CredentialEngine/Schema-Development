@@ -13,10 +13,10 @@
   },
   "vs:term_status": "vs:unstable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/costType/PersonalExpenses/json",
-  "skos:broader": [
+  "skos:inScheme": [
     "ceterms:CostType"
   ],
-  "skos:inScheme": [
+  "skos:topConceptOf": [
     "ceterms:CostType"
   ]
 }

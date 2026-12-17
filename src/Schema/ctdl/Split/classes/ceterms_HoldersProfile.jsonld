@@ -19,6 +19,8 @@
   ],
   "meta:domainFor": [
     "ceterms:alternateName",
+    "ceterms:approximateDateEffective",
+    "ceterms:approximateExpirationDate",
     "ceterms:dateEffective",
     "ceterms:demographicInformation",
     "ceterms:description",

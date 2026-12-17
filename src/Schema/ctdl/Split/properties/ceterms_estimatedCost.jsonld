@@ -31,7 +31,6 @@
     "ceterms:ConditionProfile",
     "ceterms:CostManifest",
     "ceterms:Course",
-    "ceterms:Credential",
     "ceterms:Degree",
     "ceterms:DigitalBadge",
     "ceterms:Diploma",

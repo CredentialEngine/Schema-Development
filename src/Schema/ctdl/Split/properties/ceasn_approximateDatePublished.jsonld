@@ -1,0 +1,6 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:approximateDatePublished",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceasn/approximateDatePublished/json"
+}

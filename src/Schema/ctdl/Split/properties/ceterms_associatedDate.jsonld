@@ -1,0 +1,19 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceterms:associatedDate",
+  "rdfs:label": {
+    "en-US": "Associated Date"
+  },
+  "rdfs:comment": {
+    "en-US": "Statement of a date made as part of a StructuredStatement, the meaning of which is indicated by the statementType property."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/associatedDate/json",
+  "schema:domainIncludes": [
+    "ceterms:StructuredStatement"
+  ],
+  "schema:rangeIncludes": [
+    "xsd:date"
+  ]
+}

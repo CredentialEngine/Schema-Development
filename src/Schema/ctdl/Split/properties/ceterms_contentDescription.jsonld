@@ -1,0 +1,25 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceterms:contentDescription",
+  "rdfs:label": {
+    "en-US": "Content Description"
+  },
+  "rdfs:comment": {
+    "en-US": "Description of the topics, concepts, theories, and practices addressed by a learning opportunity, program, course or assessment."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/contentDescription/json",
+  "rdfs:subPropertyOf": [
+    "ceterms:description"
+  ],
+  "schema:domainIncludes": [
+    "ceterms:AssessmentProfile",
+    "ceterms:Course",
+    "ceterms:LearningOpportunityProfile",
+    "ceterms:LearningProgram"
+  ],
+  "schema:rangeIncludes": [
+    "rdf:langString"
+  ]
+}

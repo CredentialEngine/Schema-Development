@@ -1,21 +1,22 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "evalCat:External",
-    "@type": "skos:Concept",
-    "dct:description": {
-        "en-US": "Evaluator is typically independent of the person, group, or thing being evaluated."
-    },
-    "skos:definition": {
-        "en-US": "Evaluator is an agent who is outside the context of the person, group, or thing being evaluated."
-    },
-    "skos:inScheme": [
-        "ceasn:EvaluatorCategory"
-    ],
-    "skos:prefLabel": {
-        "en-US": "External"
-    },
-    "skos:topConceptOf": [
-        "ceasn:EvaluatorCategory"
-    ],
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "skos:Concept",
+  "@id": "evalCat:External",
+  "skos:prefLabel": {
+    "en-US": "External"
+  },
+  "skos:definition": {
+    "en-US": "Evaluator is an agent who is outside the context of the person, group, or thing being evaluated."
+  },
+  "dct:description": {
+    "en-US": "Evaluator is typically independent of the person, group, or thing being evaluated."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/evalCat/External/json",
+  "skos:inScheme": [
+    "ceasn:EvaluatorCategory"
+  ],
+  "skos:topConceptOf": [
+    "ceasn:EvaluatorCategory"
+  ]
 }

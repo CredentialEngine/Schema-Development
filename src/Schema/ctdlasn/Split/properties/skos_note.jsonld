@@ -1,19 +1,20 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "skos:note",
-    "@type": "rdf:Property",
-    "rdfs:comment": {
-        "en-US": "Annotations to the concept for purposes of general documentation."
-    },
-    "rdfs:label": {
-        "en-US": "Note"
-    },
-    "schema:domainIncludes": [
-        "asn:ProgressionLevel",
-        "skos:Concept"
-    ],
-    "schema:rangeIncludes": [
-        "rdf:langString"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "skos:note",
+  "rdfs:label": {
+    "en-US": "Note"
+  },
+  "rdfs:comment": {
+    "en-US": "Annotations to the concept for purposes of general documentation."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/skos/note/json",
+  "schema:domainIncludes": [
+    "asn:ProgressionLevel",
+    "skos:Concept"
+  ],
+  "schema:rangeIncludes": [
+    "rdf:langString"
+  ]
 }

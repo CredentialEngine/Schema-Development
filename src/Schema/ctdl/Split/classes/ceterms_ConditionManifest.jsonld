@@ -23,6 +23,7 @@
     "ceterms:description",
     "ceterms:developmentProcess",
     "ceterms:entryCondition",
+    "ceterms:identifier",
     "ceterms:maintenanceProcess",
     "ceterms:name",
     "ceterms:recommends",

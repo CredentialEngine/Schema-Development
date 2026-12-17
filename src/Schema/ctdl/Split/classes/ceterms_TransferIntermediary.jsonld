@@ -22,6 +22,7 @@
     "ceterms:ctid",
     "ceterms:description",
     "ceterms:developmentProcess",
+    "ceterms:identifier",
     "ceterms:inCatalog",
     "ceterms:intermediaryFor",
     "ceterms:maintenanceProcess",

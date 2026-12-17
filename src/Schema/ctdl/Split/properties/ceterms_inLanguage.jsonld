@@ -34,7 +34,6 @@
     "ceterms:Certification",
     "ceterms:Collection",
     "ceterms:Course",
-    "ceterms:Credential",
     "ceterms:CredentialType",
     "ceterms:Degree",
     "ceterms:DigitalBadge",

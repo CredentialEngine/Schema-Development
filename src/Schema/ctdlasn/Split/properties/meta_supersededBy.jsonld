@@ -1,0 +1,22 @@
+{
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "meta:supersededBy",
+  "rdfs:label": {
+    "en-US": "Superseded By"
+  },
+  "rdfs:comment": {
+    "en-US": "Indicates the entity that supersedes this entity."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/meta/supersededBy/json",
+  "schema:domainIncludes": [
+    "rdf:Class",
+    "rdf:Property",
+    "skos:Concept",
+    "skos:ConceptScheme"
+  ],
+  "schema:rangeIncludes": [
+    "xsd:anyURI"
+  ]
+}

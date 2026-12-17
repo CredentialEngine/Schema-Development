@@ -1,19 +1,27 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:EvaluatorCategory",
-    "@type": "skos:ConceptScheme",
-    "rdfs:comment": {
-        "en-US": "Category of agents that perform evaluation."
-    },
-    "rdfs:label": {
-        "en-US": "Evaluator Category"
-    },
-    "skos:hasTopConcept": [
-        "evalCat:Authority",
-        "evalCat:Automated",
-        "evalCat:External",
-        "evalCat:Peer",
-        "evalCat:Self"
-    ],
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "skos:ConceptScheme",
+  "@id": "ceasn:EvaluatorCategory",
+  "rdfs:label": {
+    "en-US": "Evaluator Category"
+  },
+  "rdfs:comment": {
+    "en-US": "Category of agents that perform evaluation."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/EvaluatorCategory/json",
+  "meta:hasConcept": [
+    "evalCat:Authority",
+    "evalCat:Automated",
+    "evalCat:External",
+    "evalCat:Peer",
+    "evalCat:Self"
+  ],
+  "skos:hasTopConcept": [
+    "evalCat:Authority",
+    "evalCat:Automated",
+    "evalCat:External",
+    "evalCat:Peer",
+    "evalCat:Self"
+  ]
 }

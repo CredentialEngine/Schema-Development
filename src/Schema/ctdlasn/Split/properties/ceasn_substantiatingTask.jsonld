@@ -1,21 +1,22 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:substantiatingTask",
-    "@type": "rdf:Property",
-    "rdfs:comment": {
-        "en-US": "Aspects of the referenced Task provide some justification that the resource being described is useful."
-    },
-    "rdfs:label": {
-        "en-US": "Substantiating Task"
-    },
-    "rdfs:subPropertyOf": [
-        "ceasn:substantiatingResource"
-    ],
-    "schema:domainIncludes": [
-        "ceasn:Competency"
-    ],
-    "schema:rangeIncludes": [
-        "ceterms:Task"
-    ],
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:substantiatingTask",
+  "rdfs:label": {
+    "en-US": "Substantiating Task"
+  },
+  "rdfs:comment": {
+    "en-US": "Aspects of the referenced Task provide some justification that the resource being described is useful."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/substantiatingTask/json",
+  "rdfs:subPropertyOf": [
+    "ceasn:substantiatingResource"
+  ],
+  "schema:domainIncludes": [
+    "ceasn:Competency"
+  ],
+  "schema:rangeIncludes": [
+    "ceterms:Task"
+  ]
 }

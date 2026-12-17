@@ -1,34 +1,35 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:rights",
-    "@type": "rdf:Property",
-    "owl:equivalentProperty": [
-        "dct:rights"
-    ],
-    "rdfs:comment": {
-        "en-US": "Information about rights held in and over this resource."
-    },
-    "rdfs:label": {
-        "en-US": "Rights"
-    },
-    "rdfs:subPropertyOf": [
-        "dc:rights"
-    ],
-    "schema:domainIncludes": [
-        "asn:ProgressionModel",
-        "ceasn:CompetencyFramework",
-        "ceasn:Rubric",
-        "ceterms:AlignmentMap",
-        "ceterms:PriorLearningPolicy",
-        "ceterms:QualificationsFramework",
-        "ceterms:TransferAgreement",
-        "qdata:DataSetDistribution",
-        "qdata:DataSetProfile",
-        "qdata:DataSetService",
-        "skos:ConceptScheme"
-    ],
-    "schema:rangeIncludes": [
-        "rdf:langString"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:rights",
+  "rdfs:label": {
+    "en-US": "Rights"
+  },
+  "rdfs:comment": {
+    "en-US": "Information about rights held in and over this resource."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/rights/json",
+  "rdfs:subPropertyOf": [
+    "dc:rights"
+  ],
+  "schema:domainIncludes": [
+    "asn:ProgressionModel",
+    "ceasn:CompetencyFramework",
+    "ceasn:Rubric",
+    "ceterms:AlignmentMap",
+    "ceterms:PriorLearningPolicy",
+    "ceterms:QualificationsFramework",
+    "ceterms:TransferAgreement",
+    "qdata:DataSetDistribution",
+    "qdata:DataSetProfile",
+    "qdata:DataSetService",
+    "skos:ConceptScheme"
+  ],
+  "schema:rangeIncludes": [
+    "rdf:langString"
+  ],
+  "owl:equivalentProperty": [
+    "dct:rights"
+  ]
 }

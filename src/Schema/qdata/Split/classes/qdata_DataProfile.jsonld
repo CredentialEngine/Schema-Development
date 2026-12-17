@@ -1,12 +1,49 @@
 {
-    "@context": "https://credreg.net/qdata/schema/context/json",
-    "@type": "rdfs:Class",
-    "@id": "qdata:DataProfile",
-    "rdfs:label": {
-        "en-US": "Data Profile"
-    },
-    "rdfs:comment": {
-        "en-US": "Entity describing the attributes of the data set, its subjects and their values."
-    },
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/qdata/schema/context/json",
+  "@type": "rdfs:Class",
+  "@id": "qdata:DataProfile",
+  "rdfs:label": {
+    "en-US": "Data Profile"
+  },
+  "rdfs:comment": {
+    "en-US": "Entity describing the attributes of the data set, its subjects and their values."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/qdata/termhistory/qdata/DataProfile/json",
+  "meta:domainFor": [
+    "ceterms:description",
+    "qdata:adjustment",
+    "qdata:dataAvailable",
+    "qdata:dataNotAvailable",
+    "qdata:demographicEarningsRate",
+    "qdata:demographicEmploymentRate",
+    "qdata:earningsAmount",
+    "qdata:earningsDefinition",
+    "qdata:earningsDistribution",
+    "qdata:earningsThreshold",
+    "qdata:employmentDefinition",
+    "qdata:employmentOutlook",
+    "qdata:employmentRate",
+    "qdata:facultyToStudentRatio",
+    "qdata:holdersInSet",
+    "qdata:incomeDeterminationType",
+    "qdata:industryRate",
+    "qdata:insufficientEmploymentCriteria",
+    "qdata:meetEmploymentCriteria",
+    "qdata:nonCompleters",
+    "qdata:nonHoldersInSet",
+    "qdata:occupationRate",
+    "qdata:passRate",
+    "qdata:regionalEarningsDistribution",
+    "qdata:regionalEmploymentRate",
+    "qdata:relatedEmployment",
+    "qdata:subjectExcluded",
+    "qdata:subjectsInSet",
+    "qdata:sufficientEmploymentCriteria",
+    "qdata:totalWIOACompleters",
+    "qdata:totalWIOAExiters",
+    "qdata:totalWIOAParticipants",
+    "qdata:unrelatedEmployment",
+    "qdata:workTimeThreshold"
+  ]
 }

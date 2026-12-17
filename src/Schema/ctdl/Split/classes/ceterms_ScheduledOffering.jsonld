@@ -30,6 +30,8 @@
     "ceterms:estimatedCost",
     "ceterms:estimatedDuration",
     "ceterms:hasSupportService",
+    "ceterms:identifier",
+    "ceterms:isSimilarTo",
     "ceterms:name",
     "ceterms:offeredBy",
     "ceterms:offerFrequencyType",

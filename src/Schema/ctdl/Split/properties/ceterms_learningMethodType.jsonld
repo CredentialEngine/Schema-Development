@@ -37,6 +37,7 @@
     "ceterms:DigitalBadge",
     "ceterms:Diploma",
     "ceterms:DoctoralDegree",
+    "ceterms:DurationProfile",
     "ceterms:GeneralEducationDevelopment",
     "ceterms:GeneralEducationLevel1Certificate",
     "ceterms:GeneralEducationLevel2Certificate",
@@ -66,6 +67,7 @@
     "ceterms:TechnicalLevel1Certificate",
     "ceterms:TechnicalLevel2Certificate",
     "ceterms:TechnicalLevel3Certificate",
+    "ceterms:ValueProfile",
     "ceterms:WorkBasedLearningCertificate"
   ],
   "schema:rangeIncludes": [

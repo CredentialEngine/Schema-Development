@@ -17,7 +17,7 @@
     "financialAid:VEAP",
     "financialAid:VocationalRehabilitation"
   ],
-  "owl:equivalentClass": [
+  "skos:exactMatch": [
     "ceds:001610"
   ],
   "skos:inScheme": [

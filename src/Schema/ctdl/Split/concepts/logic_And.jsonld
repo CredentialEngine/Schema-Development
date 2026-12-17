@@ -13,7 +13,7 @@
   },
   "vs:term_status": "vs:unstable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/logic/And/json",
-  "owl:equivalentClass": [
+  "skos:exactMatch": [
     "odrl2:and"
   ],
   "skos:inScheme": [

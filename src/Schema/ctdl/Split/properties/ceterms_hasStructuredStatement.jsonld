@@ -19,6 +19,7 @@
   "schema:domainIncludes": [
     "ceterms:EvaluationOutcome",
     "ceterms:PriorLearningPolicy",
+    "ceterms:RegulatoryInformation",
     "ceterms:TransferAgreement"
   ],
   "schema:rangeIncludes": [

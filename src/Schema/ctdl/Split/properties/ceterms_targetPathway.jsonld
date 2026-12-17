@@ -29,7 +29,6 @@
     "ceterms:CertificateOfParticipation",
     "ceterms:Certification",
     "ceterms:Course",
-    "ceterms:Credential",
     "ceterms:CredentialType",
     "ceterms:Degree",
     "ceterms:DigitalBadge",

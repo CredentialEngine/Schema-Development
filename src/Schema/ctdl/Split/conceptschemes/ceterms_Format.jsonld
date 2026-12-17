@@ -1,0 +1,19 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "skos:ConceptScheme",
+  "@id": "ceterms:Format",
+  "rdfs:label": {
+    "en-US": "Format"
+  },
+  "rdfs:comment": {
+    "en-US": "Types of file format, based on MIME types."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/Format/json",
+  "meta:hasConcept": [
+    "format:plainText"
+  ],
+  "skos:hasTopConcept": [
+    "format:plainText"
+  ]
+}

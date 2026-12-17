@@ -1,21 +1,22 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "asn:hasProgressionModel",
-    "@type": "rdf:Property",
-    "rdfs:comment": {
-        "en-US": "Reference to a progression model used."
-    },
-    "rdfs:label": {
-        "en-US": "Has Progression Model"
-    },
-    "schema:domainIncludes": [
-        "ceasn:CompetencyFramework",
-        "ceasn:Rubric",
-        "ceterms:Pathway",
-        "ceterms:QualificationsFramework"
-    ],
-    "schema:rangeIncludes": [
-        "asn:ProgressionModel"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "asn:hasProgressionModel",
+  "rdfs:label": {
+    "en-US": "Has Progression Model"
+  },
+  "rdfs:comment": {
+    "en-US": "Reference to a progression model used."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/asn/hasProgressionModel/json",
+  "schema:domainIncludes": [
+    "ceasn:CompetencyFramework",
+    "ceasn:Rubric",
+    "ceterms:Pathway",
+    "ceterms:QualificationsFramework"
+  ],
+  "schema:rangeIncludes": [
+    "asn:ProgressionModel"
+  ]
 }

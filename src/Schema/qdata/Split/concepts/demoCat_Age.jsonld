@@ -1,18 +1,19 @@
 {
-    "@context": "https://credreg.net/qdata/schema/context/json",
-    "@type": "skos:Concept",
-    "@id": "demoCat:Age",
-    "skos:prefLabel": {
-        "en-US": "Age"
-    },
-    "skos:definition": {
-        "en-US": "Means of indicating the age of subjects, typically categorized into age groups."
-    },
-    "vs:term_status": "vs:unstable",
-    "skos:inScheme": [
-        "qdata:DemographicCategory"
-    ],
-    "skos:topConceptOf": [
-        "qdata:DemographicCategory"
-    ]
+  "@context": "https://credreg.net/qdata/schema/context/json",
+  "@type": "skos:Concept",
+  "@id": "demoCat:Age",
+  "skos:prefLabel": {
+    "en-US": "Age"
+  },
+  "skos:definition": {
+    "en-US": "Means of indicating the age of subjects, typically categorized into age groups."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/qdata/termhistory/demoCat/Age/json",
+  "skos:inScheme": [
+    "qdata:DemographicCategory"
+  ],
+  "skos:topConceptOf": [
+    "qdata:DemographicCategory"
+  ]
 }

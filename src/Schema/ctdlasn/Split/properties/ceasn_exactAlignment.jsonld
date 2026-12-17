@@ -1,21 +1,22 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:exactAlignment",
-    "@type": "rdf:Property",
-    "owl:equivalentProperty": [
-        "asn:exactAlignment"
-    ],
-    "rdfs:comment": {
-        "en-US": "The relevant concepts in this competency and the referenced competency are coextensive."
-    },
-    "rdfs:label": {
-        "en-US": "Exact Alignment"
-    },
-    "schema:domainIncludes": [
-        "ceasn:Competency"
-    ],
-    "schema:rangeIncludes": [
-        "ceasn:Competency"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:exactAlignment",
+  "rdfs:label": {
+    "en-US": "Exact Alignment"
+  },
+  "rdfs:comment": {
+    "en-US": "The relevant concepts in this competency and the referenced competency are coextensive."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/exactAlignment/json",
+  "schema:domainIncludes": [
+    "ceasn:Competency"
+  ],
+  "schema:rangeIncludes": [
+    "ceasn:Competency"
+  ],
+  "owl:equivalentProperty": [
+    "asn:exactAlignment"
+  ]
 }

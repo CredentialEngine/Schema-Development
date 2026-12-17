@@ -1,18 +1,19 @@
 {
-    "@context": "https://credreg.net/qdata/schema/context/json",
-    "@type": "rdf:Property",
-    "@id": "qdata:dataSetTemporalCoverage",
-    "rdfs:label": {
-        "en-US": "Data Set Temporal Coverage"
-    },
-    "rdfs:comment": {
-        "en-US": "Time period covered by the data."
-    },
-    "vs:term_status": "vs:unstable",
-    "schema:domainIncludes": [
-        "qdata:DataSetProfile"
-    ],
-    "schema:rangeIncludes": [
-        "qdata:DataSetTimeFrame"
-    ]
+  "@context": "https://credreg.net/qdata/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "qdata:dataSetTemporalCoverage",
+  "rdfs:label": {
+    "en-US": "Data Set Temporal Coverage"
+  },
+  "rdfs:comment": {
+    "en-US": "Time period covered by the data."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/qdata/termhistory/qdata/dataSetTemporalCoverage/json",
+  "schema:domainIncludes": [
+    "qdata:DataSetProfile"
+  ],
+  "schema:rangeIncludes": [
+    "qdata:DataSetTimeFrame"
+  ]
 }

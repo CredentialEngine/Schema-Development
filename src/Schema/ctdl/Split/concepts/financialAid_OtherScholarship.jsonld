@@ -13,7 +13,7 @@
   "skos:broader": [
     "financialAid:Scholarship"
   ],
-  "owl:equivalentClass": [
+  "skos:exactMatch": [
     "ceds:000113#OtherScholarships"
   ],
   "skos:inScheme": [

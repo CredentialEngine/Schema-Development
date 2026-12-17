@@ -1,0 +1,19 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "skos:Concept",
+  "@id": "deliveryType:Synchronous",
+  "skos:prefLabel": {
+    "en-US": "Synchronous"
+  },
+  "skos:definition": {
+    "en-US": "Delivery is such that participants are expected to undertake activities simultaneously."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/deliveryType/Synchronous/json",
+  "skos:inScheme": [
+    "ceterms:Delivery"
+  ],
+  "skos:topConceptOf": [
+    "ceterms:Delivery"
+  ]
+}

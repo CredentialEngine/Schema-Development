@@ -1,21 +1,22 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:shouldIndex",
-    "@type": "rdf:Property",
-    "owl:equivalentProperty": [
-        "asn:indexingStatus"
-    ],
-    "rdfs:comment": {
-        "en-US": "Indicates whether correlators should or should not assign the competency during correlation."
-    },
-    "rdfs:label": {
-        "en-US": "Should Index"
-    },
-    "schema:domainIncludes": [
-        "ceasn:Competency"
-    ],
-    "schema:rangeIncludes": [
-        "xsd:boolean"
-    ],
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:shouldIndex",
+  "rdfs:label": {
+    "en-US": "Should Index"
+  },
+  "rdfs:comment": {
+    "en-US": "Indicates whether correlators should or should not assign the competency during correlation."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/shouldIndex/json",
+  "schema:domainIncludes": [
+    "ceasn:Competency"
+  ],
+  "schema:rangeIncludes": [
+    "xsd:boolean"
+  ],
+  "owl:equivalentProperty": [
+    "asn:indexingStatus"
+  ]
 }

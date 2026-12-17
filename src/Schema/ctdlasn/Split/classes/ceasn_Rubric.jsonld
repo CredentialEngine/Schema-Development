@@ -1,15 +1,71 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:Rubric",
-    "@type": "rdfs:Class",
-    "owl:equivalentClass": [
-        "asn:Rubric"
-    ],
-    "rdfs:comment": {
-        "en-US": "A structured and systematic evaluation tool used to assess performance, quality, and/or criteria."
-    },
-    "rdfs:label": {
-        "en-US": "Rubric"
-    },
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdfs:Class",
+  "@id": "ceasn:Rubric",
+  "rdfs:label": {
+    "en-US": "Rubric"
+  },
+  "rdfs:comment": {
+    "en-US": "A structured and systematic evaluation tool used to assess performance, quality, and/or criteria."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/Rubric/json",
+  "owl:equivalentClass": [
+    "asn:Rubric"
+  ],
+  "meta:domainFor": [
+    "asn:hasProgressionLevel",
+    "asn:hasProgressionModel",
+    "ceasn:altCodedNotation",
+    "ceasn:approximateDateCreated",
+    "ceasn:approximateDateModified",
+    "ceasn:codedNotation",
+    "ceasn:conceptKeyword",
+    "ceasn:creator",
+    "ceasn:dateCopyrighted",
+    "ceasn:dateCreated",
+    "ceasn:dateModified",
+    "ceasn:dateValidFrom",
+    "ceasn:dateValidUntil",
+    "ceasn:derivedFrom",
+    "ceasn:description",
+    "ceasn:educationLevelType",
+    "ceasn:evaluatorType",
+    "ceasn:hasCriterionCategorySet",
+    "ceasn:hasRubricCriterion",
+    "ceasn:hasRubricLevel",
+    "ceasn:hasScope",
+    "ceasn:inLanguage",
+    "ceasn:license",
+    "ceasn:name",
+    "ceasn:publicationStatusType",
+    "ceasn:publisher",
+    "ceasn:publisherName",
+    "ceasn:rights",
+    "ceterms:administrationProcess",
+    "ceterms:audienceLevelType",
+    "ceterms:audienceType",
+    "ceterms:classification",
+    "ceterms:ctid",
+    "ceterms:deliveryType",
+    "ceterms:developmentProcess",
+    "ceterms:identifier",
+    "ceterms:inCatalog",
+    "ceterms:industryType",
+    "ceterms:instructionalProgramType",
+    "ceterms:isSimilarTo",
+    "ceterms:latestVersion",
+    "ceterms:lifeCycleStatusType",
+    "ceterms:maintenanceProcess",
+    "ceterms:nextVersion",
+    "ceterms:occupationType",
+    "ceterms:offeredIn",
+    "ceterms:previousVersion",
+    "ceterms:reviewProcess",
+    "ceterms:subject",
+    "ceterms:subjectWebpage",
+    "ceterms:targetOccupation",
+    "ceterms:versionCode",
+    "ceterms:versionIdentifier"
+  ]
 }

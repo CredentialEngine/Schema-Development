@@ -1,18 +1,19 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "skos:closeMatch",
-    "@type": "rdf:Property",
-    "rdfs:comment": {
-        "en-US": "Assertion indicates that two concepts are sufficiently similar that they can be used interchangeably."
-    },
-    "rdfs:label": {
-        "en-US": "Close Match"
-    },
-    "schema:domainIncludes": [
-        "skos:Concept"
-    ],
-    "schema:rangeIncludes": [
-        "skos:Concept"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "skos:closeMatch",
+  "rdfs:label": {
+    "en-US": "Close Match"
+  },
+  "rdfs:comment": {
+    "en-US": "Assertion indicates that two concepts are sufficiently similar that they can be used interchangeably."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/skos/closeMatch/json",
+  "schema:domainIncludes": [
+    "skos:Concept"
+  ],
+  "schema:rangeIncludes": [
+    "skos:Concept"
+  ]
 }

@@ -14,8 +14,11 @@
     "schema:CreativeWork"
   ],
   "meta:domainFor": [
+    "ceterms:approximateDateEffective",
+    "ceterms:approximateExpirationDate",
     "ceterms:dateEffective",
     "ceterms:description",
+    "ceterms:expirationDate",
     "ceterms:jurisdiction",
     "ceterms:region",
     "ceterms:revocationCriteria",

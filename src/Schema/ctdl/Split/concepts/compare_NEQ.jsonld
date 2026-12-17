@@ -10,7 +10,7 @@
   },
   "vs:term_status": "vs:unstable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/compare/NEQ/json",
-  "owl:equivalentClass": [
+  "skos:exactMatch": [
     "odrl2:neq"
   ],
   "skos:inScheme": [

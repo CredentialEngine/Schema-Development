@@ -1,0 +1,22 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "skos:Concept",
+  "@id": "pathwayType:CommonOrigin",
+  "skos:prefLabel": {
+    "en-US": "Common Origin"
+  },
+  "skos:definition": {
+    "en-US": "The pathways in the set share the same origin."
+  },
+  "vann:usageNote": {
+    "en-US": "May be useful for describing different outcomes that may be reached after starting a learning opportunity or career pathway."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/pathwayType/CommonOrigin/json",
+  "skos:inScheme": [
+    "ceterms:PathwayType"
+  ],
+  "skos:topConceptOf": [
+    "ceterms:PathwayType"
+  ]
+}

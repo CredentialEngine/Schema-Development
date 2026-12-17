@@ -1,0 +1,33 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceterms:legalName",
+  "rdfs:label": {
+    "en-US": "Legal Name"
+  },
+  "rdfs:comment": {
+    "en-US": "Name of the organization as formally registered with a governmental or other legal authority."
+  },
+  "dct:description": {
+    "en-US": "An officially registered company name would be a legal name and may differ from the commonly used name that may be entered for ceterms:name."
+  },
+  "vann:usageNote": {
+    "en-US": "If the legal name is different from the data provided for ceterms:name then the legal name must be provided using this property."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/legalName/json",
+  "rdfs:subPropertyOf": [
+    "ceterms:name"
+  ],
+  "schema:domainIncludes": [
+    "ceterms:CredentialOrganization",
+    "ceterms:Organization",
+    "ceterms:QACredentialOrganization"
+  ],
+  "schema:rangeIncludes": [
+    "rdf:langString"
+  ],
+  "owl:equivalentProperty": [
+    "schema:legalName"
+  ]
+}

@@ -13,6 +13,9 @@
   },
   "vs:term_status": "vs:unstable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/CollectionComponent/json",
+  "rdfs:subClassOf": [
+    "ceterms:PathwayComponent"
+  ],
   "meta:domainFor": [
     "ceasn:hasChild",
     "ceasn:isChildOf",

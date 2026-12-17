@@ -1,0 +1,54 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdfs:Class",
+  "@id": "ceterms:RegulatoryInformation",
+  "rdfs:label": {
+    "en-US": "Regulatory Information"
+  },
+  "rdfs:comment": {
+    "en-US": "Statements provided about a resource in order to comply with legal requirements."
+  },
+  "dct:description": {
+    "en-US": "The statements are provided using the ceterms:structuredStatement property. Other properties provide contextualizing information about these statements."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/RegulatoryInformation/json",
+  "meta:domainFor": [
+    "ceasn:publicationStatusType",
+    "ceterms:administrationProcess",
+    "ceterms:alternateName",
+    "ceterms:approximateDateEffective",
+    "ceterms:approximateExpirationDate",
+    "ceterms:classification",
+    "ceterms:codedNotation",
+    "ceterms:complaintProcess",
+    "ceterms:ctid",
+    "ceterms:dateEffective",
+    "ceterms:description",
+    "ceterms:developmentProcess",
+    "ceterms:expirationDate",
+    "ceterms:hasStructuredStatement",
+    "ceterms:identifier",
+    "ceterms:jurisdiction",
+    "ceterms:keyword",
+    "ceterms:latestVersion",
+    "ceterms:maintenanceProcess",
+    "ceterms:name",
+    "ceterms:nextVersion",
+    "ceterms:ownedBy",
+    "ceterms:previousVersion",
+    "ceterms:processStandards",
+    "ceterms:processStandardsDescription",
+    "ceterms:recognizedBy",
+    "ceterms:regulatedBy",
+    "ceterms:regulationType",
+    "ceterms:regulatoryInformationFor",
+    "ceterms:reviewProcess",
+    "ceterms:sameAs",
+    "ceterms:subjectWebpage",
+    "ceterms:supersededBy",
+    "ceterms:supersedes",
+    "ceterms:versionCode",
+    "ceterms:versionIdentifier"
+  ]
+}

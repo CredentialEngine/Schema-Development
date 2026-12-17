@@ -11,6 +11,9 @@
   "dct:description": {
     "en-US": "Previously earned, completed, or attained resources may still be valid even if they are no longer offered."
   },
+  "vann:usageNote": {
+    "en-US": "Values should be a full date, i.e. year, month and day; if the day or month are not known use ceterms:approximateStartDate instead."
+  },
   "vs:term_status": "vs:stable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/expirationDate/json",
   "schema:domainIncludes": [
@@ -34,8 +37,8 @@
     "ceterms:CertificateOfParticipation",
     "ceterms:Certification",
     "ceterms:Collection",
+    "ceterms:ConditionProfile",
     "ceterms:Course",
-    "ceterms:Credential",
     "ceterms:CredentialType",
     "ceterms:Degree",
     "ceterms:DigitalBadge",
@@ -61,12 +64,15 @@
     "ceterms:PostMasterCertificate",
     "ceterms:PreApprenticeshipCertificate",
     "ceterms:PriorLearningPolicy",
+    "ceterms:ProcessProfile",
     "ceterms:ProfessionalCertificate",
     "ceterms:ProfessionalDoctorate",
     "ceterms:ProficiencyCertificate",
     "ceterms:QualificationsFramework",
     "ceterms:QualityAssuranceCredential",
+    "ceterms:RegulatoryInformation",
     "ceterms:ResearchDoctorate",
+    "ceterms:RevocationProfile",
     "ceterms:SecondaryEducationCertificate",
     "ceterms:SecondarySchoolDiploma",
     "ceterms:SpecialistDegree",
@@ -75,7 +81,10 @@
     "ceterms:TechnicalLevel2Certificate",
     "ceterms:TechnicalLevel3Certificate",
     "ceterms:TransferAgreement",
-    "ceterms:WorkBasedLearningCertificate"
+    "ceterms:VerificationServiceProfile",
+    "ceterms:WorkBasedLearningCertificate",
+    "qdata:DataSetDistribution",
+    "qdata:DataSetProfile"
   ],
   "schema:rangeIncludes": [
     "xsd:date"

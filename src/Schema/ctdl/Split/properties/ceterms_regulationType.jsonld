@@ -1,0 +1,22 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceterms:regulationType",
+  "rdfs:label": {
+    "en-US": "Regulation Type"
+  },
+  "rdfs:comment": {
+    "en-US": "Indicates the regulation or other legal requirement for which this data is provided."
+  },
+  "dct:description": {
+    "en-US": "The value of this property will normally be a URI for a Concept that identifies the regulation."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/regulationType/json",
+  "schema:domainIncludes": [
+    "ceterms:RegulatoryInformation"
+  ],
+  "schema:rangeIncludes": [
+    "skos:Concept"
+  ]
+}

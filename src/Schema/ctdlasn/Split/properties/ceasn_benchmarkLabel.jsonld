@@ -1,18 +1,19 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:benchmarkLabel",
-    "@type": "rdf:Property",
-    "rdfs:comment": {
-        "en-US": "Label for the level achieved as defined by the Rubric Criterion."
-    },
-    "rdfs:label": {
-        "en-US": "Benchmark Label"
-    },
-    "schema:domainIncludes": [
-        "ceasn:CriterionLevel"
-    ],
-    "schema:rangeIncludes": [
-        "rdf:langString"
-    ],
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:benchmarkLabel",
+  "rdfs:label": {
+    "en-US": "Benchmark Label"
+  },
+  "rdfs:comment": {
+    "en-US": "Label for the level achieved as defined by the Rubric Criterion."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/benchmarkLabel/json",
+  "schema:domainIncludes": [
+    "ceasn:CriterionLevel"
+  ],
+  "schema:rangeIncludes": [
+    "rdf:langString"
+  ]
 }

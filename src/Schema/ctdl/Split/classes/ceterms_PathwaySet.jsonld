@@ -19,10 +19,12 @@
     "ceterms:description",
     "ceterms:developmentProcess",
     "ceterms:hasPathway",
+    "ceterms:hasPrimaryPathway",
     "ceterms:maintenanceProcess",
     "ceterms:name",
     "ceterms:offeredBy",
     "ceterms:ownedBy",
+    "ceterms:pathwaySetType",
     "ceterms:reviewProcess",
     "ceterms:subjectWebpage"
   ]

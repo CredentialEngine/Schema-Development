@@ -6,10 +6,10 @@
     "en-US": "Prerequisite"
   },
   "rdfs:comment": {
-    "en-US": "Course that is required as a prior condition to this course."
+    "en-US": "Course requirements that are prior conditions to this course."
   },
   "vann:usageNote": {
-    "en-US": "Conditions of entry into Programs can be specified with entryCondition; requirements for Courses other than prerequisite Courses (e.g., Competencies) can be specified with requires."
+    "en-US": "Conditions of entry into Programs can be specified with entryCondition."
   },
   "vs:term_status": "vs:stable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/prerequisite/json",
@@ -20,6 +20,7 @@
     "ceterms:Course"
   ],
   "schema:rangeIncludes": [
+    "ceterms:ConditionProfile",
     "ceterms:Course"
   ]
 }

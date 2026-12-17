@@ -29,6 +29,8 @@
     "ceterms:appealProcess",
     "ceterms:approvedBy",
     "ceterms:approvedIn",
+    "ceterms:approximateDateEffective",
+    "ceterms:approximateExpirationDate",
     "ceterms:assessmentDeliveryType",
     "ceterms:atLevel",
     "ceterms:audienceLevelType",
@@ -60,6 +62,7 @@
     "ceterms:financialAssistance",
     "ceterms:hasPart",
     "ceterms:hasProxy",
+    "ceterms:hasRegulatoryInformation",
     "ceterms:hasRubric",
     "ceterms:hasSupportService",
     "ceterms:holders",
@@ -75,6 +78,7 @@
     "ceterms:isPreparationFor",
     "ceterms:isRecommendedFor",
     "ceterms:isRequiredFor",
+    "ceterms:isSimilarTo",
     "ceterms:jurisdiction",
     "ceterms:keyword",
     "ceterms:latestVersion",
@@ -101,6 +105,7 @@
     "ceterms:providesTransferValueFor",
     "ceterms:receivesTransferValueFrom",
     "ceterms:recognizedBy",
+    "ceterms:recognizedForIndustry",
     "ceterms:recognizedIn",
     "ceterms:recommends",
     "ceterms:region",
@@ -118,6 +123,7 @@
     "ceterms:revokedBy",
     "ceterms:revokedIn",
     "ceterms:sameAs",
+    "ceterms:specialistSubject",
     "ceterms:subject",
     "ceterms:subjectWebpage",
     "ceterms:supersededBy",
@@ -126,6 +132,7 @@
     "ceterms:usesVerificationService",
     "ceterms:versionCode",
     "ceterms:versionIdentifier",
+    "elm:additionalNote",
     "qdata:relevantDataSet"
   ]
 }

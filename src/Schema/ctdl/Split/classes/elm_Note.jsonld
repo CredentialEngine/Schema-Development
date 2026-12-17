@@ -1,0 +1,17 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdfs:Class",
+  "@id": "elm:Note",
+  "rdfs:label": {
+    "en-US": "Note"
+  },
+  "rdfs:comment": {
+    "en-US": "A formatted character string (i.e., a finite set of characters) generally in the form of words of a language. The character string is passed/included in, and can be represented as, a (formatted) document fragment (formatted) according to a given mimetype (e.g., text/plain, text/html, etc.)."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/elm/Note/json",
+  "meta:domainFor": [
+    "elm:noteFormat",
+    "elm:noteLiteral"
+  ]
+}

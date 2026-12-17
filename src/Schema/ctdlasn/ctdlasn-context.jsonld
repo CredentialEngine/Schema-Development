@@ -16,6 +16,7 @@
         "loc": "http://www.loc.gov/loc.terms/",
         "locr": "http://www.loc.gov/loc.terms/relators/",
         "meta": "http://credreg.net/meta/terms/",
+        "owl": "http://www.w3.org/2002/07/owl#",
         "publicationStatus": "http://purl.org/ctdlasn/vocabs/publicationStatus/",
         "qdata": "https://credreg.net/qdata/terms/",
         "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
@@ -48,6 +49,9 @@
             "@type": "@id"
         },
         "ceasn:approximateDateModified": {
+            "@type": "@id"
+        },
+        "ceasn:approximateDatePublished": {
             "@type": "@id"
         },
         "ceasn:author": {
@@ -103,6 +107,9 @@
         },
         "ceasn:dateModified": {
             "@type": "xsd:dateTime"
+        },
+        "ceasn:datePublished": {
+            "@type": "xsd:date"
         },
         "ceasn:dateValidFrom": {
             "@type": "xsd:dateTime"
@@ -266,17 +273,155 @@
         "ceasn:weight": {
             "@type": "xsd:float"
         },
+        "ceterms:administrationProcess": {
+            "@type": "@id"
+        },
+        "ceterms:audienceLevelType": {
+            "@type": "@id"
+        },
+        "ceterms:audienceType": {
+            "@type": "@id"
+        },
+        "ceterms:classification": {
+            "@type": "@id"
+        },
         "ceterms:ctid": {
             "@type": "xsd:string"
         },
+        "ceterms:deliveryType": {
+            "@type": "@id"
+        },
+        "ceterms:developmentProcess": {
+            "@type": "@id"
+        },
+        "ceterms:environmentalHazardType": {
+            "@type": "@id"
+        },
+        "ceterms:hasGlossary": {
+            "@type": "@id"
+        },
+        "ceterms:hasTask": {
+            "@type": "@id"
+        },
+        "ceterms:hasWorkforceDemand": {
+            "@type": "@id"
+        },
+        "ceterms:identifier": {
+            "@type": "@id"
+        },
+        "ceterms:inCatalog": {
+            "@type": "@id"
+        },
         "ceterms:industryType": {
+            "@type": "@id"
+        },
+        "ceterms:inQualificationsFramework": {
             "@type": "@id"
         },
         "ceterms:instructionalProgramType": {
             "@type": "@id"
         },
+        "ceterms:isMemberOf": {
+            "@type": "@id"
+        },
+        "ceterms:isSimilarTo": {
+            "@type": "@id"
+        },
+        "ceterms:latestVersion": {
+            "@type": "@id"
+        },
+        "ceterms:lifeCycleStatusType": {
+            "@type": "@id"
+        },
+        "ceterms:maintenanceProcess": {
+            "@type": "@id"
+        },
+        "ceterms:nextVersion": {
+            "@type": "@id"
+        },
+        "ceterms:objectOfAction": {
+            "@type": "@id"
+        },
         "ceterms:occupationType": {
             "@type": "@id"
+        },
+        "ceterms:offeredIn": {
+            "@type": "@id"
+        },
+        "ceterms:performanceLevelType": {
+            "@type": "@id"
+        },
+        "ceterms:physicalCapabilityType": {
+            "@type": "@id"
+        },
+        "ceterms:precededBy": {
+            "@type": "@id"
+        },
+        "ceterms:precedes": {
+            "@type": "@id"
+        },
+        "ceterms:previousVersion": {
+            "@type": "@id"
+        },
+        "ceterms:providesTransferValueFor": {
+            "@type": "@id"
+        },
+        "ceterms:receivesTransferValueFrom": {
+            "@type": "@id"
+        },
+        "ceterms:recognizedForIndustry": {
+            "@type": "@id"
+        },
+        "ceterms:reviewProcess": {
+            "@type": "@id"
+        },
+        "ceterms:sameAs": {
+            "@type": "@id"
+        },
+        "ceterms:sensoryCapabilityType": {
+            "@type": "@id"
+        },
+        "ceterms:subject": {
+            "@type": "@id"
+        },
+        "ceterms:subjectWebpage": {
+            "@type": "@id"
+        },
+        "ceterms:targetCompetency": {
+            "@type": "@id"
+        },
+        "ceterms:targetCompetencyOf": {
+            "@type": "@id"
+        },
+        "ceterms:targetOccupation": {
+            "@type": "@id"
+        },
+        "ceterms:targetTask": {
+            "@type": "@id"
+        },
+        "ceterms:versionCode": {
+            "@type": "xsd:string"
+        },
+        "ceterms:versionIdentifier": {
+            "@type": "@id"
+        },
+        "meta:hasConcept": {
+            "@type": "@id"
+        },
+        "meta:supersededBy": {
+            "@type": "@id"
+        },
+        "schema:description": {
+            "@container": "@language"
+        },
+        "schema:maxValue": {
+            "@type": "xsd:float"
+        },
+        "schema:minValue": {
+            "@type": "xsd:float"
+        },
+        "schema:value": {
+            "@type": "xsd:float"
         },
         "skos:altLabel": {
             "@container": "@language"
@@ -329,20 +474,26 @@
         "skos:topConceptOf": {
             "@type": "@id"
         },
-        "ceterms:administrationProcess": {
-            "@type": "@id"
-        },
         "ceterms:alternateName": {
             "@container": "@language"
         },
+        "ceterms:approximateDateEffective": {
+            "@type": "@id"
+        },
+        "ceterms:approximateEndDate": {
+            "@type": "@id"
+        },
+        "ceterms:approximateExpirationDate": {
+            "@type": "@id"
+        },
+        "ceterms:approximateStartDate": {
+            "@type": "@id"
+        },
+        "ceterms:dateEffective": {
+            "@type": "xsd:date"
+        },
         "ceterms:description": {
             "@container": "@language"
-        },
-        "ceterms:earnings": {
-            "@type": "@id"
-        },
-        "ceterms:employmentOutcome": {
-            "@type": "@id"
         },
         "ceterms:endDate": {
             "@type": "xsd:date"
@@ -354,6 +505,9 @@
             "@type": "@id"
         },
         "ceterms:hasSubFrameworkScheme": {
+            "@type": "@id"
+        },
+        "ceterms:instrument": {
             "@type": "@id"
         },
         "ceterms:jurisdiction": {
@@ -629,20 +783,8 @@
         "schema:currency": {
             "@type": "xsd:string"
         },
-        "schema:description": {
-            "@container": "@language"
-        },
-        "schema:maxValue": {
-            "@type": "xsd:float"
-        },
-        "schema:minValue": {
-            "@type": "xsd:float"
-        },
         "schema:unitText": {
             "@type": "@id"
-        },
-        "schema:value": {
-            "@type": "xsd:float"
         },
         "adms:status": {
             "@type": "@id"
@@ -653,14 +795,8 @@
         "meta:hasChangeSet": {
             "@type": "@id"
         },
-        "meta:hasConcept": {
-            "@type": "@id"
-        },
         "meta:objectText": {
             "@container": "@language"
-        },
-        "meta:supersededBy": {
-            "@type": "@id"
         },
         "meta:targetScheme": {
             "@type": "@id"
@@ -752,18 +888,6 @@
         "ceterms:approximateClosingDate": {
             "@type": "@id"
         },
-        "ceterms:approximateDateEffective": {
-            "@type": "@id"
-        },
-        "ceterms:approximateEndDate": {
-            "@type": "@id"
-        },
-        "ceterms:approximateExpirationDate": {
-            "@type": "@id"
-        },
-        "ceterms:approximateStartDate": {
-            "@type": "@id"
-        },
         "ceterms:assertedBy": {
             "@type": "@id"
         },
@@ -797,13 +921,10 @@
         "ceterms:associatedDate": {
             "@type": "xsd:date"
         },
+        "ceterms:associatedResourceDescription": {
+            "@container": "@language"
+        },
         "ceterms:atLevel": {
-            "@type": "@id"
-        },
-        "ceterms:audienceLevelType": {
-            "@type": "@id"
-        },
-        "ceterms:audienceType": {
             "@type": "@id"
         },
         "ceterms:availabilityListing": {
@@ -819,9 +940,6 @@
             "@type": "xsd:duration"
         },
         "ceterms:broadAlignment": {
-            "@type": "@id"
-        },
-        "ceterms:classification": {
             "@type": "@id"
         },
         "ceterms:closingDate": {
@@ -872,6 +990,9 @@
         "ceterms:contactType": {
             "@container": "@language"
         },
+        "ceterms:contentDescription": {
+            "@container": "@language"
+        },
         "ceterms:coPrerequisite": {
             "@type": "@id"
         },
@@ -920,9 +1041,6 @@
         "ceterms:currency": {
             "@type": "xsd:string"
         },
-        "ceterms:dateEffective": {
-            "@type": "xsd:date"
-        },
         "ceterms:dateSigned": {
             "@type": "xsd:date"
         },
@@ -935,9 +1053,6 @@
         "ceterms:degreeMinor": {
             "@type": "@id"
         },
-        "ceterms:deliveryType": {
-            "@type": "@id"
-        },
         "ceterms:deliveryTypeDescription": {
             "@container": "@language"
         },
@@ -947,14 +1062,14 @@
         "ceterms:department": {
             "@type": "@id"
         },
-        "ceterms:developmentProcess": {
-            "@type": "@id"
-        },
         "ceterms:directCostType": {
             "@type": "@id"
         },
         "ceterms:duns": {
             "@type": "xsd:string"
+        },
+        "ceterms:earnings": {
+            "@type": "@id"
         },
         "ceterms:email": {
             "@type": "xsd:string"
@@ -962,13 +1077,13 @@
         "ceterms:employee": {
             "@type": "@id"
         },
+        "ceterms:employmentOutcome": {
+            "@type": "@id"
+        },
         "ceterms:endTime": {
             "@type": "xsd:dateTime"
         },
         "ceterms:entryCondition": {
-            "@type": "@id"
-        },
-        "ceterms:environmentalHazardType": {
             "@type": "@id"
         },
         "ceterms:estimatedCost": {
@@ -1064,9 +1179,6 @@
         "ceterms:hasFacetScheme": {
             "@type": "@id"
         },
-        "ceterms:hasGlossary": {
-            "@type": "@id"
-        },
         "ceterms:hasGroupEvaluation": {
             "@type": "xsd:boolean"
         },
@@ -1094,6 +1206,9 @@
         "ceterms:hasPathway": {
             "@type": "@id"
         },
+        "ceterms:hasPrimaryPathway": {
+            "@type": "@id"
+        },
         "ceterms:hasProxy": {
             "@type": "@id"
         },
@@ -1118,16 +1233,10 @@
         "ceterms:hasSupportService": {
             "@type": "@id"
         },
-        "ceterms:hasTask": {
-            "@type": "@id"
-        },
         "ceterms:hasTransferValueProfile": {
             "@type": "@id"
         },
         "ceterms:hasVerificationService": {
-            "@type": "@id"
-        },
-        "ceterms:hasWorkforceDemand": {
             "@type": "@id"
         },
         "ceterms:hasWorkRole": {
@@ -1145,9 +1254,6 @@
         "ceterms:honorificSuffix": {
             "@container": "@language"
         },
-        "ceterms:identifier": {
-            "@type": "@id"
-        },
         "ceterms:identifierType": {
             "@type": "@id"
         },
@@ -1163,9 +1269,6 @@
         "ceterms:inAlignmentMap": {
             "@type": "@id"
         },
-        "ceterms:inCatalog": {
-            "@type": "@id"
-        },
         "ceterms:inDemandAction": {
             "@type": "@id"
         },
@@ -1174,12 +1277,6 @@
         },
         "ceterms:inLanguage": {
             "@type": "xsd:language"
-        },
-        "ceterms:inQualificationsFramework": {
-            "@type": "@id"
-        },
-        "ceterms:instrument": {
-            "@type": "@id"
         },
         "ceterms:intermediaryFor": {
             "@type": "@id"
@@ -1198,9 +1295,6 @@
         },
         "ceterms:isicV4": {
             "@type": "xsd:string"
-        },
-        "ceterms:isMemberOf": {
-            "@type": "@id"
         },
         "ceterms:isNonCredit": {
             "@type": "xsd:boolean"
@@ -1223,9 +1317,6 @@
         "ceterms:isRequiredFor": {
             "@type": "@id"
         },
-        "ceterms:isSimilarTo": {
-            "@type": "@id"
-        },
         "ceterms:isSpecializationOf": {
             "@type": "@id"
         },
@@ -1240,9 +1331,6 @@
         },
         "ceterms:keyword": {
             "@container": "@language"
-        },
-        "ceterms:latestVersion": {
-            "@type": "@id"
         },
         "ceterms:learningDeliveryDescription": {
             "@container": "@language"
@@ -1260,6 +1348,9 @@
             "@type": "@id"
         },
         "ceterms:learningOpportunityProfiled": {
+            "@type": "@id"
+        },
+        "ceterms:learningOpportunityType": {
             "@type": "@id"
         },
         "ceterms:learningRecognitionEvidenceType": {
@@ -1289,22 +1380,19 @@
         "ceterms:leiCode": {
             "@type": "xsd:string"
         },
-        "ceterms:lifeCycleStatusType": {
-            "@type": "@id"
-        },
         "ceterms:logicalOperator": {
             "@type": "@id"
         },
         "ceterms:lowEarnings": {
             "@type": "@id"
         },
-        "ceterms:maintenanceProcess": {
-            "@type": "@id"
-        },
         "ceterms:majorAlignment": {
             "@type": "@id"
         },
         "ceterms:maximumDuration": {
+            "@type": "schema:Duration"
+        },
+        "ceterms:maximumTimeRequired": {
             "@type": "schema:Duration"
         },
         "ceterms:medianEarnings": {
@@ -1317,6 +1405,9 @@
             "@type": "xsd:integer"
         },
         "ceterms:minimumDuration": {
+            "@type": "schema:Duration"
+        },
+        "ceterms:minimumTimeRequired": {
             "@type": "schema:Duration"
         },
         "ceterms:minorAlignment": {
@@ -1337,22 +1428,13 @@
         "ceterms:ncesID": {
             "@type": "xsd:string"
         },
-        "ceterms:nextVersion": {
-            "@type": "@id"
-        },
         "ceterms:numberAwarded": {
             "@type": "xsd:integer"
         },
         "ceterms:object": {
             "@type": "@id"
         },
-        "ceterms:objectOfAction": {
-            "@type": "@id"
-        },
         "ceterms:offeredBy": {
-            "@type": "@id"
-        },
-        "ceterms:offeredIn": {
             "@type": "@id"
         },
         "ceterms:offerFrequencyType": {
@@ -1382,6 +1464,9 @@
         "ceterms:partOfIdentifierValueSet": {
             "@type": "@id"
         },
+        "ceterms:pathwaySetType": {
+            "@type": "@id"
+        },
         "ceterms:payBandType": {
             "@type": "@id"
         },
@@ -1389,12 +1474,6 @@
             "@container": "@language"
         },
         "ceterms:paymentPatternType": {
-            "@type": "@id"
-        },
-        "ceterms:performanceLevelType": {
-            "@type": "@id"
-        },
-        "ceterms:physicalCapabilityType": {
             "@type": "@id"
         },
         "ceterms:pointValue": {
@@ -1409,19 +1488,10 @@
         "ceterms:postReceiptMonths": {
             "@type": "xsd:integer"
         },
-        "ceterms:precededBy": {
-            "@type": "@id"
-        },
-        "ceterms:precedes": {
-            "@type": "@id"
-        },
         "ceterms:preparationFrom": {
             "@type": "@id"
         },
         "ceterms:prerequisite": {
-            "@type": "@id"
-        },
-        "ceterms:previousVersion": {
             "@type": "@id"
         },
         "ceterms:price": {
@@ -1439,9 +1509,6 @@
         "ceterms:programTerm": {
             "@type": "@id"
         },
-        "ceterms:providesTransferValueFor": {
-            "@type": "@id"
-        },
         "ceterms:proxyFor": {
             "@type": "@id"
         },
@@ -1449,9 +1516,6 @@
             "@type": "@id"
         },
         "ceterms:qualityAssuranceTargetType": {
-            "@type": "@id"
-        },
-        "ceterms:receivesTransferValueFrom": {
             "@type": "@id"
         },
         "ceterms:receivingDepartment": {
@@ -1464,9 +1528,6 @@
             "@type": "@id"
         },
         "ceterms:recognizedBy": {
-            "@type": "@id"
-        },
-        "ceterms:recognizedForIndustry": {
             "@type": "@id"
         },
         "ceterms:recognizedIn": {
@@ -1532,6 +1593,9 @@
         "ceterms:requires": {
             "@type": "@id"
         },
+        "ceterms:requiresCondition": {
+            "@type": "@id"
+        },
         "ceterms:residencyType": {
             "@type": "@id"
         },
@@ -1545,9 +1609,6 @@
             "@type": "@id"
         },
         "ceterms:resultsInCredential": {
-            "@type": "@id"
-        },
-        "ceterms:reviewProcess": {
             "@type": "@id"
         },
         "ceterms:revocation": {
@@ -1575,9 +1636,6 @@
             "@type": "@id"
         },
         "ceterms:rightSource": {
-            "@type": "@id"
-        },
-        "ceterms:sameAs": {
             "@type": "@id"
         },
         "ceterms:sced": {
@@ -1608,9 +1666,6 @@
             "@type": "@id"
         },
         "ceterms:sendingProgram": {
-            "@type": "@id"
-        },
-        "ceterms:sensoryCapabilityType": {
             "@type": "@id"
         },
         "ceterms:serviceType": {
@@ -1652,12 +1707,6 @@
         "ceterms:subclassOf": {
             "@type": "@id"
         },
-        "ceterms:subject": {
-            "@type": "@id"
-        },
-        "ceterms:subjectWebpage": {
-            "@type": "@id"
-        },
         "ceterms:submissionOf": {
             "@type": "@id"
         },
@@ -1694,13 +1743,7 @@
         "ceterms:targetAssessment": {
             "@type": "@id"
         },
-        "ceterms:targetCompetency": {
-            "@type": "@id"
-        },
         "ceterms:targetCompetencyFramework": {
-            "@type": "@id"
-        },
-        "ceterms:targetCompetencyOf": {
             "@type": "@id"
         },
         "ceterms:targetComponent": {
@@ -1733,13 +1776,7 @@
         "ceterms:targetNodeName": {
             "@container": "@language"
         },
-        "ceterms:targetOccupation": {
-            "@type": "@id"
-        },
         "ceterms:targetPathway": {
-            "@type": "@id"
-        },
-        "ceterms:targetTask": {
             "@type": "@id"
         },
         "ceterms:teaches": {
@@ -1787,12 +1824,6 @@
         "ceterms:verifiedClaimType": {
             "@type": "@id"
         },
-        "ceterms:versionCode": {
-            "@type": "xsd:string"
-        },
-        "ceterms:versionIdentifier": {
-            "@type": "@id"
-        },
         "ceterms:weight": {
             "@type": "xsd:float"
         },
@@ -1805,19 +1836,31 @@
         "ceterms:yearsOfExperience": {
             "@type": "xsd:float"
         },
+        "elm:additionalNote": {
+            "@type": "@id"
+        },
+        "elm:noteFormat": {
+            "@type": "@id"
+        },
+        "elm:noteLiteral": {
+            "@container": "@language"
+        },
         "owl:sameAs": {
             "@type": "@id"
         },
         "schema:subjectOf": {
             "@type": "@id"
         },
-        "rdfs:subClassOf": {
-            "@type": "@id"
-        },
         "owl:equivalentProperty": {
             "@type": "@id"
         },
         "owl:equivalentClass": {
+            "@type": "@id"
+        },
+        "rdfs:subClassOf": {
+            "@type": "@id"
+        },
+        "rdfs:subPropertyOf": {
             "@type": "@id"
         },
         "schema:domainIncludes": {

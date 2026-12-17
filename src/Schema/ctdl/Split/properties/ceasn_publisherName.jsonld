@@ -1,0 +1,30 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:publisherName",
+  "rdfs:label": {
+    "en-US": "Publisher Name"
+  },
+  "rdfs:comment": {
+    "en-US": "Name of an agent responsible for making this resource available."
+  },
+  "dct:description": {
+    "en-US": "Also referred to as the promulgating agency of the entity."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceasn/publisherName/json",
+  "schema:domainIncludes": [
+    "asn:ProgressionModel",
+    "ceasn:CompetencyFramework",
+    "ceasn:Rubric",
+    "ceterms:AlignmentMap",
+    "ceterms:QualificationsFramework",
+    "skos:ConceptScheme"
+  ],
+  "schema:rangeIncludes": [
+    "rdf:langString"
+  ],
+  "owl:equivalentProperty": [
+    "dc:publisher"
+  ]
+}

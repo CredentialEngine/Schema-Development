@@ -1,12 +1,25 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:CriterionLevel",
-    "@type": "rdfs:Class",
-    "rdfs:comment": {
-        "en-US": "An individual component or specific element within a criterion that defines a particular aspect or standard for evaluation."
-    },
-    "rdfs:label": {
-        "en-US": "Criterion Level"
-    },
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdfs:Class",
+  "@id": "ceasn:CriterionLevel",
+  "rdfs:label": {
+    "en-US": "Criterion Level"
+  },
+  "rdfs:comment": {
+    "en-US": "An individual component or specific element within a criterion that defines a particular aspect or standard for evaluation."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/CriterionLevel/json",
+  "meta:domainFor": [
+    "asn:hasProgressionLevel",
+    "ceasn:benchmarkLabel",
+    "ceasn:benchmarkText",
+    "ceasn:codedNotation",
+    "ceasn:feedback",
+    "ceasn:hasCriterionLevel",
+    "ceasn:listID",
+    "schema:maxValue",
+    "schema:minValue",
+    "schema:value"
+  ]
 }

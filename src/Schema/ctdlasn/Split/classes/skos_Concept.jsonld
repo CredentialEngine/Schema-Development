@@ -1,12 +1,37 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "skos:Concept",
-    "@type": "rdfs:Class",
-    "rdfs:comment": {
-        "en-US": "Term in a controlled vocabulary."
-    },
-    "rdfs:label": {
-        "en-US": "Concept"
-    },
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdfs:Class",
+  "@id": "skos:Concept",
+  "rdfs:label": {
+    "en-US": "Concept"
+  },
+  "rdfs:comment": {
+    "en-US": "Term in a controlled vocabulary."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/skos/Concept/json",
+  "meta:domainFor": [
+    "ceasn:sourceDocumentation",
+    "ceterms:ctid",
+    "ceterms:precededBy",
+    "ceterms:precedes",
+    "ceterms:subjectWebpage",
+    "meta:supersededBy",
+    "skos:altLabel",
+    "skos:broader",
+    "skos:broadMatch",
+    "skos:changeNote",
+    "skos:closeMatch",
+    "skos:definition",
+    "skos:exactMatch",
+    "skos:hiddenLabel",
+    "skos:inScheme",
+    "skos:narrower",
+    "skos:narrowMatch",
+    "skos:notation",
+    "skos:note",
+    "skos:prefLabel",
+    "skos:related",
+    "skos:topConceptOf"
+  ]
 }

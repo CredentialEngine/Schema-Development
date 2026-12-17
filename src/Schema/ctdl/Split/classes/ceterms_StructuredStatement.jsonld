@@ -15,6 +15,7 @@
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/StructuredStatement/json",
   "meta:domainFor": [
     "ceasn:listID",
+    "ceterms:associatedDate",
     "ceterms:codedNotation",
     "ceterms:description",
     "ceterms:name",

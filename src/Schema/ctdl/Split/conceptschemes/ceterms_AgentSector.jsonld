@@ -8,9 +8,6 @@
   "rdfs:comment": {
     "en-US": "Types of sociological, economic, or political subdivision of society."
   },
-  "dct:description": {
-    "en-US": "Sectors include public, private for profit, public for profit, and business industry association."
-  },
   "vs:term_status": "vs:stable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/AgentSector/json",
   "meta:hasConcept": [

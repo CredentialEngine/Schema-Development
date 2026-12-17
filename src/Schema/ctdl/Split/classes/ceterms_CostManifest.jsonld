@@ -15,6 +15,8 @@
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/CostManifest/json",
   "meta:domainFor": [
     "ceterms:alternateName",
+    "ceterms:approximateEndDate",
+    "ceterms:approximateStartDate",
     "ceterms:costDetails",
     "ceterms:costManifestOf",
     "ceterms:ctid",
@@ -22,6 +24,7 @@
     "ceterms:developmentProcess",
     "ceterms:endDate",
     "ceterms:estimatedCost",
+    "ceterms:identifier",
     "ceterms:maintenanceProcess",
     "ceterms:name",
     "ceterms:reviewProcess",

@@ -1,0 +1,22 @@
+{
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "meta:hasConcept",
+  "rdfs:label": {
+    "en-US": "Has Concept"
+  },
+  "rdfs:comment": {
+    "en-US": "The indicated concept is a concept of this concept scheme at some level."
+  },
+  "dct:description": {
+    "en-US": "Less specific than skos:hasTopConcept. Concepts listed here may appear anywhere in this concept scheme."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/meta/hasConcept/json",
+  "schema:domainIncludes": [
+    "skos:ConceptScheme"
+  ],
+  "schema:rangeIncludes": [
+    "skos:Concept"
+  ]
+}

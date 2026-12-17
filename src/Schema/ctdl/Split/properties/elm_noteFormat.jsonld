@@ -1,0 +1,22 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "elm:noteFormat",
+  "rdfs:label": {
+    "en-US": "note format"
+  },
+  "rdfs:comment": {
+    "en-US": "The format of the note."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/elm/noteFormat/json",
+  "schema:domainIncludes": [
+    "elm:Note"
+  ],
+  "schema:rangeIncludes": [
+    "skos:Concept"
+  ],
+  "meta:targetScheme": [
+    "ceterms:Format"
+  ]
+}

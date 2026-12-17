@@ -1,18 +1,19 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "skos:exactMatch",
-    "@type": "rdf:Property",
-    "rdfs:comment": {
-        "en-US": "Indicates semantic similarity denoting an even higher degree of closeness than skos:closeMatch."
-    },
-    "rdfs:label": {
-        "en-US": "Exact Match"
-    },
-    "schema:domainIncludes": [
-        "skos:Concept"
-    ],
-    "schema:rangeIncludes": [
-        "skos:Concept"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "skos:exactMatch",
+  "rdfs:label": {
+    "en-US": "Exact Match"
+  },
+  "rdfs:comment": {
+    "en-US": "Indicates semantic similarity denoting an even higher degree of closeness than skos:closeMatch."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/skos/exactMatch/json",
+  "schema:domainIncludes": [
+    "skos:Concept"
+  ],
+  "schema:rangeIncludes": [
+    "skos:Concept"
+  ]
 }
