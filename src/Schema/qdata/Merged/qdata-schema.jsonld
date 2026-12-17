@@ -2987,16 +2987,6 @@
     },
     {
       "@type": "rdf:Property",
-      "@id": "New Item",
-      "meta:changeHistory": "https://credreg.net/qdata/termhistory/New Item/New Item/json"
-    },
-    {
-      "@type": "rdf:Property",
-      "@id": "New Item",
-      "meta:changeHistory": "https://credreg.net/qdata/termhistory/New Item/New Item/json"
-    },
-    {
-      "@type": "rdf:Property",
       "@id": "qdata:adjustment",
       "rdfs:label": {
         "en-US": "Adjustment"
