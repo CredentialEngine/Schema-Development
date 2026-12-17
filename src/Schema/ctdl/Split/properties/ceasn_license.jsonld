@@ -1,0 +1,40 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:license",
+  "rdfs:label": {
+    "en-US": "License"
+  },
+  "rdfs:comment": {
+    "en-US": "A legal document giving official permission to do something with this resource."
+  },
+  "dct:description": {
+    "en-US": "Value must be the URI to a license document (e.g., Creative Commons license or bespoke license)."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceasn/license/json",
+  "rdfs:subPropertyOf": [
+    "dct:rights"
+  ],
+  "schema:domainIncludes": [
+    "asn:ProgressionModel",
+    "ceasn:Competency",
+    "ceasn:CompetencyFramework",
+    "ceasn:Rubric",
+    "ceterms:AlignmentMap",
+    "ceterms:Collection",
+    "ceterms:PriorLearningPolicy",
+    "ceterms:QualificationsFramework",
+    "ceterms:TransferAgreement",
+    "qdata:DataSetDistribution",
+    "qdata:DataSetProfile",
+    "qdata:DataSetService",
+    "skos:ConceptScheme"
+  ],
+  "schema:rangeIncludes": [
+    "xsd:anyURI"
+  ],
+  "owl:equivalentProperty": [
+    "dct:license"
+  ]
+}

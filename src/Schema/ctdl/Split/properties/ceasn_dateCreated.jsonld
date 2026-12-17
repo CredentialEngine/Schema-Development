@@ -1,0 +1,39 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:dateCreated",
+  "rdfs:label": {
+    "en-US": "Date Created"
+  },
+  "rdfs:comment": {
+    "en-US": "Date of creation of this resource."
+  },
+  "dct:description": {
+    "en-US": "The dateCreated property is used for non-canonical statements created by a third party."
+  },
+  "vann:usageNote": {
+    "en-US": "Values should be a full date, i.e. year, month and day; if the day or month are not known use ceasn:approximateDateCreated instead."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceasn/dateCreated/json",
+  "rdfs:subPropertyOf": [
+    "dct:date"
+  ],
+  "schema:domainIncludes": [
+    "asn:ProgressionModel",
+    "ceasn:Competency",
+    "ceasn:CompetencyFramework",
+    "ceasn:Rubric",
+    "ceterms:AlignmentMap",
+    "ceterms:PriorLearningPolicy",
+    "ceterms:QualificationsFramework",
+    "ceterms:TransferAgreement",
+    "skos:ConceptScheme"
+  ],
+  "schema:rangeIncludes": [
+    "xsd:date"
+  ],
+  "owl:equivalentProperty": [
+    "dct:created"
+  ]
+}

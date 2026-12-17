@@ -1,0 +1,27 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:sourceDocumentation",
+  "rdfs:label": {
+    "en-US": "Source Documentation"
+  },
+  "rdfs:comment": {
+    "en-US": "Human-readable information resource other than a competency framework from which this resource was generated or identified by humans or machines."
+  },
+  "dct:description": {
+    "en-US": "The intended use case for this is when documentation is analyzed in order to find and describe entities such as competencies and concepts."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceasn/sourceDocumentation/json",
+  "schema:domainIncludes": [
+    "ceasn:Competency",
+    "ceasn:CompetencyFramework",
+    "ceterms:AlignmentMap",
+    "ceterms:QualificationsFramework",
+    "skos:Concept",
+    "skos:ConceptScheme"
+  ],
+  "schema:rangeIncludes": [
+    "xsd:anyURI"
+  ]
+}

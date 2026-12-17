@@ -1,0 +1,19 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceterms:targetMetric",
+  "rdfs:label": {
+    "en-US": "Target Metric"
+  },
+  "rdfs:comment": {
+    "en-US": "Metric used to assess whether a condition has been met."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/targetMetric/json",
+  "schema:domainIncludes": [
+    "ceterms:ConditionProfile"
+  ],
+  "schema:rangeIncludes": [
+    "qdata:Metric"
+  ]
+}

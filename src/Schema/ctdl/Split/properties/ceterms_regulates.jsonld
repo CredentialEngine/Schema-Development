@@ -6,7 +6,7 @@
     "en-US": "Regulates"
   },
   "rdfs:comment": {
-    "en-US": "Credential, learning opportunity, assessment or organization that this quality assurance organization monitors, including enforcement of applicable legal requirements or standards."
+    "en-US": "Resource that this organization monitors, including enforcement of applicable legal requirements or standards."
   },
   "dct:description": {
     "en-US": "Regulation of organizations includes authorization to act or operate."
@@ -37,7 +37,6 @@
     "ceterms:CertificateOfParticipation",
     "ceterms:Certification",
     "ceterms:Course",
-    "ceterms:Credential",
     "ceterms:CredentialOrganization",
     "ceterms:Degree",
     "ceterms:DigitalBadge",
@@ -67,6 +66,7 @@
     "ceterms:ProficiencyCertificate",
     "ceterms:QACredentialOrganization",
     "ceterms:QualityAssuranceCredential",
+    "ceterms:RegulatoryInformation",
     "ceterms:ResearchDoctorate",
     "ceterms:SecondaryEducationCertificate",
     "ceterms:SecondarySchoolDiploma",

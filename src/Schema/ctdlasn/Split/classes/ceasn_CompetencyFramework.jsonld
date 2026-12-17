@@ -1,21 +1,74 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:CompetencyFramework",
-    "@type": "rdfs:Class",
-    "dct:description": {
-        "en-US": "A competency framework serves a container object for a set of competencies."
-    },
-    "owl:equivalentClass": [
-        "asn:StandardDocument"
-    ],
-    "rdfs:comment": {
-        "en-US": "Entity comprised of a logically related set of competencies."
-    },
-    "rdfs:label": {
-        "en-US": "Competency Framework"
-    },
-    "rdfs:subClassOf": [
-        "ceterms:Collection"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdfs:Class",
+  "@id": "ceasn:CompetencyFramework",
+  "rdfs:label": {
+    "en-US": "Competency Framework"
+  },
+  "rdfs:comment": {
+    "en-US": "Entity comprised of a logically related set of competencies."
+  },
+  "dct:description": {
+    "en-US": "A competency framework serves a container object for a set of competencies."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/CompetencyFramework/json",
+  "rdfs:subClassOf": [
+    "ceterms:Collection"
+  ],
+  "owl:equivalentClass": [
+    "asn:StandardDocument"
+  ],
+  "meta:domainFor": [
+    "asn:hasProgressionModel",
+    "ceasn:alignFrom",
+    "ceasn:alignTo",
+    "ceasn:approximateDateCreated",
+    "ceasn:approximateDateModified",
+    "ceasn:author",
+    "ceasn:codedNotation",
+    "ceasn:conceptKeyword",
+    "ceasn:conceptTerm",
+    "ceasn:creator",
+    "ceasn:dateCopyrighted",
+    "ceasn:dateCreated",
+    "ceasn:dateModified",
+    "ceasn:dateValidFrom",
+    "ceasn:dateValidUntil",
+    "ceasn:derivedFrom",
+    "ceasn:description",
+    "ceasn:educationLevelType",
+    "ceasn:hasTopChild",
+    "ceasn:identifier",
+    "ceasn:inLanguage",
+    "ceasn:license",
+    "ceasn:localSubject",
+    "ceasn:name",
+    "ceasn:publicationStatusType",
+    "ceasn:publisher",
+    "ceasn:publisherName",
+    "ceasn:repositoryDate",
+    "ceasn:rights",
+    "ceasn:rightsHolder",
+    "ceasn:source",
+    "ceasn:sourceDocumentation",
+    "ceasn:tableOfContents",
+    "ceterms:ctid",
+    "ceterms:developmentProcess",
+    "ceterms:hasGlossary",
+    "ceterms:identifier",
+    "ceterms:industryType",
+    "ceterms:instructionalProgramType",
+    "ceterms:isSimilarTo",
+    "ceterms:latestVersion",
+    "ceterms:maintenanceProcess",
+    "ceterms:nextVersion",
+    "ceterms:objectOfAction",
+    "ceterms:occupationType",
+    "ceterms:previousVersion",
+    "ceterms:recognizedForIndustry",
+    "ceterms:reviewProcess",
+    "ceterms:versionCode",
+    "ceterms:versionIdentifier"
+  ]
 }

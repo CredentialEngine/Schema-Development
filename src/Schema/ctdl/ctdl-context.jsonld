@@ -26,8 +26,10 @@
         "dc": "http://purl.org/dc/elements/1.1/",
         "dct": "http://purl.org/dc/terms/",
         "deliveryType": "https://purl.org/ctdl/vocabs/deliveryType/",
+        "elm": "http://data.europa.eu/snb/model/elm/",
         "financialAid": "https://purl.org/ctdl/vocabs/financialAid/",
         "foaf": "http://xmlns.com/foaf/0.1/",
+        "format": "https://purl.org/ctdl/vocabs/format/",
         "gemq": "http://purl.org/gem/qualifiers/",
         "inputType": "https://purl.org/ctdl/vocabs/inputType/",
         "learnMethod": "https://purl.org/ctdl/vocabs/learnMethod/",
@@ -43,6 +45,7 @@
         "odrl2": "https://www.w3.org/ns/odrl/2/",
         "orgType": "https://purl.org/ctdl/vocabs/orgType/",
         "owl": "http://www.w3.org/2002/07/owl#",
+        "pathwayType": "https://purl.org/ctdl/vocabs/pathwayType/",
         "qdata": "https://credreg.net/qdata/terms/",
         "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
         "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
@@ -59,11 +62,44 @@
         "vs": "https://www.w3.org/2003/06/sw-vocab-status/ns#",
         "wd": "http://www.wikidata.org/entity/",
         "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "asn:hasProgressionModel": {
+            "@type": "@id"
+        },
         "ceasn:abilityEmbodied": {
             "@type": "@id"
         },
+        "ceasn:approximateDateCreated": {
+            "@type": "@id"
+        },
+        "ceasn:approximateDateModified": {
+            "@type": "@id"
+        },
+        "ceasn:author": {
+            "@type": "xsd:string"
+        },
         "ceasn:comment": {
             "@container": "@language"
+        },
+        "ceasn:creator": {
+            "@type": "@id"
+        },
+        "ceasn:dateCopyrighted": {
+            "@type": "xsd:string"
+        },
+        "ceasn:dateCreated": {
+            "@type": "xsd:date"
+        },
+        "ceasn:dateModified": {
+            "@type": "xsd:dateTime"
+        },
+        "ceasn:dateValidFrom": {
+            "@type": "xsd:dateTime"
+        },
+        "ceasn:dateValidUntil": {
+            "@type": "xsd:dateTime"
+        },
+        "ceasn:derivedFrom": {
+            "@type": "@id"
         },
         "ceasn:hasChild": {
             "@type": "@id"
@@ -74,11 +110,32 @@
         "ceasn:knowledgeEmbodied": {
             "@type": "@id"
         },
+        "ceasn:license": {
+            "@type": "@id"
+        },
         "ceasn:listID": {
             "@type": "xsd:string"
         },
+        "ceasn:publicationStatusType": {
+            "@type": "@id"
+        },
+        "ceasn:publisher": {
+            "@type": "@id"
+        },
+        "ceasn:publisherName": {
+            "@container": "@language"
+        },
+        "ceasn:rights": {
+            "@container": "@language"
+        },
         "ceasn:skillEmbodied": {
             "@type": "@id"
+        },
+        "ceasn:sourceDocumentation": {
+            "@type": "@id"
+        },
+        "ceasn:tableOfContents": {
+            "@container": "@language"
         },
         "ceterms:accommodationType": {
             "@type": "@id"
@@ -170,6 +227,21 @@
         "ceterms:approves": {
             "@type": "@id"
         },
+        "ceterms:approximateClosingDate": {
+            "@type": "@id"
+        },
+        "ceterms:approximateDateEffective": {
+            "@type": "@id"
+        },
+        "ceterms:approximateEndDate": {
+            "@type": "@id"
+        },
+        "ceterms:approximateExpirationDate": {
+            "@type": "@id"
+        },
+        "ceterms:approximateStartDate": {
+            "@type": "@id"
+        },
         "ceterms:assertedBy": {
             "@type": "@id"
         },
@@ -199,6 +271,12 @@
         },
         "ceterms:assessmentUseType": {
             "@type": "@id"
+        },
+        "ceterms:associatedDate": {
+            "@type": "xsd:date"
+        },
+        "ceterms:associatedResourceDescription": {
+            "@container": "@language"
         },
         "ceterms:atLevel": {
             "@type": "@id"
@@ -273,6 +351,9 @@
             "@type": "@id"
         },
         "ceterms:contactType": {
+            "@container": "@language"
+        },
+        "ceterms:contentDescription": {
             "@container": "@language"
         },
         "ceterms:coPrerequisite": {
@@ -518,7 +599,13 @@
         "ceterms:hasPathway": {
             "@type": "@id"
         },
+        "ceterms:hasPrimaryPathway": {
+            "@type": "@id"
+        },
         "ceterms:hasProxy": {
+            "@type": "@id"
+        },
+        "ceterms:hasRegulatoryInformation": {
             "@type": "@id"
         },
         "ceterms:hasRubric": {
@@ -701,6 +788,9 @@
         "ceterms:learningOpportunityProfiled": {
             "@type": "@id"
         },
+        "ceterms:learningOpportunityType": {
+            "@type": "@id"
+        },
         "ceterms:learningRecognitionEvidenceType": {
             "@type": "@id"
         },
@@ -752,6 +842,9 @@
         "ceterms:maximumDuration": {
             "@type": "schema:Duration"
         },
+        "ceterms:maximumTimeRequired": {
+            "@type": "schema:Duration"
+        },
         "ceterms:medianEarnings": {
             "@type": "@id"
         },
@@ -762,6 +855,9 @@
             "@type": "xsd:integer"
         },
         "ceterms:minimumDuration": {
+            "@type": "schema:Duration"
+        },
+        "ceterms:minimumTimeRequired": {
             "@type": "schema:Duration"
         },
         "ceterms:minorAlignment": {
@@ -831,6 +927,9 @@
             "@type": "@id"
         },
         "ceterms:partOfIdentifierValueSet": {
+            "@type": "@id"
+        },
+        "ceterms:pathwaySetType": {
             "@type": "@id"
         },
         "ceterms:payBandType": {
@@ -959,6 +1058,12 @@
         "ceterms:regulates": {
             "@type": "@id"
         },
+        "ceterms:regulationType": {
+            "@type": "@id"
+        },
+        "ceterms:regulatoryInformationFor": {
+            "@type": "@id"
+        },
         "ceterms:relatedAction": {
             "@type": "@id"
         },
@@ -987,6 +1092,9 @@
             "@type": "xsd:integer"
         },
         "ceterms:requires": {
+            "@type": "@id"
+        },
+        "ceterms:requiresCondition": {
             "@type": "@id"
         },
         "ceterms:residencyType": {
@@ -1092,6 +1200,9 @@
             "@container": "@language"
         },
         "ceterms:spatialCoverage": {
+            "@type": "@id"
+        },
+        "ceterms:specialistSubject": {
             "@type": "@id"
         },
         "ceterms:startDate": {
@@ -1268,6 +1379,15 @@
         "ceterms:yearsOfExperience": {
             "@type": "xsd:float"
         },
+        "elm:additionalNote": {
+            "@type": "@id"
+        },
+        "elm:noteFormat": {
+            "@type": "@id"
+        },
+        "elm:noteLiteral": {
+            "@container": "@language"
+        },
         "owl:sameAs": {
             "@type": "@id"
         },
@@ -1433,6 +1553,9 @@
         "qdata:nonHoldersInSet": {
             "@type": "@id"
         },
+        "qdata:observedCategory": {
+            "@type": "@id"
+        },
         "qdata:occupationRate": {
             "@type": "@id"
         },
@@ -1544,9 +1667,6 @@
         "asn:hasProgressionLevel": {
             "@type": "@id"
         },
-        "asn:hasProgressionModel": {
-            "@type": "@id"
-        },
         "ceasn:alignFrom": {
             "@type": "@id"
         },
@@ -1556,8 +1676,8 @@
         "ceasn:altCodedNotation": {
             "@type": "xsd:string"
         },
-        "ceasn:author": {
-            "@type": "xsd:string"
+        "ceasn:approximateDatePublished": {
+            "@type": "@id"
         },
         "ceasn:benchmarkLabel": {
             "@container": "@language"
@@ -1592,29 +1712,11 @@
         "ceasn:conceptTerm": {
             "@type": "@id"
         },
-        "ceasn:creator": {
-            "@type": "@id"
-        },
         "ceasn:crossSubjectReference": {
             "@type": "@id"
         },
-        "ceasn:dateCopyrighted": {
-            "@type": "xsd:string"
-        },
-        "ceasn:dateCreated": {
+        "ceasn:datePublished": {
             "@type": "xsd:date"
-        },
-        "ceasn:dateModified": {
-            "@type": "xsd:dateTime"
-        },
-        "ceasn:dateValidFrom": {
-            "@type": "xsd:dateTime"
-        },
-        "ceasn:dateValidUntil": {
-            "@type": "xsd:dateTime"
-        },
-        "ceasn:derivedFrom": {
-            "@type": "@id"
         },
         "ceasn:description": {
             "@container": "@language"
@@ -1673,9 +1775,6 @@
         "ceasn:isVersionOf": {
             "@type": "@id"
         },
-        "ceasn:license": {
-            "@type": "@id"
-        },
         "ceasn:localSubject": {
             "@container": "@language"
         },
@@ -1694,20 +1793,8 @@
         "ceasn:prerequisiteAlignment": {
             "@type": "@id"
         },
-        "ceasn:publicationStatusType": {
-            "@type": "@id"
-        },
-        "ceasn:publisher": {
-            "@type": "@id"
-        },
-        "ceasn:publisherName": {
-            "@container": "@language"
-        },
         "ceasn:repositoryDate": {
             "@type": "xsd:date"
-        },
-        "ceasn:rights": {
-            "@container": "@language"
         },
         "ceasn:rightsHolder": {
             "@type": "@id"
@@ -1716,9 +1803,6 @@
             "@type": "xsd:boolean"
         },
         "ceasn:source": {
-            "@type": "@id"
-        },
-        "ceasn:sourceDocumentation": {
             "@type": "@id"
         },
         "ceasn:substantiatingCompetencyFramework": {
@@ -1744,9 +1828,6 @@
         },
         "ceasn:substantiatingWorkRole": {
             "@type": "@id"
-        },
-        "ceasn:tableOfContents": {
-            "@container": "@language"
         },
         "ceasn:taskEmbodied": {
             "@type": "@id"
@@ -1805,13 +1886,16 @@
         "skos:topConceptOf": {
             "@type": "@id"
         },
-        "rdfs:subClassOf": {
-            "@type": "@id"
-        },
         "owl:equivalentProperty": {
             "@type": "@id"
         },
         "owl:equivalentClass": {
+            "@type": "@id"
+        },
+        "rdfs:subClassOf": {
+            "@type": "@id"
+        },
+        "rdfs:subPropertyOf": {
             "@type": "@id"
         },
         "schema:domainIncludes": {

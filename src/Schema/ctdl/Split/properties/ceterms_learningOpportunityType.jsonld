@@ -1,0 +1,27 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceterms:learningOpportunityType",
+  "rdfs:label": {
+    "en-US": "Learning Opportunity Type"
+  },
+  "rdfs:comment": {
+    "en-US": "Type of learning opportunity or part of one."
+  },
+  "dct:description": {
+    "en-US": "May be used where the CTDL class name does not match the local designation of a type of learning opportunity. Types may include terms relating to granularity, such as Module, Unit, Lesson, Activity etc., which are defined differently by various organizations. Also types may related to the role played in some other way, for example \"Lab Class\" or \"Lectures\"."
+  },
+  "vann:usageNote": {
+    "en-US": "Select from an enumeration defining such types; local definitions should be published as a concept scheme."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/learningOpportunityType/json",
+  "schema:domainIncludes": [
+    "ceterms:Course",
+    "ceterms:LearningOpportunityProfile",
+    "ceterms:LearningProgram"
+  ],
+  "schema:rangeIncludes": [
+    "skos:Concept"
+  ]
+}

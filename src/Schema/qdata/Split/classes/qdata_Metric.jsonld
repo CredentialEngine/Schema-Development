@@ -1,12 +1,28 @@
 {
-    "@context": "https://credreg.net/qdata/schema/context/json",
-    "@type": "rdfs:Class",
-    "@id": "qdata:Metric",
-    "rdfs:label": {
-        "en-US": "Metric"
-    },
-    "rdfs:comment": {
-        "en-US": "What is being measured and the method of measurement used for observations within a data set."
-    },
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/qdata/schema/context/json",
+  "@type": "rdfs:Class",
+  "@id": "qdata:Metric",
+  "rdfs:label": {
+    "en-US": "Metric"
+  },
+  "rdfs:comment": {
+    "en-US": "What is being measured and the method of measurement used for observations within a data set."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/qdata/termhistory/qdata/Metric/json",
+  "meta:domainFor": [
+    "ceasn:derivedFrom",
+    "ceasn:publisher",
+    "ceterms:ctid",
+    "ceterms:description",
+    "ceterms:isSimilarTo",
+    "ceterms:name",
+    "qdata:adjustment",
+    "qdata:earningsDefinition",
+    "qdata:earningsThreshold",
+    "qdata:employmentDefinition",
+    "qdata:incomeDeterminationType",
+    "qdata:metricType",
+    "qdata:recordType"
+  ]
 }

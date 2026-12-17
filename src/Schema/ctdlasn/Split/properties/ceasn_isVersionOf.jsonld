@@ -1,24 +1,25 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:isVersionOf",
-    "@type": "rdf:Property",
-    "dct:description": {
-        "en-US": "Changes in version imply substantive changes in content rather than differences in format."
-    },
-    "owl:equivalentProperty": [
-        "dct:isVersionOf"
-    ],
-    "rdfs:comment": {
-        "en-US": "A related competency of which this competency is a version, edition, or adaptation."
-    },
-    "rdfs:label": {
-        "en-US": "Is Version Of"
-    },
-    "schema:domainIncludes": [
-        "ceasn:Competency"
-    ],
-    "schema:rangeIncludes": [
-        "ceasn:Competency"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:isVersionOf",
+  "rdfs:label": {
+    "en-US": "Is Version Of"
+  },
+  "rdfs:comment": {
+    "en-US": "A related competency of which this competency is a version, edition, or adaptation."
+  },
+  "dct:description": {
+    "en-US": "Changes in version imply substantive changes in content rather than differences in format."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/isVersionOf/json",
+  "schema:domainIncludes": [
+    "ceasn:Competency"
+  ],
+  "schema:rangeIncludes": [
+    "ceasn:Competency"
+  ],
+  "owl:equivalentProperty": [
+    "dct:isVersionOf"
+  ]
 }

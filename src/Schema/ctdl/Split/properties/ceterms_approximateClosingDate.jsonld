@@ -1,0 +1,27 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceterms:approximateClosingDate",
+  "rdfs:label": {
+    "en-US": "Approximate Closing Date"
+  },
+  "rdfs:comment": {
+    "en-US": "Approximate date the organization ceased operations or ceased to exist."
+  },
+  "dct:description": {
+    "en-US": "The value should be in ISO 8601 date format; specifically YYYY or YYY-MM."
+  },
+  "vann:usageNote": {
+    "en-US": "Values may be just a year (e.g. 2026) or a year and a month (e.g. (2026-05).  If the full date, i.e. year, month and day, are known use ceterms:closingDate."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/approximateClosingDate/json",
+  "schema:domainIncludes": [
+    "ceterms:CredentialOrganization",
+    "ceterms:Organization",
+    "ceterms:QACredentialOrganization"
+  ],
+  "schema:rangeIncludes": [
+    "schema:Date"
+  ]
+}

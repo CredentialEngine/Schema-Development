@@ -1,15 +1,19 @@
 {
-    "@context": "https://credreg.net/qdata/schema/context/json",
-    "@type": "rdf:Property",
-    "@id": "qdata:dataSourceCoverageType",
-    "rdfs:label": {
-        "en-US": "Data Source Coverage Type"
-    },
-    "rdfs:comment": {
-        "en-US": "Type of geographic coverage of the subjects."
-    },
-    "vs:term_status": "vs:stable",
-    "schema:rangeIncludes": [
-        "skos:Concept"
-    ]
+  "@context": "https://credreg.net/qdata/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "qdata:dataSourceCoverageType",
+  "rdfs:label": {
+    "en-US": "Data Source Coverage Type"
+  },
+  "rdfs:comment": {
+    "en-US": "Type of geographic coverage of the subjects."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/qdata/termhistory/qdata/dataSourceCoverageType/json",
+  "schema:rangeIncludes": [
+    "skos:Concept"
+  ],
+  "meta:targetScheme": [
+    "qdata:DataSourceCoverage"
+  ]
 }

@@ -1,0 +1,19 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "skos:Concept",
+  "@id": "deliveryType:Asynchronous",
+  "skos:prefLabel": {
+    "en-US": "Asynchronous"
+  },
+  "skos:definition": {
+    "en-US": "Delivery is such that participants are not expected to undertake activities simultaneously."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/deliveryType/Asynchronous/json",
+  "skos:inScheme": [
+    "ceterms:Delivery"
+  ],
+  "skos:topConceptOf": [
+    "ceterms:Delivery"
+  ]
+}

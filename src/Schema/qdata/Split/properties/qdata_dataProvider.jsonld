@@ -1,20 +1,21 @@
 {
-    "@context": "https://credreg.net/qdata/schema/context/json",
-    "@type": "rdf:Property",
-    "@id": "qdata:dataProvider",
-    "rdfs:label": {
-        "en-US": "Data Provider"
-    },
-    "rdfs:comment": {
-        "en-US": "Credentialing organization or a third party providing the data."
-    },
-    "vs:term_status": "vs:stable",
-    "schema:domainIncludes": [
-        "qdata:DataSetProfile"
-    ],
-    "schema:rangeIncludes": [
-        "ceterms:CredentialOrganization",
-        "ceterms:Organization",
-        "ceterms:QACredentialOrganization"
-    ]
+  "@context": "https://credreg.net/qdata/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "qdata:dataProvider",
+  "rdfs:label": {
+    "en-US": "Data Provider"
+  },
+  "rdfs:comment": {
+    "en-US": "Credentialing organization or a third party providing the data."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/qdata/termhistory/qdata/dataProvider/json",
+  "schema:domainIncludes": [
+    "qdata:DataSetProfile"
+  ],
+  "schema:rangeIncludes": [
+    "ceterms:CredentialOrganization",
+    "ceterms:Organization",
+    "ceterms:QACredentialOrganization"
+  ]
 }

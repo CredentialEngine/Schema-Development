@@ -6,7 +6,7 @@
     "en-US": "Regulated By"
   },
   "rdfs:comment": {
-    "en-US": "Quality assurance organization that enforces the legal requirements of the credential, learning resource or assessment."
+    "en-US": "Organization that enforces the legal requirements related to the resource being described."
   },
   "vs:term_status": "vs:stable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/regulatedBy/json",
@@ -29,7 +29,6 @@
     "ceterms:CertificateOfParticipation",
     "ceterms:Certification",
     "ceterms:Course",
-    "ceterms:Credential",
     "ceterms:CredentialOrganization",
     "ceterms:CredentialType",
     "ceterms:Degree",
@@ -60,6 +59,7 @@
     "ceterms:ProficiencyCertificate",
     "ceterms:QACredentialOrganization",
     "ceterms:QualityAssuranceCredential",
+    "ceterms:RegulatoryInformation",
     "ceterms:ResearchDoctorate",
     "ceterms:SecondaryEducationCertificate",
     "ceterms:SecondarySchoolDiploma",

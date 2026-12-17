@@ -1,15 +1,35 @@
 {
-    "@context": "https://credreg.net/qdata/schema/context/json",
-    "@type": "rdfs:Class",
-    "@id": "ceterms:ProcessProfile",
-    "rdfs:label": {
-        "en-US": "Process Profile"
-    },
-    "rdfs:comment": {
-        "en-US": "Entity describing the type, nature, and other relevant information about a process."
-    },
-    "vs:term_status": "vs:stable",
-    "rdfs:subClassOf": [
-        "schema:CreativeWork"
-    ]
+  "@context": "https://credreg.net/qdata/schema/context/json",
+  "@type": "rdfs:Class",
+  "@id": "ceterms:ProcessProfile",
+  "rdfs:label": {
+    "en-US": "Process Profile"
+  },
+  "rdfs:comment": {
+    "en-US": "Entity describing the type, nature, and other relevant information about a process."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/qdata/termhistory/ceterms/ProcessProfile/json",
+  "rdfs:subClassOf": [
+    "schema:CreativeWork"
+  ],
+  "meta:domainFor": [
+    "ceterms:approximateDateEffective",
+    "ceterms:approximateExpirationDate",
+    "ceterms:dateEffective",
+    "ceterms:description",
+    "ceterms:externalInputType",
+    "ceterms:identifier",
+    "ceterms:instrument",
+    "ceterms:isSimilarTo",
+    "ceterms:jurisdiction",
+    "ceterms:name",
+    "ceterms:processFrequency",
+    "ceterms:processingAgent",
+    "ceterms:processMethod",
+    "ceterms:processMethodDescription",
+    "ceterms:subjectWebpage",
+    "ceterms:verificationMethodDescription",
+    "qdata:dataCollectionMethodType"
+  ]
 }

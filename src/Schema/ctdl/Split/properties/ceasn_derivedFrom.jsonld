@@ -1,0 +1,43 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:derivedFrom",
+  "rdfs:label": {
+    "en-US": "Derived From"
+  },
+  "rdfs:comment": {
+    "en-US": "The entity being described has been modified, extended or refined from the referenced resource."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceasn/derivedFrom/json",
+  "rdfs:subPropertyOf": [
+    "dc:relation"
+  ],
+  "schema:domainIncludes": [
+    "ceasn:Competency",
+    "ceasn:CompetencyFramework",
+    "ceasn:Rubric",
+    "ceterms:AlignmentMap",
+    "ceterms:FinancialAssistanceProfile",
+    "ceterms:PriorLearningPolicy",
+    "ceterms:QualificationsFramework",
+    "ceterms:TransferAgreement",
+    "ceterms:TransferValueProfile",
+    "qdata:Metric"
+  ],
+  "schema:rangeIncludes": [
+    "ceasn:Competency",
+    "ceasn:CompetencyFramework",
+    "ceasn:Rubric",
+    "ceterms:AlignmentMap",
+    "ceterms:FinancialAssistanceProfile",
+    "ceterms:PriorLearningPolicy",
+    "ceterms:QualificationsFramework",
+    "ceterms:TransferAgreement",
+    "ceterms:TransferValueProfile",
+    "qdata:Metric"
+  ],
+  "owl:equivalentProperty": [
+    "asn:derivedFrom"
+  ]
+}

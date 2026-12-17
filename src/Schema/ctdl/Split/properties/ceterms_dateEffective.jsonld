@@ -6,7 +6,10 @@
     "en-US": "Date Effective"
   },
   "rdfs:comment": {
-    "en-US": "Date after which this resource is available or applicable."
+    "en-US": "Date after which this resource is applicable."
+  },
+  "vann:usageNote": {
+    "en-US": "Values should be a full date, i.e. year, month and day; if the day or month are not known use ceterms:approximateDateEffective instead."
   },
   "vs:term_status": "vs:stable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/dateEffective/json",
@@ -36,7 +39,6 @@
     "ceterms:Collection",
     "ceterms:ConditionProfile",
     "ceterms:Course",
-    "ceterms:Credential",
     "ceterms:CredentialType",
     "ceterms:Degree",
     "ceterms:DigitalBadge",
@@ -71,6 +73,7 @@
     "ceterms:ProficiencyCertificate",
     "ceterms:QualificationsFramework",
     "ceterms:QualityAssuranceCredential",
+    "ceterms:RegulatoryInformation",
     "ceterms:ResearchDoctorate",
     "ceterms:RevocationProfile",
     "ceterms:SecondaryEducationCertificate",

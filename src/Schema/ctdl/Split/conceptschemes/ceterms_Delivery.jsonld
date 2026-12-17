@@ -11,15 +11,21 @@
   "vs:term_status": "vs:stable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/Delivery/json",
   "meta:hasConcept": [
+    "deliveryType:Asynchronous",
     "deliveryType:BlendedDelivery",
     "deliveryType:InPerson",
+    "deliveryType:MixedSynchronous",
     "deliveryType:OnlineOnly",
+    "deliveryType:Synchronous",
     "deliveryType:VariableSite"
   ],
   "skos:hasTopConcept": [
+    "deliveryType:Asynchronous",
     "deliveryType:BlendedDelivery",
     "deliveryType:InPerson",
+    "deliveryType:MixedSynchronous",
     "deliveryType:OnlineOnly",
+    "deliveryType:Synchronous",
     "deliveryType:VariableSite"
   ]
 }

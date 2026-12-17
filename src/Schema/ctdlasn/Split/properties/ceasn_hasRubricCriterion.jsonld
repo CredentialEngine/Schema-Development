@@ -1,22 +1,23 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:hasRubricCriterion",
-    "@type": "rdf:Property",
-    "rdfs:comment": {
-        "en-US": "Explicit criterion for ensuring specific and measurable evaluation."
-    },
-    "rdfs:label": {
-        "en-US": "Has Rubric Criterion"
-    },
-    "rdfs:subPropertyOf": [
-        "asn:hasCriterion"
-    ],
-    "schema:domainIncludes": [
-        "ceasn:Competency",
-        "ceasn:Rubric"
-    ],
-    "schema:rangeIncludes": [
-        "ceasn:RubricCriterion"
-    ],
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:hasRubricCriterion",
+  "rdfs:label": {
+    "en-US": "Has Rubric Criterion"
+  },
+  "rdfs:comment": {
+    "en-US": "Explicit criterion for ensuring specific and measurable evaluation."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/hasRubricCriterion/json",
+  "rdfs:subPropertyOf": [
+    "asn:hasCriterion"
+  ],
+  "schema:domainIncludes": [
+    "ceasn:Competency",
+    "ceasn:Rubric"
+  ],
+  "schema:rangeIncludes": [
+    "ceasn:RubricCriterion"
+  ]
 }

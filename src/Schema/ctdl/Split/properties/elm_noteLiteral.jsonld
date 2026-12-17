@@ -1,0 +1,19 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "elm:noteLiteral",
+  "rdfs:label": {
+    "en-US": "note literal"
+  },
+  "rdfs:comment": {
+    "en-US": "The textual content of further information about an object or topic supplied as free text."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/elm/noteLiteral/json",
+  "schema:domainIncludes": [
+    "elm:Note"
+  ],
+  "schema:rangeIncludes": [
+    "rdf:langString"
+  ]
+}

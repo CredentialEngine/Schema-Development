@@ -3,7 +3,7 @@
   "@type": "skos:Concept",
   "@id": "costType:StandaloneAssessment",
   "skos:prefLabel": {
-    "en-US": "Standalone/Extra Assessment"
+    "en-US": "Standalone Assessment"
   },
   "skos:definition": {
     "en-US": "Cost for standalone assessments."

@@ -1,12 +1,48 @@
 {
-    "@context": "https://credreg.net/qdata/schema/context/json",
-    "@type": "rdfs:Class",
-    "@id": "qdata:DataSetProfile",
-    "rdfs:label": {
-        "en-US": "Data Set Profile"
-    },
-    "rdfs:comment": {
-        "en-US": "Particular characteristics or properties of a data set and its records."
-    },
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/qdata/schema/context/json",
+  "@type": "rdfs:Class",
+  "@id": "qdata:DataSetProfile",
+  "rdfs:label": {
+    "en-US": "Data Set Profile"
+  },
+  "rdfs:comment": {
+    "en-US": "Particular characteristics or properties of a data set and its records."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/qdata/termhistory/qdata/DataSetProfile/json",
+  "meta:domainFor": [
+    "ceasn:license",
+    "ceasn:publicationStatusType",
+    "ceasn:rights",
+    "ceterms:administrationProcess",
+    "ceterms:alternateName",
+    "ceterms:approximateDateEffective",
+    "ceterms:approximateExpirationDate",
+    "ceterms:classification",
+    "ceterms:ctid",
+    "ceterms:dateEffective",
+    "ceterms:description",
+    "ceterms:developmentProcess",
+    "ceterms:identifier",
+    "ceterms:instructionalProgramType",
+    "ceterms:instrument",
+    "ceterms:jurisdiction",
+    "ceterms:maintenanceProcess",
+    "ceterms:name",
+    "ceterms:reviewProcess",
+    "ceterms:source",
+    "qdata:dataProvider",
+    "qdata:dataSetSpatialCoverage",
+    "qdata:dataSetTemporalCoverage",
+    "qdata:dataSetTimePeriod",
+    "qdata:dataSuppressionPolicy",
+    "qdata:hasDataSetDistribution",
+    "qdata:hasDataSetService",
+    "qdata:hasDimension",
+    "qdata:hasMetric",
+    "qdata:hasObservation",
+    "qdata:relevantDataSetFor",
+    "qdata:subjectIdentification",
+    "schema:about"
+  ]
 }

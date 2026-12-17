@@ -1,0 +1,22 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "skos:Concept",
+  "@id": "learnMethod:InstructorLed",
+  "skos:prefLabel": {
+    "en-US": "Instructor-Led"
+  },
+  "skos:definition": {
+    "en-US": "Learning activities are facilitated by a subject matter expert."
+  },
+  "dct:description": {
+    "en-US": "The subject matter expert is expected to be a human and may be known as an instructor, teacher, trainer."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/learnMethod/InstructorLed/json",
+  "skos:inScheme": [
+    "ceterms:LearningMethod"
+  ],
+  "skos:topConceptOf": [
+    "ceterms:LearningMethod"
+  ]
+}

@@ -1,15 +1,26 @@
 {
-    "@context": "https://credreg.net/qdata/schema/context/json",
-    "@type": "rdfs:Class",
-    "@id": "ceterms:Place",
-    "rdfs:label": {
-        "en-US": "Place"
-    },
-    "rdfs:comment": {
-        "en-US": "Entity describing a physical location or geospatial area."
-    },
-    "vs:term_status": "vs:stable",
-    "owl:equivalentClass": [
-        "schema:Place"
-    ]
+  "@context": "https://credreg.net/qdata/schema/context/json",
+  "@type": "rdfs:Class",
+  "@id": "ceterms:Place",
+  "rdfs:label": {
+    "en-US": "Place"
+  },
+  "rdfs:comment": {
+    "en-US": "Entity describing a physical location or geospatial area."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/qdata/termhistory/ceterms/Place/json",
+  "owl:equivalentClass": [
+    "schema:Place"
+  ],
+  "meta:domainFor": [
+    "ceterms:alternateName",
+    "ceterms:description",
+    "ceterms:geoURI",
+    "ceterms:identifier",
+    "ceterms:latitude",
+    "ceterms:longitude",
+    "ceterms:name",
+    "ceterms:subjectWebpage"
+  ]
 }

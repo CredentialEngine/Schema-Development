@@ -1,0 +1,29 @@
+{
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:approximateDatePublished",
+  "rdfs:label": {
+    "en-US": "Approximate Date Published"
+  },
+  "rdfs:comment": {
+    "en-US": "Approximate date on which the resource was published or made available."
+  },
+  "dct:description": {
+    "en-US": "The value should be in ISO 8601 date format; specifically YYYY or YYYY-MM."
+  },
+  "vann:usageNote": {
+    "en-US": "Values may be just a year (e.g. 2026) or a year and a month (e.g. (2026-05). If the full date, i.e. year, month and day, are known use ceasn:dateCreated."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/approximateDatePublished/json",
+  "rdfs:subPropertyOf": [
+    "dct:issued"
+  ],
+  "schema:domainIncludes": [
+    "ceterms:PriorLearningPolicy",
+    "qdata:DataSetProfile"
+  ],
+  "schema:rangeIncludes": [
+    "schema:Date"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "skos:Concept",
+  "@id": "collectionCategory:HighWage",
+  "skos:prefLabel": {
+    "en-US": "High Wage"
+  },
+  "skos:definition": {
+    "en-US": "Occupations and Jobs meeting earnings threshold criteria based on labor market data per the promulgating body."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/collectionCategory/HighWage/json",
+  "skos:inScheme": [
+    "ceterms:CollectionCategory"
+  ],
+  "skos:topConceptOf": [
+    "ceterms:CollectionCategory"
+  ]
+}

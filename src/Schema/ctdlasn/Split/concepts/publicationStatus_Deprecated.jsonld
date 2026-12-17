@@ -1,21 +1,22 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "publicationStatus:Deprecated",
-    "@type": "skos:Concept",
-    "owl:equivalentClass": [
-        "asnPublicationStatus:Deprecated"
-    ],
-    "skos:definition": {
-        "en-US": "Status assigned to a document/statement by the promulgating agency asserting that the document/statement has been superseded or its use otherwise disfavored."
-    },
-    "skos:inScheme": [
-        "ceasn:PublicationStatus"
-    ],
-    "skos:prefLabel": {
-        "en-US": "Deprecated"
-    },
-    "skos:topConceptOf": [
-        "ceasn:PublicationStatus"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "skos:Concept",
+  "@id": "publicationStatus:Deprecated",
+  "skos:prefLabel": {
+    "en-US": "Deprecated"
+  },
+  "skos:definition": {
+    "en-US": "Status assigned to a document/statement by the promulgating agency asserting that the document/statement has been superseded or its use otherwise disfavored."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/publicationStatus/Deprecated/json",
+  "skos:exactMatch": [
+    "asnPublicationStatus:Deprecated"
+  ],
+  "skos:inScheme": [
+    "ceasn:PublicationStatus"
+  ],
+  "skos:topConceptOf": [
+    "ceasn:PublicationStatus"
+  ]
 }

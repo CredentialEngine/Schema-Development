@@ -18,6 +18,8 @@
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/CollectionMember/json",
   "meta:domainFor": [
     "ceterms:alternateName",
+    "ceterms:approximateEndDate",
+    "ceterms:approximateStartDate",
     "ceterms:description",
     "ceterms:endDate",
     "ceterms:name",

@@ -1,18 +1,19 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:hasTopChild",
-    "@type": "rdf:Property",
-    "rdfs:comment": {
-        "en-US": "Top-level child competency of a competency framework."
-    },
-    "rdfs:label": {
-        "en-US": "Has Top Child"
-    },
-    "schema:domainIncludes": [
-        "ceasn:CompetencyFramework"
-    ],
-    "schema:rangeIncludes": [
-        "ceasn:Competency"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:hasTopChild",
+  "rdfs:label": {
+    "en-US": "Has Top Child"
+  },
+  "rdfs:comment": {
+    "en-US": "Top-level child competency of a competency framework."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/hasTopChild/json",
+  "schema:domainIncludes": [
+    "ceasn:CompetencyFramework"
+  ],
+  "schema:rangeIncludes": [
+    "ceasn:Competency"
+  ]
 }

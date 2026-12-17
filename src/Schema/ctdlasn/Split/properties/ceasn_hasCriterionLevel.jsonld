@@ -1,21 +1,22 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:hasCriterionLevel",
-    "@type": "rdf:Property",
-    "rdfs:comment": {
-        "en-US": "Criterion Level for this resource."
-    },
-    "rdfs:label": {
-        "en-US": "Has Criterion Level"
-    },
-    "schema:domainIncludes": [
-        "ceasn:Competency",
-        "ceasn:CriterionLevel",
-        "ceasn:RubricCriterion",
-        "ceasn:RubricLevel"
-    ],
-    "schema:rangeIncludes": [
-        "ceasn:CriterionLevel"
-    ],
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:hasCriterionLevel",
+  "rdfs:label": {
+    "en-US": "Has Criterion Level"
+  },
+  "rdfs:comment": {
+    "en-US": "Criterion Level for this resource."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/hasCriterionLevel/json",
+  "schema:domainIncludes": [
+    "ceasn:Competency",
+    "ceasn:CriterionLevel",
+    "ceasn:RubricCriterion",
+    "ceasn:RubricLevel"
+  ],
+  "schema:rangeIncludes": [
+    "ceasn:CriterionLevel"
+  ]
 }

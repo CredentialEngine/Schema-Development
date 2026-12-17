@@ -13,7 +13,7 @@
   "skos:broader": [
     "financialAid:Grant"
   ],
-  "owl:equivalentClass": [
+  "skos:exactMatch": [
     "ceds:000113#OtherGrants"
   ],
   "skos:inScheme": [

@@ -14,6 +14,8 @@
     "schema:MonetaryAmount"
   ],
   "meta:domainFor": [
+    "ceterms:approximateDateEffective",
+    "ceterms:approximateExpirationDate",
     "ceterms:basePeriod",
     "ceterms:currency",
     "ceterms:dateEffective",

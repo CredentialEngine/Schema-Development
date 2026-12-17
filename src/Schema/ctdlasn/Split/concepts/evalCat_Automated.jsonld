@@ -1,18 +1,19 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "evalCat:Automated",
-    "@type": "skos:Concept",
-    "skos:definition": {
-        "en-US": "Evaluator is an automated agent or process."
-    },
-    "skos:inScheme": [
-        "ceasn:EvaluatorCategory"
-    ],
-    "skos:prefLabel": {
-        "en-US": "Automated"
-    },
-    "skos:topConceptOf": [
-        "ceasn:EvaluatorCategory"
-    ],
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "skos:Concept",
+  "@id": "evalCat:Automated",
+  "skos:prefLabel": {
+    "en-US": "Automated"
+  },
+  "skos:definition": {
+    "en-US": "Evaluator is an automated agent or process."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/evalCat/Automated/json",
+  "skos:inScheme": [
+    "ceasn:EvaluatorCategory"
+  ],
+  "skos:topConceptOf": [
+    "ceasn:EvaluatorCategory"
+  ]
 }

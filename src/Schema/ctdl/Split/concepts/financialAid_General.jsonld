@@ -16,7 +16,7 @@
     "financialAid:Scholarship",
     "financialAid:WorkBased"
   ],
-  "owl:equivalentClass": [
+  "skos:exactMatch": [
     "ceds:000113"
   ],
   "skos:inScheme": [

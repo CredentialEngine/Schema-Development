@@ -16,8 +16,11 @@
   "meta:domainFor": [
     "ceterms:description",
     "ceterms:exactDuration",
+    "ceterms:learningMethodType",
     "ceterms:maximumDuration",
+    "ceterms:maximumTimeRequired",
     "ceterms:minimumDuration",
+    "ceterms:minimumTimeRequired",
     "ceterms:timeRequired"
   ]
 }

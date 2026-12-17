@@ -1,19 +1,20 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "skos:prefLabel",
-    "@type": "rdf:Property",
-    "rdfs:comment": {
-        "en-US": "Preferred language-tagged label representing this concept."
-    },
-    "rdfs:label": {
-        "en-US": "Preferred Label"
-    },
-    "schema:domainIncludes": [
-        "asn:ProgressionLevel",
-        "skos:Concept"
-    ],
-    "schema:rangeIncludes": [
-        "rdf:langString"
-    ],
-    "vs:term_status": "vs:stable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "skos:prefLabel",
+  "rdfs:label": {
+    "en-US": "Preferred Label"
+  },
+  "rdfs:comment": {
+    "en-US": "Preferred language-tagged label representing this concept."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/skos/prefLabel/json",
+  "schema:domainIncludes": [
+    "asn:ProgressionLevel",
+    "skos:Concept"
+  ],
+  "schema:rangeIncludes": [
+    "rdf:langString"
+  ]
 }

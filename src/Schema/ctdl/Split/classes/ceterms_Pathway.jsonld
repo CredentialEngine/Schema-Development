@@ -11,6 +11,7 @@
   "vs:term_status": "vs:stable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/Pathway/json",
   "meta:domainFor": [
+    "asn:hasProgressionModel",
     "ceterms:alternateName",
     "ceterms:ctid",
     "ceterms:description",
@@ -18,6 +19,7 @@
     "ceterms:hasDestinationComponent",
     "ceterms:hasPart",
     "ceterms:hasSupportService",
+    "ceterms:identifier",
     "ceterms:industryType",
     "ceterms:instructionalProgramType",
     "ceterms:keyword",

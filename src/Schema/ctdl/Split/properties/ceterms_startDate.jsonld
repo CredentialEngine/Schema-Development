@@ -8,6 +8,9 @@
   "rdfs:comment": {
     "en-US": "Date the validity or usefulness of the information in this resource begins."
   },
+  "vann:usageNote": {
+    "en-US": "Values should be a full date, i.e. year, month and day; if the day or month are not known use ceterms:approximateStartDate instead."
+  },
   "vs:term_status": "vs:stable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/startDate/json",
   "rdfs:subPropertyOf": [
@@ -20,7 +23,6 @@
     "ceterms:CollectionMember",
     "ceterms:CostManifest",
     "ceterms:CostProfile",
-    "ceterms:CredentialingAction",
     "ceterms:OfferAction",
     "ceterms:RecognizeAction",
     "ceterms:RegistrationAction",

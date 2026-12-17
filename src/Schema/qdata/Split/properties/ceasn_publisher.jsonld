@@ -1,0 +1,33 @@
+{
+  "@context": "https://credreg.net/qdata/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:publisher",
+  "rdfs:label": {
+    "en-US": "Publisher"
+  },
+  "rdfs:comment": {
+    "en-US": "An agent responsible for making this resource available."
+  },
+  "dct:description": {
+    "en-US": "Also referred to as the promulgating agency of the entity."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/qdata/termhistory/ceasn/publisher/json",
+  "schema:domainIncludes": [
+    "asn:ProgressionModel",
+    "ceasn:CompetencyFramework",
+    "ceasn:Rubric",
+    "ceterms:AlignmentMap",
+    "ceterms:QualificationsFramework",
+    "qdata:Metric",
+    "skos:ConceptScheme"
+  ],
+  "schema:rangeIncludes": [
+    "ceterms:CredentialOrganization",
+    "ceterms:Organization",
+    "ceterms:QACredentialOrganization"
+  ],
+  "owl:equivalentProperty": [
+    "dct:publisher"
+  ]
+}

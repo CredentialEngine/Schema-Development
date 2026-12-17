@@ -1,18 +1,19 @@
 {
-    "@context": "https://credreg.net/qdata/schema/context/json",
-    "@type": "rdf:Property",
-    "@id": "qdata:meetEmploymentCriteria",
-    "rdfs:label": {
-        "en-US": "Meet Employment Criteria"
-    },
-    "rdfs:comment": {
-        "en-US": "Number of holders that meet the prescribed employment threshold in terms of earnings or time engaged in work as defined for the data set (employmentDefinition)."
-    },
-    "vs:term_status": "vs:stable",
-    "schema:domainIncludes": [
-        "qdata:DataProfile"
-    ],
-    "schema:rangeIncludes": [
-        "schema:QuantitativeValue"
-    ]
+  "@context": "https://credreg.net/qdata/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "qdata:meetEmploymentCriteria",
+  "rdfs:label": {
+    "en-US": "Meet Employment Criteria"
+  },
+  "rdfs:comment": {
+    "en-US": "Number of holders that meet the prescribed employment threshold in terms of earnings or time engaged in work as defined for the data set (employmentDefinition)."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/qdata/termhistory/qdata/meetEmploymentCriteria/json",
+  "schema:domainIncludes": [
+    "qdata:DataProfile"
+  ],
+  "schema:rangeIncludes": [
+    "schema:QuantitativeValue"
+  ]
 }

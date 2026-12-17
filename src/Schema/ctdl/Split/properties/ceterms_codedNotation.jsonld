@@ -28,6 +28,7 @@
     "ceterms:Occupation",
     "ceterms:PriorLearningPolicy",
     "ceterms:QualificationsFramework",
+    "ceterms:RegulatoryInformation",
     "ceterms:StructuredStatement",
     "ceterms:Task",
     "ceterms:TransferAgreement",

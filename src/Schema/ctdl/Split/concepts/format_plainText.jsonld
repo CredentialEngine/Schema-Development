@@ -1,0 +1,19 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "skos:Concept",
+  "@id": "format:plainText",
+  "skos:prefLabel": {
+    "en-US": "Plain Text"
+  },
+  "skos:definition": {
+    "en-US": "Plain text, equivalent to the text/plain MIME type."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/format/plainText/json",
+  "skos:inScheme": [
+    "ceterms:Format"
+  ],
+  "skos:topConceptOf": [
+    "ceterms:Format"
+  ]
+}

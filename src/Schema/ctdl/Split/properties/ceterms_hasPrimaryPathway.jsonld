@@ -1,0 +1,22 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceterms:hasPrimaryPathway",
+  "rdfs:label": {
+    "en-US": "Has Primary Pathway"
+  },
+  "rdfs:comment": {
+    "en-US": "Required, recommended or most commonly taken pathway in a set."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/hasPrimaryPathway/json",
+  "rdfs:subPropertyOf": [
+    "ceterms:hasPathway"
+  ],
+  "schema:domainIncludes": [
+    "ceterms:PathwaySet"
+  ],
+  "schema:rangeIncludes": [
+    "ceterms:Pathway"
+  ]
+}

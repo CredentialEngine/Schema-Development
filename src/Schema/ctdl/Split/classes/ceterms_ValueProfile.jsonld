@@ -16,6 +16,7 @@
   "meta:domainFor": [
     "ceterms:creditLevelType",
     "ceterms:creditUnitType",
+    "ceterms:learningMethodType",
     "ceterms:subject",
     "qdata:percentage",
     "schema:description",

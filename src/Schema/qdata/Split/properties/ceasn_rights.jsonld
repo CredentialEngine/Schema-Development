@@ -1,0 +1,35 @@
+{
+  "@context": "https://credreg.net/qdata/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:rights",
+  "rdfs:label": {
+    "en-US": "Rights"
+  },
+  "rdfs:comment": {
+    "en-US": "Information about rights held in and over this resource."
+  },
+  "vs:term_status": "vs:stable",
+  "meta:changeHistory": "https://credreg.net/qdata/termhistory/ceasn/rights/json",
+  "rdfs:subPropertyOf": [
+    "dc:rights"
+  ],
+  "schema:domainIncludes": [
+    "asn:ProgressionModel",
+    "ceasn:CompetencyFramework",
+    "ceasn:Rubric",
+    "ceterms:AlignmentMap",
+    "ceterms:PriorLearningPolicy",
+    "ceterms:QualificationsFramework",
+    "ceterms:TransferAgreement",
+    "qdata:DataSetDistribution",
+    "qdata:DataSetProfile",
+    "qdata:DataSetService",
+    "skos:ConceptScheme"
+  ],
+  "schema:rangeIncludes": [
+    "rdf:langString"
+  ],
+  "owl:equivalentProperty": [
+    "dct:rights"
+  ]
+}

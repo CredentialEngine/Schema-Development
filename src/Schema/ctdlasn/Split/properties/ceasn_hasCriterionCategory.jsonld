@@ -1,18 +1,19 @@
 {
-    "@context": "https://credreg.net/ctdlasn/schema/context/json",
-    "@id": "ceasn:hasCriterionCategory",
-    "@type": "rdf:Property",
-    "rdfs:comment": {
-        "en-US": "Indicates a Concept for clustering logical sets of Rubric Criteria."
-    },
-    "rdfs:label": {
-        "en-US": "Has Criterion Category"
-    },
-    "schema:domainIncludes": [
-        "ceasn:RubricCriterion"
-    ],
-    "schema:rangeIncludes": [
-        "skos:Concept"
-    ],
-    "vs:term_status": "vs:unstable"
+  "@context": "https://credreg.net/ctdlasn/schema/context/json",
+  "@type": "rdf:Property",
+  "@id": "ceasn:hasCriterionCategory",
+  "rdfs:label": {
+    "en-US": "Has Criterion Category"
+  },
+  "rdfs:comment": {
+    "en-US": "Indicates a Concept for clustering logical sets of Rubric Criteria."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdlasn/termhistory/ceasn/hasCriterionCategory/json",
+  "schema:domainIncludes": [
+    "ceasn:RubricCriterion"
+  ],
+  "schema:rangeIncludes": [
+    "skos:Concept"
+  ]
 }

@@ -9,7 +9,10 @@
     "en-US": "Resource that this resource replaces."
   },
   "dct:description": {
-    "en-US": "For example, the credential that is outright replaced by the credential being described, and is not simply an older version of the same credential (the two credentials have different CTIDs)."
+    "en-US": "For example, the resource that is replaced by an entirely new resource being described, which is not simply an newer version of the same resource."
+  },
+  "vann:usageNote": {
+    "en-US": "To indicate a previous version use ceterms:previousVersion."
   },
   "vs:term_status": "vs:stable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/supersedes/json",
@@ -33,7 +36,6 @@
     "ceterms:CertificateOfParticipation",
     "ceterms:Certification",
     "ceterms:Course",
-    "ceterms:Credential",
     "ceterms:CredentialOrganization",
     "ceterms:CredentialType",
     "ceterms:Degree",
@@ -66,6 +68,7 @@
     "ceterms:QACredentialOrganization",
     "ceterms:QualificationsFramework",
     "ceterms:QualityAssuranceCredential",
+    "ceterms:RegulatoryInformation",
     "ceterms:ResearchDoctorate",
     "ceterms:SecondaryEducationCertificate",
     "ceterms:SecondarySchoolDiploma",
@@ -97,7 +100,6 @@
     "ceterms:CertificateOfParticipation",
     "ceterms:Certification",
     "ceterms:Course",
-    "ceterms:Credential",
     "ceterms:CredentialOrganization",
     "ceterms:CredentialType",
     "ceterms:Degree",
@@ -130,6 +132,7 @@
     "ceterms:QACredentialOrganization",
     "ceterms:QualificationsFramework",
     "ceterms:QualityAssuranceCredential",
+    "ceterms:RegulatoryInformation",
     "ceterms:ResearchDoctorate",
     "ceterms:SecondaryEducationCertificate",
     "ceterms:SecondarySchoolDiploma",

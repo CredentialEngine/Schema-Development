@@ -6,10 +6,10 @@
     "en-US": "Instrument"
   },
   "rdfs:comment": {
-    "en-US": "Object that helped the agent perform the action. e.g. John wrote a book with a pen."
+    "en-US": "Resource used to carry out an action or process."
   },
   "dct:description": {
-    "en-US": "A credential or other instrument whose criteria was applied in executing the action."
+    "en-US": "May be a credential or rubric whose criteria were applied in executing the action or process; may be a data set profile that provided measurements of relevant metrics."
   },
   "vs:term_status": "vs:stable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/instrument/json",
@@ -17,7 +17,6 @@
     "ceterms:AccreditAction",
     "ceterms:AdvancedStandingAction",
     "ceterms:ApproveAction",
-    "ceterms:CredentialingAction",
     "ceterms:OfferAction",
     "ceterms:ProcessProfile",
     "ceterms:RecognizeAction",
@@ -26,7 +25,8 @@
     "ceterms:RenewAction",
     "ceterms:RevokeAction",
     "ceterms:RightsAction",
-    "ceterms:WorkforceDemandAction"
+    "ceterms:WorkforceDemandAction",
+    "qdata:DataSetProfile"
   ],
   "schema:rangeIncludes": [
     "ceasn:Rubric",
@@ -46,7 +46,6 @@
     "ceterms:CertificateOfCompletion",
     "ceterms:CertificateOfParticipation",
     "ceterms:Certification",
-    "ceterms:Credential",
     "ceterms:Degree",
     "ceterms:DigitalBadge",
     "ceterms:Diploma",

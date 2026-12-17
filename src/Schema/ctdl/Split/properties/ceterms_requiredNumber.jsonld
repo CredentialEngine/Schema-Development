@@ -6,12 +6,13 @@
     "en-US": "Required Number"
   },
   "rdfs:comment": {
-    "en-US": "Number of targetComponent or hasCondition objects that must be fulfilled in order to satisfy the ComponentCondition."
+    "en-US": "Number of targetComponent or hasCondition objects that must be fulfilled in order to satisfy the ComponentCondition; or, the number of alternativeCondition objects that are required to fulfil the parent ConditionProfile."
   },
   "vs:term_status": "vs:stable",
   "meta:changeHistory": "https://credreg.net/ctdl/termhistory/ceterms/requiredNumber/json",
   "schema:domainIncludes": [
-    "ceterms:ComponentCondition"
+    "ceterms:ComponentCondition",
+    "ceterms:ConditionProfile"
   ],
   "schema:rangeIncludes": [
     "xsd:integer"
