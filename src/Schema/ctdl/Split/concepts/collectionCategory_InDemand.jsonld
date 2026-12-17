@@ -1,0 +1,19 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "skos:Concept",
+  "@id": "collectionCategory:InDemand",
+  "skos:prefLabel": {
+    "en-US": "In Demand"
+  },
+  "skos:definition": {
+    "en-US": "Resources meeting workforce demand criteria based on labor market data per the promulgating body."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/collectionCategory/InDemand/json",
+  "skos:inScheme": [
+    "ceterms:CollectionCategory"
+  ],
+  "skos:topConceptOf": [
+    "ceterms:CollectionCategory"
+  ]
+}

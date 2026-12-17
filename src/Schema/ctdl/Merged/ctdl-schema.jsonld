@@ -27539,6 +27539,9 @@
                 "collectionCategory:Competency",
                 "collectionCategory:ETPL",
                 "collectionCategory:GIBill",
+                "collectionCategory:HighSkill",
+                "collectionCategory:HighWage",
+                "collectionCategory:InDemand",
                 "collectionCategory:IndustryRecognized",
                 "collectionCategory:Perkins",
                 "collectionCategory:PromiseScholarship",
@@ -27549,6 +27552,9 @@
                 "collectionCategory:Competency",
                 "collectionCategory:ETPL",
                 "collectionCategory:GIBill",
+                "collectionCategory:HighSkill",
+                "collectionCategory:HighWage",
+                "collectionCategory:InDemand",
                 "collectionCategory:IndustryRecognized",
                 "collectionCategory:Perkins",
                 "collectionCategory:PromiseScholarship",
@@ -30600,6 +30606,60 @@
             },
             "vs:term_status": "vs:unstable",
             "meta:changeHistory": "https://credreg.net/ctdl/termhistory/collectionCategory/GIBill/json",
+            "skos:inScheme": [
+                "ceterms:CollectionCategory"
+            ],
+            "skos:topConceptOf": [
+                "ceterms:CollectionCategory"
+            ]
+        },
+        {
+            "@type": "skos:Concept",
+            "@id": "collectionCategory:HighSkill",
+            "skos:prefLabel": {
+                "en-US": "High Skill"
+            },
+            "skos:definition": {
+                "en-US": "Occupations, Jobs, Work Roles, or Tasks meeting skill level criteria based on labor market data per the promulgating body."
+            },
+            "vs:term_status": "vs:unstable",
+            "meta:changeHistory": "https://credreg.net/ctdl/termhistory/collectionCategory/HighSkill/json",
+            "skos:inScheme": [
+                "ceterms:CollectionCategory"
+            ],
+            "skos:topConceptOf": [
+                "ceterms:CollectionCategory"
+            ]
+        },
+        {
+            "@type": "skos:Concept",
+            "@id": "collectionCategory:HighWage",
+            "skos:prefLabel": {
+                "en-US": "High Wage"
+            },
+            "skos:definition": {
+                "en-US": "Occupations and Jobs meeting earnings threshold criteria based on labor market data per the promulgating body."
+            },
+            "vs:term_status": "vs:unstable",
+            "meta:changeHistory": "https://credreg.net/ctdl/termhistory/collectionCategory/HighWage/json",
+            "skos:inScheme": [
+                "ceterms:CollectionCategory"
+            ],
+            "skos:topConceptOf": [
+                "ceterms:CollectionCategory"
+            ]
+        },
+        {
+            "@type": "skos:Concept",
+            "@id": "collectionCategory:InDemand",
+            "skos:prefLabel": {
+                "en-US": "In Demand"
+            },
+            "skos:definition": {
+                "en-US": "Resources meeting workforce demand criteria based on labor market data per the promulgating body."
+            },
+            "vs:term_status": "vs:unstable",
+            "meta:changeHistory": "https://credreg.net/ctdl/termhistory/collectionCategory/InDemand/json",
             "skos:inScheme": [
                 "ceterms:CollectionCategory"
             ],
