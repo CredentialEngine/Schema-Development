@@ -1,0 +1,19 @@
+{
+  "@context": "https://credreg.net/ctdl/schema/context/json",
+  "@type": "skos:Concept",
+  "@id": "collectionCategory:HighSkill",
+  "skos:prefLabel": {
+    "en-US": "High Skill"
+  },
+  "skos:definition": {
+    "en-US": "Occupations, Jobs, Work Roles, or Tasks meeting skill level criteria based on labor market data per the promulgating body."
+  },
+  "vs:term_status": "vs:unstable",
+  "meta:changeHistory": "https://credreg.net/ctdl/termhistory/collectionCategory/HighSkill/json",
+  "skos:inScheme": [
+    "ceterms:CollectionCategory"
+  ],
+  "skos:topConceptOf": [
+    "ceterms:CollectionCategory"
+  ]
+}
